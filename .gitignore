@@ -1,0 +1,31 @@
+# Godot 4 generated caches, imported binaries & local overrides
+.godot/
+*.tmp
+override.cfg
+export_credentials.cfg
+
+# Android Gradle build template (regenerated via tools/setup_android_template.sh)
+android/build/
+android/.build_version
+
+# Local smoke/intermediate build artifacts (final M6 deliverables live in dist/ — do NOT ignore dist/)
+build/
+*.apks
+*.idsig
+
+# Signing keystores & secrets (NEVER commit keystores or credentials)
+*.keystore
+*.jks
+.env
+.env.*
+
+# Agent / Teamwork orchestration workspace
+.agents/
+
+# Python / OS / Editor temporary files
+__pycache__/
+*.py[cod]
+*.swp
+*~
+.DS_Store
+Thumbs.db
