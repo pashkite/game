@@ -15,12 +15,20 @@ config/name_localized={
 "en": "Kingdom of Steel: Idle Blacksmith",
 "ko": "강철의 왕국 : 대장장이 키우기"
 }
-run/main_scene="res://scenes/main/boot_smoke.tscn"
+run/main_scene="res://scenes/main/main_shell.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://assets/art/branding/app_icon_512.png"
 
 [audio]
 
 buses/default_bus_layout="res://default_bus_layout.tres"
+
+[autoload]
+
+SettingsManager="*res://runtime/settings_manager.gd"
+AssetRegistry="*res://runtime/asset_registry.gd"
+AudioManager="*res://runtime/audio_manager.gd"
+GameApp="*res://runtime/game_app.gd"
 
 [display]
 
