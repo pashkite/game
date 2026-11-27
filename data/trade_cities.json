@@ -1,0 +1,376 @@
+[
+  {
+    "id": "city_ironhearth",
+    "name_key": "city_city_ironhearth_name",
+    "name_ko": "철로 마을 시장",
+    "name_en": "Ironhearth Market",
+    "tier": 1,
+    "distance": 1,
+    "exports": [
+      "iron_ore",
+      "copper_ore"
+    ],
+    "imports": [
+      "tin_ore",
+      "coal_chunk"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_oakbridge",
+    "name_key": "city_city_oakbridge_name",
+    "name_ko": "참나무다리 교역소",
+    "name_en": "Oakbridge Post",
+    "tier": 1,
+    "distance": 2,
+    "exports": [
+      "gold_ore",
+      "cobalt_ore"
+    ],
+    "imports": [
+      "mithril_ore",
+      "orichalcum_ore"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_coppervale",
+    "name_key": "city_city_coppervale_name",
+    "name_ko": "구리골 상점가",
+    "name_en": "Coppervale Bazaar",
+    "tier": 2,
+    "distance": 3,
+    "exports": [
+      "stariron_ore",
+      "sunsteel_ore"
+    ],
+    "imports": [
+      "void_ore",
+      "aether_ore"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_silvercrown",
+    "name_key": "city_city_silvercrown_name",
+    "name_ko": "은빛 왕도 대시장",
+    "name_en": "Silvercrown Grand Market",
+    "tier": 3,
+    "distance": 4,
+    "exports": [
+      "bronze_ingot",
+      "iron_ingot"
+    ],
+    "imports": [
+      "steel_ingot",
+      "silver_ingot"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_emberpeak",
+    "name_key": "city_city_emberpeak_name",
+    "name_ko": "불씨봉 드워프 교역도시",
+    "name_en": "Emberpeak Dwarven Hub",
+    "tier": 3,
+    "distance": 5,
+    "exports": [
+      "cobalt_ingot",
+      "mithril_ingot"
+    ],
+    "imports": [
+      "orichalcum_ingot",
+      "adamantite_ingot"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_azure_harbor",
+    "name_key": "city_city_azure_harbor_name",
+    "name_ko": "청옥 무역항",
+    "name_en": "Azure Trade Harbor",
+    "tier": 4,
+    "distance": 6,
+    "exports": [
+      "sunsteel_ingot",
+      "aetherium_ingot"
+    ],
+    "imports": [
+      "oak_timber",
+      "pine_timber"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_verdant_hollow",
+    "name_key": "city_city_verdant_hollow_name",
+    "name_ko": "신록 약초 도시",
+    "name_en": "Verdant Herb Haven",
+    "tier": 4,
+    "distance": 7,
+    "exports": [
+      "ironwood_timber",
+      "silverleaf_wood"
+    ],
+    "imports": [
+      "worldtree_bough",
+      "boar_hide"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_goldenscale",
+    "name_key": "city_city_goldenscale_name",
+    "name_ko": "황금저울 자유시",
+    "name_en": "Goldenscale Free City",
+    "tier": 5,
+    "distance": 8,
+    "exports": [
+      "wyvern_leather",
+      "drake_scale"
+    ],
+    "imports": [
+      "phoenix_silk",
+      "astral_weave"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_frosthaven",
+    "name_key": "city_city_frosthaven_name",
+    "name_ko": "서리항구 교역기지",
+    "name_en": "Frosthaven Port",
+    "tier": 5,
+    "distance": 9,
+    "exports": [
+      "silverleaf_herb",
+      "bloodroot"
+    ],
+    "imports": [
+      "moonpetal",
+      "sunblossom"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_sunspire",
+    "name_key": "city_city_sunspire_name",
+    "name_ko": "태양첨탑 학술도시",
+    "name_en": "Sunspire Academy City",
+    "tier": 6,
+    "distance": 10,
+    "exports": [
+      "dragon_lotus",
+      "elixir_dew"
+    ],
+    "imports": [
+      "alchemical_salt",
+      "quicksilver"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_crimson_port",
+    "name_key": "city_city_crimson_port_name",
+    "name_ko": "진홍 향신료 항구",
+    "name_en": "Crimson Spice Port",
+    "tier": 6,
+    "distance": 11,
+    "exports": [
+      "philosopher_dust",
+      "star_distillate"
+    ],
+    "imports": [
+      "panacea_essence",
+      "enhance_stone_low"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_mithril_gate",
+    "name_key": "city_city_mithril_gate_name",
+    "name_ko": "미스릴 관문 도시",
+    "name_en": "Mithril Gate City",
+    "tier": 7,
+    "distance": 12,
+    "exports": [
+      "enhance_stone_high",
+      "enhance_stone_mythic"
+    ],
+    "imports": [
+      "protect_destroy_charm",
+      "protect_downgrade_seal"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_ivory_bay",
+    "name_key": "city_city_ivory_bay_name",
+    "name_ko": "상아만 도자기 도시",
+    "name_en": "Ivory Bay Porcelain City",
+    "tier": 7,
+    "distance": 13,
+    "exports": [
+      "awakening_prism",
+      "transcend_core"
+    ],
+    "imports": [
+      "reforge_flux",
+      "goblin_tooth"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_windward_isle",
+    "name_key": "city_city_windward_isle_name",
+    "name_ko": "순풍 군도 교역항",
+    "name_en": "Windward Trade Isle",
+    "tier": 8,
+    "distance": 14,
+    "exports": [
+      "orc_tusk",
+      "bone_shard"
+    ],
+    "imports": [
+      "harpy_feather",
+      "troll_marrow"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_dragonwatch",
+    "name_key": "city_city_dragonwatch_name",
+    "name_ko": "용감시 요새시",
+    "name_en": "Dragonwatch Citadel",
+    "tier": 8,
+    "distance": 15,
+    "exports": [
+      "basilisk_venom",
+      "golem_core"
+    ],
+    "imports": [
+      "lich_phylactery_dust",
+      "griffin_plume"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_obsidian_bazaar",
+    "name_key": "city_city_obsidian_bazaar_name",
+    "name_ko": "흑요석 암시장",
+    "name_en": "Obsidian Bazaar",
+    "tier": 9,
+    "distance": 16,
+    "exports": [
+      "hydra_blood",
+      "wyrm_heart"
+    ],
+    "imports": [
+      "titan_plate",
+      "abyss_shard"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_imperial_cross",
+    "name_key": "city_city_imperial_cross_name",
+    "name_ko": "제국 십자로 대도시",
+    "name_en": "Imperial Crossroads",
+    "tier": 9,
+    "distance": 17,
+    "exports": [
+      "chronos_sand",
+      "quartz_crystal"
+    ],
+    "imports": [
+      "ruby_shard",
+      "sapphire_shard"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_starfall_exchange",
+    "name_key": "city_city_starfall_exchange_name",
+    "name_ko": "별낙하 보석 거래소",
+    "name_en": "Starfall Gem Exchange",
+    "tier": 10,
+    "distance": 18,
+    "exports": [
+      "diamond_core",
+      "star_gem"
+    ],
+    "imports": [
+      "fine_cloth",
+      "royal_spices"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_skyport_aether",
+    "name_key": "city_city_skyport_aether_name",
+    "name_ko": "에테르 창공항",
+    "name_en": "Aether Skyport",
+    "tier": 10,
+    "distance": 19,
+    "exports": [
+      "porcelain_ware",
+      "silk_bolt"
+    ],
+    "imports": [
+      "glass_lens",
+      "brass_gear"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_sunforge_agora",
+    "name_key": "city_city_sunforge_agora_name",
+    "name_ko": "태양화로 고대 광장",
+    "name_en": "Sunforge Ancient Agora",
+    "tier": 10,
+    "distance": 20,
+    "exports": [
+      "royal_ink",
+      "sun_oil"
+    ],
+    "imports": [
+      "imperial_velvet",
+      "ancient_tablet_frag"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_astral_nexus",
+    "name_key": "city_city_astral_nexus_name",
+    "name_ko": "성광 차원 무역거점",
+    "name_en": "Astral Trade Nexus",
+    "tier": 11,
+    "distance": 21,
+    "exports": [
+      "sunforge_ember",
+      "star_compass_needle"
+    ],
+    "imports": [
+      "dragonsteel_rivet",
+      "ancient_aether_coil"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  },
+  {
+    "id": "city_eternal_capital",
+    "name_key": "city_city_eternal_capital_name",
+    "name_ko": "영원 제국 수도 시장",
+    "name_en": "Eternal Capital Emporium",
+    "tier": 11,
+    "distance": 22,
+    "exports": [
+      "world_anvil_splinter",
+      "sovereign_seal_wax"
+    ],
+    "imports": [
+      "eternity_thread",
+      "origin_spark"
+    ],
+    "icon_path": "res://assets/art/buildings/bld_market.png"
+  }
+]

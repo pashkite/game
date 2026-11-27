@@ -1,0 +1,442 @@
+[
+  {
+    "id": "warrior",
+    "name_key": "class_warrior_name",
+    "desc_key": "class_warrior_desc",
+    "name_ko": "전사",
+    "name_en": "Warrior",
+    "role": "melee",
+    "base_stats": {
+      "hp": 155,
+      "atk": 22,
+      "def": 13,
+      "spd": 10
+    },
+    "skills": [
+      "power_strike",
+      "iron_roar"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_warrior.png",
+    "portrait_path": "res://assets/art/characters/portrait_warrior.png"
+  },
+  {
+    "id": "knight",
+    "name_key": "class_knight_name",
+    "desc_key": "class_knight_desc",
+    "name_ko": "기사",
+    "name_en": "Knight",
+    "role": "melee",
+    "base_stats": {
+      "hp": 190,
+      "atk": 18,
+      "def": 19,
+      "spd": 9
+    },
+    "skills": [
+      "shield_bash",
+      "aegis_guard"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_knight.png",
+    "portrait_path": "res://assets/art/characters/portrait_knight.png"
+  },
+  {
+    "id": "archer",
+    "name_key": "class_archer_name",
+    "desc_key": "class_archer_desc",
+    "name_ko": "궁수",
+    "name_en": "Archer",
+    "role": "ranged",
+    "base_stats": {
+      "hp": 125,
+      "atk": 25,
+      "def": 9,
+      "spd": 14
+    },
+    "skills": [
+      "piercing_arrow",
+      "arrow_rain"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_archer.png",
+    "portrait_path": "res://assets/art/characters/portrait_archer.png"
+  },
+  {
+    "id": "mage",
+    "name_key": "class_mage_name",
+    "desc_key": "class_mage_desc",
+    "name_ko": "마법사",
+    "name_en": "Mage",
+    "role": "magic",
+    "base_stats": {
+      "hp": 110,
+      "atk": 29,
+      "def": 8,
+      "spd": 12
+    },
+    "skills": [
+      "ember_bolt",
+      "arcane_nova"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_mage.png",
+    "portrait_path": "res://assets/art/characters/portrait_mage.png"
+  },
+  {
+    "id": "rogue",
+    "name_key": "class_rogue_name",
+    "desc_key": "class_rogue_desc",
+    "name_ko": "도적",
+    "name_en": "Rogue",
+    "role": "melee",
+    "base_stats": {
+      "hp": 120,
+      "atk": 27,
+      "def": 9,
+      "spd": 16
+    },
+    "skills": [
+      "shadow_stab",
+      "evade"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_rogue.png",
+    "portrait_path": "res://assets/art/characters/portrait_rogue.png"
+  },
+  {
+    "id": "priest",
+    "name_key": "class_priest_name",
+    "desc_key": "class_priest_desc",
+    "name_ko": "사제",
+    "name_en": "Priest",
+    "role": "support",
+    "base_stats": {
+      "hp": 130,
+      "atk": 17,
+      "def": 11,
+      "spd": 11
+    },
+    "skills": [
+      "holy_heal",
+      "purify"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_priest.png",
+    "portrait_path": "res://assets/art/characters/portrait_priest.png"
+  },
+  {
+    "id": "alchemist",
+    "name_key": "class_alchemist_name",
+    "desc_key": "class_alchemist_desc",
+    "name_ko": "연금술사",
+    "name_en": "Alchemist",
+    "role": "support",
+    "base_stats": {
+      "hp": 125,
+      "atk": 20,
+      "def": 10,
+      "spd": 12
+    },
+    "skills": [
+      "acid_flask",
+      "elixir_mist"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_alchemist.png",
+    "portrait_path": "res://assets/art/characters/portrait_alchemist.png"
+  },
+  {
+    "id": "paladin",
+    "name_key": "class_paladin_name",
+    "desc_key": "class_paladin_desc",
+    "name_ko": "성기사",
+    "name_en": "Paladin",
+    "role": "melee",
+    "base_stats": {
+      "hp": 205,
+      "atk": 22,
+      "def": 20,
+      "spd": 10
+    },
+    "skills": [
+      "radiant_smite",
+      "divine_barrier"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_paladin.png",
+    "portrait_path": "res://assets/art/characters/portrait_paladin.png"
+  },
+  {
+    "id": "berserker",
+    "name_key": "class_berserker_name",
+    "desc_key": "class_berserker_desc",
+    "name_ko": "광전사",
+    "name_en": "Berserker",
+    "role": "melee",
+    "base_stats": {
+      "hp": 170,
+      "atk": 32,
+      "def": 10,
+      "spd": 12
+    },
+    "skills": [
+      "blood_cleave",
+      "frenzy"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_berserker.png",
+    "portrait_path": "res://assets/art/characters/portrait_berserker.png"
+  },
+  {
+    "id": "ranger",
+    "name_key": "class_ranger_name",
+    "desc_key": "class_ranger_desc",
+    "name_ko": "명궁수",
+    "name_en": "Ranger",
+    "role": "ranged",
+    "base_stats": {
+      "hp": 135,
+      "atk": 29,
+      "def": 10,
+      "spd": 15
+    },
+    "skills": [
+      "snipe_shot",
+      "trap_volley"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_ranger.png",
+    "portrait_path": "res://assets/art/characters/portrait_ranger.png"
+  },
+  {
+    "id": "archmage",
+    "name_key": "class_archmage_name",
+    "desc_key": "class_archmage_desc",
+    "name_ko": "대마법사",
+    "name_en": "Archmage",
+    "role": "magic",
+    "base_stats": {
+      "hp": 120,
+      "atk": 35,
+      "def": 9,
+      "spd": 13
+    },
+    "skills": [
+      "meteor_call",
+      "star_beam"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_archmage.png",
+    "portrait_path": "res://assets/art/characters/portrait_archmage.png"
+  },
+  {
+    "id": "assassin",
+    "name_key": "class_assassin_name",
+    "desc_key": "class_assassin_desc",
+    "name_ko": "암살자",
+    "name_en": "Assassin",
+    "role": "melee",
+    "base_stats": {
+      "hp": 125,
+      "atk": 34,
+      "def": 9,
+      "spd": 18
+    },
+    "skills": [
+      "fatal_mark",
+      "phantom_cut"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_assassin.png",
+    "portrait_path": "res://assets/art/characters/portrait_assassin.png"
+  },
+  {
+    "id": "cleric",
+    "name_key": "class_cleric_name",
+    "desc_key": "class_cleric_desc",
+    "name_ko": "대사제",
+    "name_en": "High Cleric",
+    "role": "support",
+    "base_stats": {
+      "hp": 145,
+      "atk": 21,
+      "def": 13,
+      "spd": 12
+    },
+    "skills": [
+      "mass_blessing",
+      "revive_light"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_cleric.png",
+    "portrait_path": "res://assets/art/characters/portrait_cleric.png"
+  },
+  {
+    "id": "runesmith",
+    "name_key": "class_runesmith_name",
+    "desc_key": "class_runesmith_desc",
+    "name_ko": "룬 대장장이",
+    "name_en": "Runesmith",
+    "role": "melee",
+    "base_stats": {
+      "hp": 175,
+      "atk": 26,
+      "def": 17,
+      "spd": 10
+    },
+    "skills": [
+      "anvil_quake",
+      "rune_temper"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_runesmith.png",
+    "portrait_path": "res://assets/art/characters/portrait_runesmith.png"
+  },
+  {
+    "id": "dragonknight",
+    "name_key": "class_dragonknight_name",
+    "desc_key": "class_dragonknight_desc",
+    "name_ko": "용기사",
+    "name_en": "Dragon Knight",
+    "role": "melee",
+    "base_stats": {
+      "hp": 215,
+      "atk": 31,
+      "def": 19,
+      "spd": 12
+    },
+    "skills": [
+      "dragon_lance",
+      "scale_guard"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_dragonknight.png",
+    "portrait_path": "res://assets/art/characters/portrait_dragonknight.png"
+  },
+  {
+    "id": "spellblade",
+    "name_key": "class_spellblade_name",
+    "desc_key": "class_spellblade_desc",
+    "name_ko": "마검사",
+    "name_en": "Spellblade",
+    "role": "magic",
+    "base_stats": {
+      "hp": 150,
+      "atk": 31,
+      "def": 14,
+      "spd": 14
+    },
+    "skills": [
+      "arcane_slash",
+      "mana_parry"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_spellblade.png",
+    "portrait_path": "res://assets/art/characters/portrait_spellblade.png"
+  },
+  {
+    "id": "herbalist",
+    "name_key": "class_herbalist_name",
+    "desc_key": "class_herbalist_desc",
+    "name_ko": "약초학자",
+    "name_en": "Master Herbalist",
+    "role": "support",
+    "base_stats": {
+      "hp": 135,
+      "atk": 19,
+      "def": 12,
+      "spd": 12
+    },
+    "skills": [
+      "vital_poultice",
+      "spore_cloud"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_herbalist.png",
+    "portrait_path": "res://assets/art/characters/portrait_herbalist.png"
+  },
+  {
+    "id": "inquisitor",
+    "name_key": "class_inquisitor_name",
+    "desc_key": "class_inquisitor_desc",
+    "name_ko": "심판관",
+    "name_en": "Inquisitor",
+    "role": "magic",
+    "base_stats": {
+      "hp": 155,
+      "atk": 29,
+      "def": 15,
+      "spd": 12
+    },
+    "skills": [
+      "judgment_seal",
+      "banish_curse"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_inquisitor.png",
+    "portrait_path": "res://assets/art/characters/portrait_inquisitor.png"
+  },
+  {
+    "id": "siege_engineer",
+    "name_key": "class_siege_engineer_name",
+    "desc_key": "class_siege_engineer_desc",
+    "name_ko": "공성 공병",
+    "name_en": "Siege Engineer",
+    "role": "ranged",
+    "base_stats": {
+      "hp": 160,
+      "atk": 28,
+      "def": 15,
+      "spd": 9
+    },
+    "skills": [
+      "mortar_shot",
+      "iron_barricade"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_siege_engineer.png",
+    "portrait_path": "res://assets/art/characters/portrait_siege_engineer.png"
+  },
+  {
+    "id": "chronomancer",
+    "name_key": "class_chronomancer_name",
+    "desc_key": "class_chronomancer_desc",
+    "name_ko": "시공간 마도사",
+    "name_en": "Chronomancer",
+    "role": "magic",
+    "base_stats": {
+      "hp": 130,
+      "atk": 33,
+      "def": 11,
+      "spd": 16
+    },
+    "skills": [
+      "time_warp",
+      "stasis_field"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_chronomancer.png",
+    "portrait_path": "res://assets/art/characters/portrait_chronomancer.png"
+  },
+  {
+    "id": "skywarden",
+    "name_key": "class_skywarden_name",
+    "desc_key": "class_skywarden_desc",
+    "name_ko": "창공 감시자",
+    "name_en": "Skywarden",
+    "role": "ranged",
+    "base_stats": {
+      "hp": 150,
+      "atk": 30,
+      "def": 13,
+      "spd": 16
+    },
+    "skills": [
+      "gale_javelin",
+      "hawk_eye"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_skywarden.png",
+    "portrait_path": "res://assets/art/characters/portrait_skywarden.png"
+  },
+  {
+    "id": "sovereign_guard",
+    "name_key": "class_sovereign_guard_name",
+    "desc_key": "class_sovereign_guard_desc",
+    "name_ko": "왕실 근위대장",
+    "name_en": "Sovereign Guard",
+    "role": "melee",
+    "base_stats": {
+      "hp": 230,
+      "atk": 30,
+      "def": 23,
+      "spd": 12
+    },
+    "skills": [
+      "royal_phalanx",
+      "steel_decree"
+    ],
+    "sprite_sheet": "res://assets/art/characters/class_sovereign_guard.png",
+    "portrait_path": "res://assets/art/characters/portrait_sovereign_guard.png"
+  }
+]

@@ -1,0 +1,76 @@
+keys,ko,en,_notes
+app_subtitle,작은 대장간에서 영원한 강철의 왕국까지,From a Humble Forge to an Eternal Steel Kingdom,ui
+app_title,강철의 왕국 : 대장장이 키우기,Kingdom of Steel: Idle Blacksmith,ui
+btn_admire_mode,감상 모드,Admire Mode,ui
+btn_auto_enhance,자동 강화,Auto-Enhance,ui
+btn_build,건설,Build,ui
+btn_continue,이어하기,Continue,ui
+btn_craft,장비 제작,Craft Gear,ui
+btn_disassemble,분해,Disassemble,ui
+btn_dispatch,원정 파견,Dispatch,ui
+btn_enhance,장비 강화,Enhance,ui
+btn_export_save,저장 내보내기,Export Save,ui
+btn_favorite,즐겨찾기,Favorite,ui
+btn_heal,응급 치료,Emergency Care,ui
+btn_import_save,저장 가져오기,Import Save,ui
+btn_lock,잠금,Lock,ui
+btn_play,여정 시작,Begin Journey,ui
+btn_recruit,모험가 고용,Recruit,ui
+btn_research,연구 시작,Start Research,ui
+btn_save,수동 저장,Save Now,ui
+btn_sell,판매,Sell,ui
+btn_settings,설정,Settings,ui
+btn_skip_tutorial,튜토리얼 건너뛰기,Skip Tutorial,ui
+btn_trade,상단 파견,Send Caravan,ui
+btn_upgrade,업그레이드,Upgrade,ui
+lbl_augment_title,증강 선택 (3종 중 1택),Choose an Augment (1 of 3),ui
+lbl_codex_permanent,도감 영구 효과,Permanent Codex,ui
+lbl_destroy_rate,파괴 확률: {rate}%,Destroy: {rate}%,ui
+lbl_downgrade_rate,하락 확률: {rate}%,Downgrade: {rate}%,ui
+lbl_locked_stage,잠김 — {stage} 해금 필요,Locked — Requires {stage},ui
+lbl_maintain_rate,유지 확률: {rate}%,Maintain: {rate}%,ui
+lbl_national_treasure,국보 지정,National Treasure,ui
+lbl_offline_summary,{hours}시간 동안 대장간과 영토가 성장했습니다.,Your forge and realm grew over {hours}h away.,ui
+lbl_offline_title,오프라인 성장 정산,Offline Progress Report,ui
+lbl_owned_passive,보유 효과,Owned Passive,ui
+lbl_success_rate,성공 확률: {rate}%,Success: {rate}%,ui
+mode_normal,일반 강화,Normal,ui
+mode_risky,위험 강화,Risky,ui
+mode_safe,안전 강화,Safe,ui
+rarity_common,일반,Common,ui
+rarity_epic,영웅,Epic,ui
+rarity_legendary,전설,Legendary,ui
+rarity_mythic,신화,Mythic,ui
+rarity_rare,희귀,Rare,ui
+rarity_transcendent,초월,Transcendent,ui
+rarity_uncommon,고급,Uncommon,ui
+res_fame,명성,Fame,ui
+res_food,식량,Food,ui
+res_gold,골드,Gold,ui
+res_herbs,약초,Herbs,ui
+res_influence,영향력,Influence,ui
+res_mana_stones,마석,Mana Stones,ui
+res_minerals,광물,Minerals,ui
+res_research_points,연구점수,Research,ui
+res_wood,목재,Wood,ui
+tab_adventure,모험,Adventure,ui
+tab_bag,가방,Bag,ui
+tab_business,사업,Business,ui
+tab_forge,대장간,Forge,ui
+tab_territory,영토,Territory,ui
+tut_step_0_desc,대장간 화로를 달궈 첫 철광석을 채집하세요.,Heat the hearth and collect your first iron ore.,ui
+tut_step_0_title,첫 광석 확보,Gather First Ore,ui
+tut_step_1_desc,철제 장검을 제작해 대장장이의 첫걸음을 내딛으세요.,Forge an Iron Longsword to begin your craft.,ui
+tut_step_1_title,첫 장비 제작,Craft First Weapon,ui
+tut_step_2_desc,제작한 검을 안전 구간에서 +1로 강화하세요.,Safely enhance your sword to +1.,ui
+tut_step_2_title,첫 장비 강화,First Enhancement,ui
+tut_step_3_desc,시장에 장비를 판매해 자금을 마련하세요.,Sell forged gear to earn starting capital.,ui
+tut_step_3_title,첫 장비 판매,Sell First Gear,ui
+tut_step_4_desc,길드에서 첫 모험가를 고용하세요.,Recruit your first adventurer at the guild.,ui
+tut_step_4_title,첫 모험가 고용,Recruit First Adventurer,ui
+tut_step_5_desc,직접 단조한 장비를 모험가에게 착용시켜 주세요.,Equip your forged gear onto your adventurer.,ui
+tut_step_5_title,장비 지급,Equip Adventurer,ui
+tut_step_6_desc,철로 폐광으로 첫 탐험을 떠나 희귀 재료를 확보하세요.,Dispatch your party to the Iron Mine for rare materials.,ui
+tut_step_6_title,첫 탐험 파견,First Expedition,ui
+warn_high_risk_expedition,고위험 원정입니다! 부상 및 저주 위험이 높습니다. 진행하시겠습니까?,High-risk expedition! Elevated injury and curse danger. Proceed?,ui
+warn_owned_passive_disposal,보유 패시브 효과가 적용 중인 장비입니다! 처분하면 패시브와 세트 효과가 즉시 사라집니다.,This item grants an active Owned Passive! Disposing removes its passive and set bonuses immediately.,ui

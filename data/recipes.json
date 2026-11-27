@@ -1,0 +1,5599 @@
+[
+  {
+    "id": "recipe_immortal_hammer",
+    "name_key": "item_immortal_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "immortal_hammer",
+    "inputs": {
+      "coal_chunk": 6,
+      "cobalt_ingot": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_starlight_anvil",
+    "name_key": "item_starlight_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_anvil",
+    "inputs": {
+      "orichalcum_ore": 6,
+      "sunsteel_ingot": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_eternal_flame",
+    "name_key": "item_eternal_flame_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "eternal_flame",
+    "inputs": {
+      "aether_ore": 6,
+      "ironwood_timber": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_lucky_ring",
+    "name_key": "item_lucky_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "lucky_ring",
+    "inputs": {
+      "silver_ingot": 5,
+      "wyvern_leather": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_necklace_of_life",
+    "name_key": "item_necklace_of_life_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "necklace_of_life",
+    "inputs": {
+      "adamantite_ingot": 5,
+      "silverleaf_herb": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_pioneers_compass",
+    "name_key": "item_pioneers_compass_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "pioneers_compass",
+    "inputs": {
+      "pine_timber": 5,
+      "dragon_lotus": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_first_heros_sword",
+    "name_key": "item_first_heros_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "first_heros_sword",
+    "inputs": {
+      "boar_hide": 6,
+      "philosopher_dust": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_sages_staff",
+    "name_key": "item_sages_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "sages_staff",
+    "inputs": {
+      "astral_weave": 6,
+      "enhance_stone_high": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_scythe_of_plenty",
+    "name_key": "item_scythe_of_plenty_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "scythe_of_plenty",
+    "inputs": {
+      "sunblossom": 5,
+      "awakening_prism": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_founders_crown",
+    "name_key": "item_founders_crown_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "founders_crown",
+    "inputs": {
+      "quicksilver": 7,
+      "orc_tusk": 6,
+      "gold": 5873
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 8102,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_hearth_bellows",
+    "name_key": "item_hearth_bellows_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "hearth_bellows",
+    "inputs": {
+      "mithril_ore": 5,
+      "stariron_ingot": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_ember_tongs",
+    "name_key": "item_ember_tongs_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ember_tongs",
+    "inputs": {
+      "stariron_ore": 4,
+      "oak_timber": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_obsidian_quench_trough",
+    "name_key": "item_obsidian_quench_trough_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "obsidian_quench_trough",
+    "inputs": {
+      "aether_ore": 6,
+      "ironwood_timber": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_guild_charter_seal",
+    "name_key": "item_guild_charter_seal_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "guild_charter_seal",
+    "inputs": {
+      "iron_ingot": 5,
+      "boar_hide": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_merchants_abacus",
+    "name_key": "item_merchants_abacus_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "merchants_abacus",
+    "inputs": {
+      "tempered_steel": 4,
+      "drake_scale": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_seraph_scalpel",
+    "name_key": "item_seraph_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "seraph_scalpel",
+    "inputs": {
+      "orichalcum_ingot": 6,
+      "basic_herb": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_apothecaries_mortar",
+    "name_key": "item_apothecaries_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "apothecaries_mortar",
+    "inputs": {
+      "sunsteel_ingot": 5,
+      "moonpetal": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_windrunner_rudder",
+    "name_key": "item_windrunner_rudder_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "windrunner_rudder",
+    "inputs": {
+      "pine_timber": 6,
+      "dragon_lotus": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_aether_axle",
+    "name_key": "item_aether_axle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "aether_axle",
+    "inputs": {
+      "silverleaf_wood": 6,
+      "quicksilver": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_vanguard_shield_crest",
+    "name_key": "item_vanguard_shield_crest_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "vanguard_shield_crest",
+    "inputs": {
+      "wolf_pelt": 6,
+      "star_distillate": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_warlords_gauntlets",
+    "name_key": "item_warlords_gauntlets_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "warlords_gauntlets",
+    "inputs": {
+      "phoenix_silk": 6,
+      "enhance_stone_mid": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_astral_astrolabe",
+    "name_key": "item_astral_astrolabe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "astral_astrolabe",
+    "inputs": {
+      "silverleaf_herb": 7,
+      "protect_destroy_charm": 6,
+      "gold": 5873
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 8102,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_alembic_of_dawn",
+    "name_key": "item_alembic_of_dawn_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "alembic_of_dawn",
+    "inputs": {
+      "sunblossom": 6,
+      "awakening_prism": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_golden_plowshare",
+    "name_key": "item_golden_plowshare_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "golden_plowshare",
+    "inputs": {
+      "elixir_dew": 5,
+      "goblin_tooth": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_verdant_amulet",
+    "name_key": "item_verdant_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "verdant_amulet",
+    "inputs": {
+      "amber_resin": 5,
+      "bone_shard": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_iron_king_scepter",
+    "name_key": "item_iron_king_scepter_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_king_scepter",
+    "inputs": {
+      "panacea_essence": 7,
+      "gargoyle_stone": 6,
+      "gold": 5873
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 8102,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_steel_imperial_banner",
+    "name_key": "item_steel_imperial_banner_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_imperial_banner",
+    "inputs": {
+      "enhance_stone_high": 7,
+      "lich_phylactery_dust": 6,
+      "gold": 5873
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 8102,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_architects_plumb",
+    "name_key": "item_architects_plumb_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "architects_plumb",
+    "inputs": {
+      "protect_downgrade_seal": 5,
+      "hydra_blood": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_titan_chisel",
+    "name_key": "item_titan_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "titan_chisel",
+    "inputs": {
+      "transcend_core": 6,
+      "abyss_shard": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_citadel_keystone",
+    "name_key": "item_citadel_keystone_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "citadel_keystone",
+    "inputs": {
+      "slime_gel": 6,
+      "quartz_crystal": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_deep_vein_pickaxe",
+    "name_key": "item_deep_vein_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "deep_vein_pickaxe",
+    "inputs": {
+      "harpy_feather": 5,
+      "emerald_shard": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_riverking_rod",
+    "name_key": "item_riverking_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "riverking_rod",
+    "inputs": {
+      "basilisk_venom": 4,
+      "fine_cloth": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_hearthstone_lantern",
+    "name_key": "item_hearthstone_lantern_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "hearthstone_lantern",
+    "inputs": {
+      "griffin_plume": 5,
+      "porcelain_ware": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_crucible_of_stars",
+    "name_key": "item_crucible_of_stars_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "crucible_of_stars",
+    "inputs": {
+      "wyrm_heart": 7,
+      "brass_gear": 6,
+      "gold": 5873
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 8102,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_elixir_chalice",
+    "name_key": "item_elixir_chalice_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "elixir_chalice",
+    "inputs": {
+      "eclipse_feather": 7,
+      "sun_oil": 6,
+      "gold": 5873
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 8102,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_moonlight_mortar",
+    "name_key": "item_moonlight_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "moonlight_mortar",
+    "inputs": {
+      "ruby_shard": 6,
+      "runic_bronze_cog": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_skyship_gyro_core",
+    "name_key": "item_skyship_gyro_core_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "skyship_gyro_core",
+    "inputs": {
+      "diamond_core": 7,
+      "dragonsteel_rivet": 6,
+      "gold": 5873
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 8102,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_silkroad_wheel",
+    "name_key": "item_silkroad_wheel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "silkroad_wheel",
+    "inputs": {
+      "royal_spices": 5,
+      "world_anvil_splinter": 4,
+      "gold": 1115
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1538,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_horizon_sextant",
+    "name_key": "item_horizon_sextant_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "horizon_sextant",
+    "inputs": {
+      "silk_bolt": 6,
+      "origin_spark": 5,
+      "gold": 2565
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3538,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_chronos_hourglass",
+    "name_key": "item_chronos_hourglass_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "chronos_hourglass",
+    "inputs": {
+      "rune_parchment": 8,
+      "copper_ore": 7,
+      "gold": 13403
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 18488,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_primordial_crown",
+    "name_key": "item_primordial_crown_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "primordial_crown",
+    "inputs": {
+      "imperial_velvet": 8,
+      "silver_ore": 7,
+      "gold": 13403
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 18488,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_genesis_anvil",
+    "name_key": "item_genesis_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "genesis_anvil",
+    "inputs": {
+      "sunforge_ember": 8,
+      "mithril_ore": 7,
+      "gold": 13403
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 18488,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_aether_scepter",
+    "name_key": "item_aether_scepter_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "aether_scepter",
+    "inputs": {
+      "ancient_aether_coil": 8,
+      "stariron_ore": 7,
+      "gold": 13403
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 18488,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_world_seal",
+    "name_key": "item_world_seal_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "world_seal",
+    "inputs": {
+      "sovereign_seal_wax": 8,
+      "aether_ore": 7,
+      "gold": 13403
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 18488,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_eternity_banner",
+    "name_key": "item_eternity_banner_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "eternity_banner",
+    "inputs": {
+      "transcendent_alloy": 8,
+      "iron_ingot": 7,
+      "gold": 13403
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 18488,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_ember_signet",
+    "name_key": "item_ember_signet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ember_signet",
+    "inputs": {
+      "sunsteel_ore": 4,
+      "pine_timber": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_silver_medallion",
+    "name_key": "item_silver_medallion_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "silver_medallion",
+    "inputs": {
+      "aether_ore": 4,
+      "ironwood_timber": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_dwarven_mallet",
+    "name_key": "item_dwarven_mallet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "dwarven_mallet",
+    "inputs": {
+      "bronze_ingot": 5,
+      "worldtree_bough": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_runic_pickaxe",
+    "name_key": "item_runic_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "runic_pickaxe",
+    "inputs": {
+      "steel_ingot": 5,
+      "wolf_pelt": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_sun_sickle",
+    "name_key": "item_sun_sickle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "sun_sickle",
+    "inputs": {
+      "tempered_steel": 5,
+      "drake_scale": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_iron_plow",
+    "name_key": "item_iron_plow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_plow",
+    "inputs": {
+      "mithril_ingot": 4,
+      "astral_weave": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_masons_chisel",
+    "name_key": "item_masons_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "masons_chisel",
+    "inputs": {
+      "adamantite_ingot": 5,
+      "silverleaf_herb": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_imperial_trowel",
+    "name_key": "item_imperial_trowel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "imperial_trowel",
+    "inputs": {
+      "sunsteel_ingot": 6,
+      "moonpetal": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_ivory_scalpel",
+    "name_key": "item_ivory_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ivory_scalpel",
+    "inputs": {
+      "oak_timber": 5,
+      "frostmint": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_herbalist_pestle",
+    "name_key": "item_herbalist_pestle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "herbalist_pestle",
+    "inputs": {
+      "ash_timber": 4,
+      "elixir_dew": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_crystal_alembic",
+    "name_key": "item_crystal_alembic_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "crystal_alembic",
+    "inputs": {
+      "silverleaf_wood": 6,
+      "quicksilver": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_phoenix_crucible",
+    "name_key": "item_phoenix_crucible_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "phoenix_crucible",
+    "inputs": {
+      "boar_hide": 7,
+      "philosopher_dust": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_oak_cart_hub",
+    "name_key": "item_oak_cart_hub_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "oak_cart_hub",
+    "inputs": {
+      "wyvern_leather": 3,
+      "panacea_essence": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_ironbound_chassis",
+    "name_key": "item_ironbound_chassis_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ironbound_chassis",
+    "inputs": {
+      "phoenix_silk": 5,
+      "enhance_stone_mid": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_gilded_helm_wheel",
+    "name_key": "item_gilded_helm_wheel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "gilded_helm_wheel",
+    "inputs": {
+      "basic_herb": 6,
+      "enhance_stone_mythic": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_leyline_drive",
+    "name_key": "item_leyline_drive_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "leyline_drive",
+    "inputs": {
+      "bloodroot": 7,
+      "protect_downgrade_seal": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_duke_coronet",
+    "name_key": "item_duke_coronet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "duke_coronet",
+    "inputs": {
+      "sunblossom": 6,
+      "awakening_prism": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_chancellor_rod",
+    "name_key": "item_chancellor_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "chancellor_rod",
+    "inputs": {
+      "dragon_lotus": 6,
+      "reforge_flux": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_treasury_stamp",
+    "name_key": "item_treasury_stamp_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "treasury_stamp",
+    "inputs": {
+      "alchemical_salt": 5,
+      "slime_gel": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_legion_standard",
+    "name_key": "item_legion_standard_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "legion_standard",
+    "inputs": {
+      "amber_resin": 6,
+      "bone_shard": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_sun_tablet",
+    "name_key": "item_sun_tablet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "sun_tablet",
+    "inputs": {
+      "star_distillate": 7,
+      "troll_marrow": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_star_chronometer",
+    "name_key": "item_star_chronometer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "star_chronometer",
+    "inputs": {
+      "enhance_stone_low": 7,
+      "basilisk_venom": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_forge_pendant",
+    "name_key": "item_forge_pendant_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "forge_pendant",
+    "inputs": {
+      "enhance_stone_high": 5,
+      "lich_phylactery_dust": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_wardens_talisman",
+    "name_key": "item_wardens_talisman_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "wardens_talisman",
+    "inputs": {
+      "protect_destroy_charm": 5,
+      "chimera_horn": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_anglers_reel",
+    "name_key": "item_anglers_reel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "anglers_reel",
+    "inputs": {
+      "lucky_quench_oil": 4,
+      "wyrm_heart": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_dragon_anvil",
+    "name_key": "item_dragon_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "dragon_anvil",
+    "inputs": {
+      "transcend_core": 7,
+      "abyss_shard": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_frost_hammer",
+    "name_key": "item_frost_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "frost_hammer",
+    "inputs": {
+      "goblin_tooth": 6,
+      "chronos_sand": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_oathkeeper_blade",
+    "name_key": "item_oathkeeper_blade_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "oathkeeper_blade",
+    "inputs": {
+      "orc_tusk": 6,
+      "ruby_shard": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_sky_piercer_spear",
+    "name_key": "item_sky_piercer_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "sky_piercer_spear",
+    "inputs": {
+      "harpy_feather": 6,
+      "emerald_shard": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_titan_cleaver_axe",
+    "name_key": "item_titan_cleaver_axe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "titan_cleaver_axe",
+    "inputs": {
+      "gargoyle_stone": 6,
+      "star_gem": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_windsong_longbow",
+    "name_key": "item_windsong_longbow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "windsong_longbow",
+    "inputs": {
+      "golem_core": 6,
+      "royal_spices": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_shadowfang_dagger",
+    "name_key": "item_shadowfang_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "shadowfang_dagger",
+    "inputs": {
+      "griffin_plume": 6,
+      "porcelain_ware": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_solstice_staff",
+    "name_key": "item_solstice_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "solstice_staff",
+    "inputs": {
+      "hydra_blood": 7,
+      "glass_lens": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_bastion_helm",
+    "name_key": "item_bastion_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bastion_helm",
+    "inputs": {
+      "titan_plate": 6,
+      "rune_parchment": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_aegis_cuirass",
+    "name_key": "item_aegis_cuirass_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "aegis_cuirass",
+    "inputs": {
+      "eclipse_feather": 7,
+      "sun_oil": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_valiant_buckler",
+    "name_key": "item_valiant_buckler_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "valiant_buckler",
+    "inputs": {
+      "quartz_crystal": 6,
+      "ancient_tablet_frag": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_smithlord_grips",
+    "name_key": "item_smithlord_grips_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "smithlord_grips",
+    "inputs": {
+      "sapphire_shard": 6,
+      "sunforge_ember": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_strider_greaves",
+    "name_key": "item_strider_greaves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "strider_greaves",
+    "inputs": {
+      "diamond_core": 6,
+      "dragonsteel_rivet": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_starweaver_ring",
+    "name_key": "item_starweaver_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starweaver_ring",
+    "inputs": {
+      "fine_cloth": 7,
+      "celestial_prism": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_oracle_locket",
+    "name_key": "item_oracle_locket_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "oracle_locket",
+    "inputs": {
+      "amber_wine": 7,
+      "sovereign_seal_wax": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_ember_compass",
+    "name_key": "item_ember_compass_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ember_compass",
+    "inputs": {
+      "silk_bolt": 6,
+      "origin_spark": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_ancient_hearth_key",
+    "name_key": "item_ancient_hearth_key_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ancient_hearth_key",
+    "inputs": {
+      "brass_gear": 7,
+      "iron_ore": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_voidforge_monolith",
+    "name_key": "item_voidforge_monolith_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "voidforge_monolith",
+    "inputs": {
+      "royal_ink": 8,
+      "tin_ore": 7,
+      "gold": 12630
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 17422,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_ironhearth_sword",
+    "name_key": "item_ironhearth_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ironhearth_sword",
+    "inputs": {
+      "iron_ore": 3,
+      "steel_ingot": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_ironhearth_helm",
+    "name_key": "item_ironhearth_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ironhearth_helm",
+    "inputs": {
+      "copper_ore": 3,
+      "silver_ingot": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_ironhearth_cuirass",
+    "name_key": "item_ironhearth_cuirass_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ironhearth_cuirass",
+    "inputs": {
+      "tin_ore": 3,
+      "tempered_steel": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_silver_lance",
+    "name_key": "item_silver_lance_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "silver_lance",
+    "inputs": {
+      "silver_ore": 4,
+      "mithril_ingot": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_silver_shield",
+    "name_key": "item_silver_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "silver_shield",
+    "inputs": {
+      "gold_ore": 4,
+      "orichalcum_ingot": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_silver_greaves",
+    "name_key": "item_silver_greaves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "silver_greaves",
+    "inputs": {
+      "cobalt_ore": 4,
+      "adamantite_ingot": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_ember_greataxe",
+    "name_key": "item_ember_greataxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ember_greataxe",
+    "inputs": {
+      "orichalcum_ore": 5,
+      "sunsteel_ingot": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_ember_gauntlets",
+    "name_key": "item_ember_gauntlets_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ember_gauntlets",
+    "inputs": {
+      "adamantite_ore": 5,
+      "aetherium_ingot": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_ember_ring",
+    "name_key": "item_ember_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "ember_ring",
+    "inputs": {
+      "stariron_ore": 5,
+      "oak_timber": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_verdant_bow",
+    "name_key": "item_verdant_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "verdant_bow",
+    "inputs": {
+      "void_ore": 4,
+      "ash_timber": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_verdant_boots",
+    "name_key": "item_verdant_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "verdant_boots",
+    "inputs": {
+      "aether_ore": 4,
+      "ironwood_timber": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_verdant_necklace",
+    "name_key": "item_verdant_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "verdant_necklace",
+    "inputs": {
+      "celestial_ore": 4,
+      "silverleaf_wood": 3,
+      "gold": 445
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 614,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_shadow_dagger",
+    "name_key": "item_shadow_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "shadow_dagger",
+    "inputs": {
+      "iron_ingot": 5,
+      "boar_hide": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_shadow_gloves",
+    "name_key": "item_shadow_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "shadow_gloves",
+    "inputs": {
+      "steel_ingot": 5,
+      "wolf_pelt": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_shadow_amulet",
+    "name_key": "item_shadow_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "shadow_amulet",
+    "inputs": {
+      "silver_ingot": 5,
+      "wyvern_leather": 4,
+      "gold": 1036
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1430,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_azure_staff",
+    "name_key": "item_azure_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "azure_staff",
+    "inputs": {
+      "cobalt_ingot": 6,
+      "phoenix_silk": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_azure_circlet",
+    "name_key": "item_azure_circlet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "azure_circlet",
+    "inputs": {
+      "mithril_ingot": 6,
+      "astral_weave": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_azure_ring",
+    "name_key": "item_azure_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "azure_ring",
+    "inputs": {
+      "orichalcum_ingot": 6,
+      "basic_herb": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_dawn_broadblade",
+    "name_key": "item_dawn_broadblade_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "dawn_broadblade",
+    "inputs": {
+      "stariron_ingot": 6,
+      "bloodroot": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_dawn_aegis",
+    "name_key": "item_dawn_aegis_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "dawn_aegis",
+    "inputs": {
+      "sunsteel_ingot": 6,
+      "moonpetal": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_dawn_plate",
+    "name_key": "item_dawn_plate_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "dawn_plate",
+    "inputs": {
+      "aetherium_ingot": 6,
+      "sunblossom": 5,
+      "gold": 2396
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3306,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_wyrmslayer_spear",
+    "name_key": "item_wyrmslayer_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "wyrmslayer_spear",
+    "inputs": {
+      "pine_timber": 7,
+      "dragon_lotus": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_wyrmscale_armor",
+    "name_key": "item_wyrmscale_armor_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "wyrmscale_armor",
+    "inputs": {
+      "ash_timber": 7,
+      "elixir_dew": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_wyrmfang_amulet",
+    "name_key": "item_wyrmfang_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "wyrmfang_amulet",
+    "inputs": {
+      "ironwood_timber": 7,
+      "alchemical_salt": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_obsidian_waraxe",
+    "name_key": "item_obsidian_waraxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "obsidian_waraxe",
+    "inputs": {
+      "worldtree_bough": 7,
+      "amber_resin": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_obsidian_helm",
+    "name_key": "item_obsidian_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "obsidian_helm",
+    "inputs": {
+      "boar_hide": 7,
+      "philosopher_dust": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_obsidian_boots",
+    "name_key": "item_obsidian_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "obsidian_boots",
+    "inputs": {
+      "wolf_pelt": 7,
+      "star_distillate": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_celestial_bow",
+    "name_key": "item_celestial_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "celestial_bow",
+    "inputs": {
+      "drake_scale": 7,
+      "enhance_stone_low": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_celestial_gloves",
+    "name_key": "item_celestial_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "celestial_gloves",
+    "inputs": {
+      "phoenix_silk": 7,
+      "enhance_stone_mid": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_celestial_necklace",
+    "name_key": "item_celestial_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "celestial_necklace",
+    "inputs": {
+      "astral_weave": 7,
+      "enhance_stone_high": 6,
+      "gold": 5514
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 7606,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_void_kris",
+    "name_key": "item_void_kris_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "void_kris",
+    "inputs": {
+      "silverleaf_herb": 8,
+      "protect_destroy_charm": 7,
+      "gold": 12630
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 17422,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_void_ring",
+    "name_key": "item_void_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "void_ring",
+    "inputs": {
+      "bloodroot": 8,
+      "protect_downgrade_seal": 7,
+      "gold": 12630
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 17422,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_void_boots",
+    "name_key": "item_void_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "void_boots",
+    "inputs": {
+      "moonpetal": 8,
+      "lucky_quench_oil": 7,
+      "gold": 12630
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 17422,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_sovereign_excalibur",
+    "name_key": "item_sovereign_excalibur_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "sovereign_excalibur",
+    "inputs": {
+      "frostmint": 8,
+      "transcend_core": 7,
+      "gold": 12630
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 17422,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_sovereign_plate",
+    "name_key": "item_sovereign_plate_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "sovereign_plate",
+    "inputs": {
+      "dragon_lotus": 8,
+      "reforge_flux": 7,
+      "gold": 12630
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 17422,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_sovereign_shield",
+    "name_key": "item_sovereign_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "sovereign_shield",
+    "inputs": {
+      "elixir_dew": 8,
+      "goblin_tooth": 7,
+      "gold": 12630
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 17422,
+      "research_points": 28
+    }
+  },
+  {
+    "id": "recipe_iron_sword",
+    "name_key": "item_iron_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_sword",
+    "inputs": {
+      "iron_ore": 2,
+      "coal_chunk": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_spear",
+    "name_key": "item_iron_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_spear",
+    "inputs": {
+      "copper_ore": 2,
+      "silver_ingot": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_axe",
+    "name_key": "item_iron_axe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_axe",
+    "inputs": {
+      "tin_ore": 2,
+      "tempered_steel": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_bow",
+    "name_key": "item_iron_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_bow",
+    "inputs": {
+      "coal_chunk": 2,
+      "cobalt_ingot": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_dagger",
+    "name_key": "item_iron_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_dagger",
+    "inputs": {
+      "silver_ore": 2,
+      "mithril_ingot": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_staff",
+    "name_key": "item_iron_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_staff",
+    "inputs": {
+      "gold_ore": 2,
+      "orichalcum_ingot": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_helm",
+    "name_key": "item_iron_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_helm",
+    "inputs": {
+      "iron_ore": 2,
+      "coal_chunk": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_armor",
+    "name_key": "item_iron_armor_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_armor",
+    "inputs": {
+      "iron_ore": 2,
+      "coal_chunk": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_shield",
+    "name_key": "item_iron_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_shield",
+    "inputs": {
+      "iron_ore": 2,
+      "coal_chunk": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_gloves",
+    "name_key": "item_iron_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_gloves",
+    "inputs": {
+      "adamantite_ore": 2,
+      "aetherium_ingot": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_boots",
+    "name_key": "item_iron_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_boots",
+    "inputs": {
+      "stariron_ore": 2,
+      "oak_timber": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_ring",
+    "name_key": "item_iron_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_ring",
+    "inputs": {
+      "sunsteel_ore": 2,
+      "pine_timber": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_necklace",
+    "name_key": "item_iron_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_necklace",
+    "inputs": {
+      "void_ore": 2,
+      "ash_timber": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_amulet",
+    "name_key": "item_iron_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_amulet",
+    "inputs": {
+      "aether_ore": 2,
+      "ironwood_timber": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_hammer",
+    "name_key": "item_iron_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_hammer",
+    "inputs": {
+      "iron_ore": 2,
+      "oak_timber": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_anvil",
+    "name_key": "item_iron_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_anvil",
+    "inputs": {
+      "bronze_ingot": 2,
+      "worldtree_bough": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_mining_pickaxe",
+    "name_key": "item_mining_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mining_pickaxe",
+    "inputs": {
+      "iron_ore": 2,
+      "oak_timber": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_fishing_rod",
+    "name_key": "item_iron_fishing_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_fishing_rod",
+    "inputs": {
+      "steel_ingot": 2,
+      "wolf_pelt": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_sickle",
+    "name_key": "item_iron_sickle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_sickle",
+    "inputs": {
+      "silver_ingot": 2,
+      "wyvern_leather": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_plow_mk2",
+    "name_key": "item_iron_plow_mk2_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_plow_mk2",
+    "inputs": {
+      "tempered_steel": 2,
+      "drake_scale": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_chisel",
+    "name_key": "item_iron_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_chisel",
+    "inputs": {
+      "cobalt_ingot": 2,
+      "phoenix_silk": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_masonry_tool",
+    "name_key": "item_iron_masonry_tool_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_masonry_tool",
+    "inputs": {
+      "mithril_ingot": 2,
+      "astral_weave": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_scalpel",
+    "name_key": "item_iron_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_scalpel",
+    "inputs": {
+      "orichalcum_ingot": 2,
+      "basic_herb": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_mortar",
+    "name_key": "item_iron_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_mortar",
+    "inputs": {
+      "adamantite_ingot": 2,
+      "silverleaf_herb": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_alembic",
+    "name_key": "item_iron_alembic_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_alembic",
+    "inputs": {
+      "stariron_ingot": 2,
+      "bloodroot": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_cart_part",
+    "name_key": "item_iron_cart_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_cart_part",
+    "inputs": {
+      "sunsteel_ingot": 2,
+      "moonpetal": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_wagon_part",
+    "name_key": "item_iron_wagon_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_wagon_part",
+    "inputs": {
+      "aetherium_ingot": 2,
+      "sunblossom": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_iron_ship_part",
+    "name_key": "item_iron_ship_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "iron_ship_part",
+    "inputs": {
+      "oak_timber": 2,
+      "frostmint": 1,
+      "gold": 72
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 100,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_sword",
+    "name_key": "item_bronze_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_sword",
+    "inputs": {
+      "copper_ore": 2,
+      "coal_chunk": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_spear",
+    "name_key": "item_bronze_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_spear",
+    "inputs": {
+      "ash_timber": 2,
+      "elixir_dew": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_axe",
+    "name_key": "item_bronze_axe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_axe",
+    "inputs": {
+      "ironwood_timber": 2,
+      "alchemical_salt": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_bow",
+    "name_key": "item_bronze_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_bow",
+    "inputs": {
+      "silverleaf_wood": 2,
+      "quicksilver": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_dagger",
+    "name_key": "item_bronze_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_dagger",
+    "inputs": {
+      "worldtree_bough": 2,
+      "amber_resin": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_staff",
+    "name_key": "item_bronze_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_staff",
+    "inputs": {
+      "boar_hide": 2,
+      "philosopher_dust": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_helm",
+    "name_key": "item_bronze_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_helm",
+    "inputs": {
+      "wolf_pelt": 2,
+      "star_distillate": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_armor",
+    "name_key": "item_bronze_armor_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_armor",
+    "inputs": {
+      "wyvern_leather": 2,
+      "panacea_essence": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_shield",
+    "name_key": "item_bronze_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_shield",
+    "inputs": {
+      "drake_scale": 2,
+      "enhance_stone_low": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_gloves",
+    "name_key": "item_bronze_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_gloves",
+    "inputs": {
+      "phoenix_silk": 2,
+      "enhance_stone_mid": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_boots",
+    "name_key": "item_bronze_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_boots",
+    "inputs": {
+      "astral_weave": 2,
+      "enhance_stone_high": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_ring",
+    "name_key": "item_bronze_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_ring",
+    "inputs": {
+      "basic_herb": 2,
+      "enhance_stone_mythic": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_necklace",
+    "name_key": "item_bronze_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_necklace",
+    "inputs": {
+      "silverleaf_herb": 2,
+      "protect_destroy_charm": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_amulet",
+    "name_key": "item_bronze_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_amulet",
+    "inputs": {
+      "bloodroot": 2,
+      "protect_downgrade_seal": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_hammer",
+    "name_key": "item_bronze_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_hammer",
+    "inputs": {
+      "copper_ore": 2,
+      "oak_timber": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_anvil",
+    "name_key": "item_bronze_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_anvil",
+    "inputs": {
+      "sunblossom": 2,
+      "awakening_prism": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_pickaxe",
+    "name_key": "item_bronze_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_pickaxe",
+    "inputs": {
+      "frostmint": 2,
+      "transcend_core": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_fishing_rod",
+    "name_key": "item_bronze_fishing_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_fishing_rod",
+    "inputs": {
+      "dragon_lotus": 2,
+      "reforge_flux": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_sickle",
+    "name_key": "item_bronze_sickle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_sickle",
+    "inputs": {
+      "elixir_dew": 2,
+      "goblin_tooth": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_plow",
+    "name_key": "item_bronze_plow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_plow",
+    "inputs": {
+      "alchemical_salt": 2,
+      "slime_gel": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_chisel",
+    "name_key": "item_bronze_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_chisel",
+    "inputs": {
+      "quicksilver": 2,
+      "orc_tusk": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_masonry_tool",
+    "name_key": "item_bronze_masonry_tool_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_masonry_tool",
+    "inputs": {
+      "amber_resin": 2,
+      "bone_shard": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_scalpel",
+    "name_key": "item_bronze_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_scalpel",
+    "inputs": {
+      "philosopher_dust": 2,
+      "harpy_feather": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_mortar",
+    "name_key": "item_bronze_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_mortar",
+    "inputs": {
+      "star_distillate": 2,
+      "troll_marrow": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_alembic",
+    "name_key": "item_bronze_alembic_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_alembic",
+    "inputs": {
+      "panacea_essence": 2,
+      "gargoyle_stone": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_cart_part",
+    "name_key": "item_bronze_cart_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_cart_part",
+    "inputs": {
+      "enhance_stone_low": 2,
+      "basilisk_venom": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_wagon_part",
+    "name_key": "item_bronze_wagon_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_wagon_part",
+    "inputs": {
+      "enhance_stone_mid": 2,
+      "golem_core": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_bronze_ship_part",
+    "name_key": "item_bronze_ship_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "bronze_ship_part",
+    "inputs": {
+      "enhance_stone_high": 2,
+      "lich_phylactery_dust": 1,
+      "gold": 79
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 110,
+      "research_points": 4
+    }
+  },
+  {
+    "id": "recipe_steel_sword",
+    "name_key": "item_steel_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_sword",
+    "inputs": {
+      "enhance_stone_mythic": 3,
+      "griffin_plume": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_spear",
+    "name_key": "item_steel_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_spear",
+    "inputs": {
+      "protect_destroy_charm": 3,
+      "chimera_horn": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_axe",
+    "name_key": "item_steel_axe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_axe",
+    "inputs": {
+      "protect_downgrade_seal": 3,
+      "hydra_blood": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_bow",
+    "name_key": "item_steel_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_bow",
+    "inputs": {
+      "lucky_quench_oil": 3,
+      "wyrm_heart": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_dagger",
+    "name_key": "item_steel_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_dagger",
+    "inputs": {
+      "awakening_prism": 3,
+      "titan_plate": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_staff",
+    "name_key": "item_steel_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_staff",
+    "inputs": {
+      "transcend_core": 3,
+      "abyss_shard": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_helm",
+    "name_key": "item_steel_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_helm",
+    "inputs": {
+      "reforge_flux": 3,
+      "eclipse_feather": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_armor",
+    "name_key": "item_steel_armor_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_armor",
+    "inputs": {
+      "goblin_tooth": 3,
+      "chronos_sand": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_shield",
+    "name_key": "item_steel_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_shield",
+    "inputs": {
+      "slime_gel": 3,
+      "quartz_crystal": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_gloves",
+    "name_key": "item_steel_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_gloves",
+    "inputs": {
+      "orc_tusk": 3,
+      "ruby_shard": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_boots",
+    "name_key": "item_steel_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_boots",
+    "inputs": {
+      "bone_shard": 3,
+      "sapphire_shard": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_ring",
+    "name_key": "item_steel_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_ring",
+    "inputs": {
+      "harpy_feather": 3,
+      "emerald_shard": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_necklace",
+    "name_key": "item_steel_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_necklace",
+    "inputs": {
+      "troll_marrow": 3,
+      "diamond_core": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_amulet",
+    "name_key": "item_steel_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_amulet",
+    "inputs": {
+      "gargoyle_stone": 3,
+      "star_gem": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_hammer",
+    "name_key": "item_steel_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_hammer",
+    "inputs": {
+      "basilisk_venom": 3,
+      "fine_cloth": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_anvil",
+    "name_key": "item_steel_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_anvil",
+    "inputs": {
+      "golem_core": 3,
+      "royal_spices": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_pickaxe",
+    "name_key": "item_steel_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_pickaxe",
+    "inputs": {
+      "lich_phylactery_dust": 3,
+      "amber_wine": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_fishing_rod",
+    "name_key": "item_steel_fishing_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_fishing_rod",
+    "inputs": {
+      "griffin_plume": 3,
+      "porcelain_ware": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_sickle",
+    "name_key": "item_steel_sickle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_sickle",
+    "inputs": {
+      "chimera_horn": 3,
+      "silk_bolt": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_plow",
+    "name_key": "item_steel_plow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_plow",
+    "inputs": {
+      "hydra_blood": 3,
+      "glass_lens": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_chisel",
+    "name_key": "item_steel_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_chisel",
+    "inputs": {
+      "wyrm_heart": 3,
+      "brass_gear": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_masonry_tool",
+    "name_key": "item_steel_masonry_tool_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_masonry_tool",
+    "inputs": {
+      "titan_plate": 3,
+      "rune_parchment": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_scalpel",
+    "name_key": "item_steel_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_scalpel",
+    "inputs": {
+      "abyss_shard": 3,
+      "royal_ink": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_mortar",
+    "name_key": "item_steel_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_mortar",
+    "inputs": {
+      "eclipse_feather": 3,
+      "sun_oil": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_alembic",
+    "name_key": "item_steel_alembic_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_alembic",
+    "inputs": {
+      "chronos_sand": 3,
+      "imperial_velvet": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_cart_part",
+    "name_key": "item_steel_cart_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_cart_part",
+    "inputs": {
+      "quartz_crystal": 3,
+      "ancient_tablet_frag": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_wagon_part",
+    "name_key": "item_steel_wagon_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_wagon_part",
+    "inputs": {
+      "ruby_shard": 3,
+      "runic_bronze_cog": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_steel_ship_part",
+    "name_key": "item_steel_ship_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "steel_ship_part",
+    "inputs": {
+      "sapphire_shard": 3,
+      "sunforge_ember": 2,
+      "gold": 189
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 262,
+      "research_points": 8
+    }
+  },
+  {
+    "id": "recipe_cobalt_sword",
+    "name_key": "item_cobalt_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_sword",
+    "inputs": {
+      "emerald_shard": 4,
+      "star_compass_needle": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_spear",
+    "name_key": "item_cobalt_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_spear",
+    "inputs": {
+      "diamond_core": 4,
+      "dragonsteel_rivet": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_axe",
+    "name_key": "item_cobalt_axe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_axe",
+    "inputs": {
+      "star_gem": 4,
+      "ancient_aether_coil": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_bow",
+    "name_key": "item_cobalt_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_bow",
+    "inputs": {
+      "fine_cloth": 4,
+      "celestial_prism": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_dagger",
+    "name_key": "item_cobalt_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_dagger",
+    "inputs": {
+      "royal_spices": 4,
+      "world_anvil_splinter": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_staff",
+    "name_key": "item_cobalt_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_staff",
+    "inputs": {
+      "amber_wine": 4,
+      "sovereign_seal_wax": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_helm",
+    "name_key": "item_cobalt_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_helm",
+    "inputs": {
+      "porcelain_ware": 4,
+      "eternity_thread": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_armor",
+    "name_key": "item_cobalt_armor_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_armor",
+    "inputs": {
+      "silk_bolt": 4,
+      "origin_spark": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_shield",
+    "name_key": "item_cobalt_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_shield",
+    "inputs": {
+      "glass_lens": 4,
+      "transcendent_alloy": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_gloves",
+    "name_key": "item_cobalt_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_gloves",
+    "inputs": {
+      "brass_gear": 4,
+      "iron_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_boots",
+    "name_key": "item_cobalt_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_boots",
+    "inputs": {
+      "rune_parchment": 4,
+      "copper_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_ring",
+    "name_key": "item_cobalt_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_ring",
+    "inputs": {
+      "royal_ink": 4,
+      "tin_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_necklace",
+    "name_key": "item_cobalt_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_necklace",
+    "inputs": {
+      "sun_oil": 4,
+      "coal_chunk": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_amulet",
+    "name_key": "item_cobalt_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_amulet",
+    "inputs": {
+      "imperial_velvet": 4,
+      "silver_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_hammer",
+    "name_key": "item_cobalt_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_hammer",
+    "inputs": {
+      "ancient_tablet_frag": 4,
+      "gold_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_anvil",
+    "name_key": "item_cobalt_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_anvil",
+    "inputs": {
+      "runic_bronze_cog": 4,
+      "cobalt_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_pickaxe",
+    "name_key": "item_cobalt_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_pickaxe",
+    "inputs": {
+      "sunforge_ember": 4,
+      "mithril_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_fishing_rod",
+    "name_key": "item_cobalt_fishing_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_fishing_rod",
+    "inputs": {
+      "star_compass_needle": 4,
+      "orichalcum_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_sickle",
+    "name_key": "item_cobalt_sickle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_sickle",
+    "inputs": {
+      "dragonsteel_rivet": 4,
+      "adamantite_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_plow",
+    "name_key": "item_cobalt_plow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_plow",
+    "inputs": {
+      "ancient_aether_coil": 4,
+      "stariron_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_chisel",
+    "name_key": "item_cobalt_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_chisel",
+    "inputs": {
+      "celestial_prism": 4,
+      "sunsteel_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_masonry_tool",
+    "name_key": "item_cobalt_masonry_tool_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_masonry_tool",
+    "inputs": {
+      "world_anvil_splinter": 4,
+      "void_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_scalpel",
+    "name_key": "item_cobalt_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_scalpel",
+    "inputs": {
+      "sovereign_seal_wax": 4,
+      "aether_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_mortar",
+    "name_key": "item_cobalt_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_mortar",
+    "inputs": {
+      "eternity_thread": 4,
+      "celestial_ore": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_alembic",
+    "name_key": "item_cobalt_alembic_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_alembic",
+    "inputs": {
+      "origin_spark": 4,
+      "bronze_ingot": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_cart_part",
+    "name_key": "item_cobalt_cart_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_cart_part",
+    "inputs": {
+      "transcendent_alloy": 4,
+      "iron_ingot": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_wagon_part",
+    "name_key": "item_cobalt_wagon_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_wagon_part",
+    "inputs": {
+      "iron_ore": 4,
+      "steel_ingot": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_cobalt_ship_part",
+    "name_key": "item_cobalt_ship_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "cobalt_ship_part",
+    "inputs": {
+      "copper_ore": 4,
+      "silver_ingot": 3,
+      "gold": 481
+    },
+    "requires_research": false,
+    "research_cost": {
+      "gold": 664,
+      "research_points": 12
+    }
+  },
+  {
+    "id": "recipe_mithril_sword",
+    "name_key": "item_mithril_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_sword",
+    "inputs": {
+      "tin_ore": 5,
+      "tempered_steel": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_spear",
+    "name_key": "item_mithril_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_spear",
+    "inputs": {
+      "coal_chunk": 5,
+      "cobalt_ingot": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_axe",
+    "name_key": "item_mithril_axe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_axe",
+    "inputs": {
+      "silver_ore": 5,
+      "mithril_ingot": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_bow",
+    "name_key": "item_mithril_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_bow",
+    "inputs": {
+      "gold_ore": 5,
+      "orichalcum_ingot": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_dagger",
+    "name_key": "item_mithril_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_dagger",
+    "inputs": {
+      "cobalt_ore": 5,
+      "adamantite_ingot": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_staff",
+    "name_key": "item_mithril_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_staff",
+    "inputs": {
+      "mithril_ore": 5,
+      "stariron_ingot": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_helm",
+    "name_key": "item_mithril_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_helm",
+    "inputs": {
+      "orichalcum_ore": 5,
+      "sunsteel_ingot": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_armor",
+    "name_key": "item_mithril_armor_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_armor",
+    "inputs": {
+      "adamantite_ore": 5,
+      "aetherium_ingot": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_shield",
+    "name_key": "item_mithril_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_shield",
+    "inputs": {
+      "stariron_ore": 5,
+      "oak_timber": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_gloves",
+    "name_key": "item_mithril_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_gloves",
+    "inputs": {
+      "sunsteel_ore": 5,
+      "pine_timber": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_boots",
+    "name_key": "item_mithril_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_boots",
+    "inputs": {
+      "void_ore": 5,
+      "ash_timber": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_ring",
+    "name_key": "item_mithril_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_ring",
+    "inputs": {
+      "aether_ore": 5,
+      "ironwood_timber": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_necklace",
+    "name_key": "item_mithril_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_necklace",
+    "inputs": {
+      "celestial_ore": 5,
+      "silverleaf_wood": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_amulet",
+    "name_key": "item_mithril_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_amulet",
+    "inputs": {
+      "bronze_ingot": 5,
+      "worldtree_bough": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_hammer",
+    "name_key": "item_mithril_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_hammer",
+    "inputs": {
+      "iron_ingot": 5,
+      "boar_hide": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_anvil",
+    "name_key": "item_mithril_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_anvil",
+    "inputs": {
+      "steel_ingot": 5,
+      "wolf_pelt": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_pickaxe",
+    "name_key": "item_mithril_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_pickaxe",
+    "inputs": {
+      "silver_ingot": 5,
+      "wyvern_leather": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_fishing_rod",
+    "name_key": "item_mithril_fishing_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_fishing_rod",
+    "inputs": {
+      "tempered_steel": 5,
+      "drake_scale": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_sickle",
+    "name_key": "item_mithril_sickle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_sickle",
+    "inputs": {
+      "cobalt_ingot": 5,
+      "phoenix_silk": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_plow",
+    "name_key": "item_mithril_plow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_plow",
+    "inputs": {
+      "mithril_ingot": 5,
+      "astral_weave": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_chisel",
+    "name_key": "item_mithril_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_chisel",
+    "inputs": {
+      "orichalcum_ingot": 5,
+      "basic_herb": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_masonry_tool",
+    "name_key": "item_mithril_masonry_tool_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_masonry_tool",
+    "inputs": {
+      "adamantite_ingot": 5,
+      "silverleaf_herb": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_scalpel",
+    "name_key": "item_mithril_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_scalpel",
+    "inputs": {
+      "stariron_ingot": 5,
+      "bloodroot": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_mortar",
+    "name_key": "item_mithril_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_mortar",
+    "inputs": {
+      "sunsteel_ingot": 5,
+      "moonpetal": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_alembic",
+    "name_key": "item_mithril_alembic_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_alembic",
+    "inputs": {
+      "aetherium_ingot": 5,
+      "sunblossom": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_cart_part",
+    "name_key": "item_mithril_cart_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_cart_part",
+    "inputs": {
+      "oak_timber": 5,
+      "frostmint": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_wagon_part",
+    "name_key": "item_mithril_wagon_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_wagon_part",
+    "inputs": {
+      "pine_timber": 5,
+      "dragon_lotus": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_mithril_ship_part",
+    "name_key": "item_mithril_ship_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "mithril_ship_part",
+    "inputs": {
+      "ash_timber": 5,
+      "elixir_dew": 4,
+      "gold": 1191
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 1644,
+      "research_points": 16
+    }
+  },
+  {
+    "id": "recipe_orichalcum_sword",
+    "name_key": "item_orichalcum_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_sword",
+    "inputs": {
+      "ironwood_timber": 6,
+      "alchemical_salt": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_spear",
+    "name_key": "item_orichalcum_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_spear",
+    "inputs": {
+      "silverleaf_wood": 6,
+      "quicksilver": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_axe",
+    "name_key": "item_orichalcum_axe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_axe",
+    "inputs": {
+      "worldtree_bough": 6,
+      "amber_resin": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_bow",
+    "name_key": "item_orichalcum_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_bow",
+    "inputs": {
+      "boar_hide": 6,
+      "philosopher_dust": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_dagger",
+    "name_key": "item_orichalcum_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_dagger",
+    "inputs": {
+      "wolf_pelt": 6,
+      "star_distillate": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_staff",
+    "name_key": "item_orichalcum_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_staff",
+    "inputs": {
+      "wyvern_leather": 6,
+      "panacea_essence": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_helm",
+    "name_key": "item_orichalcum_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_helm",
+    "inputs": {
+      "drake_scale": 6,
+      "enhance_stone_low": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_armor",
+    "name_key": "item_orichalcum_armor_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_armor",
+    "inputs": {
+      "phoenix_silk": 6,
+      "enhance_stone_mid": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_shield",
+    "name_key": "item_orichalcum_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_shield",
+    "inputs": {
+      "astral_weave": 6,
+      "enhance_stone_high": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_gloves",
+    "name_key": "item_orichalcum_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_gloves",
+    "inputs": {
+      "basic_herb": 6,
+      "enhance_stone_mythic": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_boots",
+    "name_key": "item_orichalcum_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_boots",
+    "inputs": {
+      "silverleaf_herb": 6,
+      "protect_destroy_charm": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_ring",
+    "name_key": "item_orichalcum_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_ring",
+    "inputs": {
+      "bloodroot": 6,
+      "protect_downgrade_seal": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_necklace",
+    "name_key": "item_orichalcum_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_necklace",
+    "inputs": {
+      "moonpetal": 6,
+      "lucky_quench_oil": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_amulet",
+    "name_key": "item_orichalcum_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_amulet",
+    "inputs": {
+      "sunblossom": 6,
+      "awakening_prism": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_hammer",
+    "name_key": "item_orichalcum_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_hammer",
+    "inputs": {
+      "frostmint": 6,
+      "transcend_core": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_anvil",
+    "name_key": "item_orichalcum_anvil_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_anvil",
+    "inputs": {
+      "dragon_lotus": 6,
+      "reforge_flux": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_pickaxe",
+    "name_key": "item_orichalcum_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_pickaxe",
+    "inputs": {
+      "elixir_dew": 6,
+      "goblin_tooth": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_fishing_rod",
+    "name_key": "item_orichalcum_fishing_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_fishing_rod",
+    "inputs": {
+      "alchemical_salt": 6,
+      "slime_gel": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_sickle",
+    "name_key": "item_orichalcum_sickle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_sickle",
+    "inputs": {
+      "quicksilver": 6,
+      "orc_tusk": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_plow",
+    "name_key": "item_orichalcum_plow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_plow",
+    "inputs": {
+      "amber_resin": 6,
+      "bone_shard": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_chisel",
+    "name_key": "item_orichalcum_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_chisel",
+    "inputs": {
+      "philosopher_dust": 6,
+      "harpy_feather": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_masonry_tool",
+    "name_key": "item_orichalcum_masonry_tool_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_masonry_tool",
+    "inputs": {
+      "star_distillate": 6,
+      "troll_marrow": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_scalpel",
+    "name_key": "item_orichalcum_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_scalpel",
+    "inputs": {
+      "panacea_essence": 6,
+      "gargoyle_stone": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_mortar",
+    "name_key": "item_orichalcum_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_mortar",
+    "inputs": {
+      "enhance_stone_low": 6,
+      "basilisk_venom": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_alembic",
+    "name_key": "item_orichalcum_alembic_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_alembic",
+    "inputs": {
+      "enhance_stone_mid": 6,
+      "golem_core": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_cart_part",
+    "name_key": "item_orichalcum_cart_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_cart_part",
+    "inputs": {
+      "enhance_stone_high": 6,
+      "lich_phylactery_dust": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_wagon_part",
+    "name_key": "item_orichalcum_wagon_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_wagon_part",
+    "inputs": {
+      "enhance_stone_mythic": 6,
+      "griffin_plume": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_orichalcum_ship_part",
+    "name_key": "item_orichalcum_ship_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "orichalcum_ship_part",
+    "inputs": {
+      "protect_destroy_charm": 6,
+      "chimera_horn": 5,
+      "gold": 2898
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 3998,
+      "research_points": 20
+    }
+  },
+  {
+    "id": "recipe_starlight_sword",
+    "name_key": "item_starlight_sword_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_sword",
+    "inputs": {
+      "protect_downgrade_seal": 7,
+      "hydra_blood": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_spear",
+    "name_key": "item_starlight_spear_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_spear",
+    "inputs": {
+      "lucky_quench_oil": 7,
+      "wyrm_heart": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_axe",
+    "name_key": "item_starlight_axe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_axe",
+    "inputs": {
+      "awakening_prism": 7,
+      "titan_plate": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_bow",
+    "name_key": "item_starlight_bow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_bow",
+    "inputs": {
+      "transcend_core": 7,
+      "abyss_shard": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_dagger",
+    "name_key": "item_starlight_dagger_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_dagger",
+    "inputs": {
+      "reforge_flux": 7,
+      "eclipse_feather": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_staff",
+    "name_key": "item_starlight_staff_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_staff",
+    "inputs": {
+      "goblin_tooth": 7,
+      "chronos_sand": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_helm",
+    "name_key": "item_starlight_helm_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_helm",
+    "inputs": {
+      "slime_gel": 7,
+      "quartz_crystal": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_armor",
+    "name_key": "item_starlight_armor_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_armor",
+    "inputs": {
+      "orc_tusk": 7,
+      "ruby_shard": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_shield",
+    "name_key": "item_starlight_shield_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_shield",
+    "inputs": {
+      "bone_shard": 7,
+      "sapphire_shard": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_gloves",
+    "name_key": "item_starlight_gloves_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_gloves",
+    "inputs": {
+      "harpy_feather": 7,
+      "emerald_shard": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_boots",
+    "name_key": "item_starlight_boots_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_boots",
+    "inputs": {
+      "troll_marrow": 7,
+      "diamond_core": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_ring",
+    "name_key": "item_starlight_ring_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_ring",
+    "inputs": {
+      "gargoyle_stone": 7,
+      "star_gem": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_necklace",
+    "name_key": "item_starlight_necklace_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_necklace",
+    "inputs": {
+      "basilisk_venom": 7,
+      "fine_cloth": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_amulet",
+    "name_key": "item_starlight_amulet_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_amulet",
+    "inputs": {
+      "golem_core": 7,
+      "royal_spices": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_hammer",
+    "name_key": "item_starlight_hammer_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_hammer",
+    "inputs": {
+      "lich_phylactery_dust": 7,
+      "amber_wine": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_anvil_mk2",
+    "name_key": "item_starlight_anvil_mk2_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_anvil_mk2",
+    "inputs": {
+      "griffin_plume": 7,
+      "porcelain_ware": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_pickaxe",
+    "name_key": "item_starlight_pickaxe_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_pickaxe",
+    "inputs": {
+      "chimera_horn": 7,
+      "silk_bolt": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_fishing_rod",
+    "name_key": "item_starlight_fishing_rod_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_fishing_rod",
+    "inputs": {
+      "hydra_blood": 7,
+      "glass_lens": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_sickle",
+    "name_key": "item_starlight_sickle_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_sickle",
+    "inputs": {
+      "wyrm_heart": 7,
+      "brass_gear": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_plow",
+    "name_key": "item_starlight_plow_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_plow",
+    "inputs": {
+      "titan_plate": 7,
+      "rune_parchment": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_chisel",
+    "name_key": "item_starlight_chisel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_chisel",
+    "inputs": {
+      "abyss_shard": 7,
+      "royal_ink": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_masonry_tool",
+    "name_key": "item_starlight_masonry_tool_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_masonry_tool",
+    "inputs": {
+      "eclipse_feather": 7,
+      "sun_oil": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_scalpel",
+    "name_key": "item_starlight_scalpel_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_scalpel",
+    "inputs": {
+      "chronos_sand": 7,
+      "imperial_velvet": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_mortar",
+    "name_key": "item_starlight_mortar_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_mortar",
+    "inputs": {
+      "quartz_crystal": 7,
+      "ancient_tablet_frag": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_alembic",
+    "name_key": "item_starlight_alembic_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_alembic",
+    "inputs": {
+      "ruby_shard": 7,
+      "runic_bronze_cog": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_cart_part",
+    "name_key": "item_starlight_cart_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_cart_part",
+    "inputs": {
+      "sapphire_shard": 7,
+      "sunforge_ember": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_wagon_part",
+    "name_key": "item_starlight_wagon_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_wagon_part",
+    "inputs": {
+      "emerald_shard": 7,
+      "star_compass_needle": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_starlight_ship_part",
+    "name_key": "item_starlight_ship_part_name",
+    "recipe_type": "craft",
+    "output_type": "item",
+    "output_id": "starlight_ship_part",
+    "inputs": {
+      "diamond_core": 7,
+      "dragonsteel_rivet": 6,
+      "gold": 6594
+    },
+    "requires_research": true,
+    "research_cost": {
+      "gold": 9096,
+      "research_points": 24
+    }
+  },
+  {
+    "id": "recipe_smelt_bronze",
+    "name_key": "mat_bronze_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "bronze_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "copper_ore": 2,
+      "tin_ore": 1,
+      "coal_chunk": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_iron",
+    "name_key": "mat_iron_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "iron_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "iron_ore": 3,
+      "coal_chunk": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_steel",
+    "name_key": "mat_steel_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "steel_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "iron_ingot": 2,
+      "coal_chunk": 2
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_silver",
+    "name_key": "mat_silver_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "silver_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "silver_ore": 3,
+      "coal_chunk": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_tempered",
+    "name_key": "mat_tempered_steel_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "tempered_steel",
+    "output_qty": 2,
+    "inputs": {
+      "steel_ingot": 2,
+      "quicksilver": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_cobalt",
+    "name_key": "mat_cobalt_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "cobalt_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "cobalt_ore": 3,
+      "coal_chunk": 2
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_mithril",
+    "name_key": "mat_mithril_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "mithril_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "mithril_ore": 3,
+      "alchemical_salt": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_orichalcum",
+    "name_key": "mat_orichalcum_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "orichalcum_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "orichalcum_ore": 3,
+      "gold_ore": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_adamantite",
+    "name_key": "mat_adamantite_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "adamantite_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "adamantite_ore": 3,
+      "tempered_steel": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_stariron",
+    "name_key": "mat_stariron_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "stariron_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "stariron_ore": 3,
+      "star_distillate": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_sunsteel",
+    "name_key": "mat_sunsteel_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "sunsteel_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "sunsteel_ore": 3,
+      "sunforge_ember": 1
+    },
+    "requires_research": false
+  },
+  {
+    "id": "recipe_smelt_aetherium",
+    "name_key": "mat_aetherium_ingot_name",
+    "recipe_type": "smelt",
+    "output_type": "material",
+    "output_id": "aetherium_ingot",
+    "output_qty": 2,
+    "inputs": {
+      "aether_ore": 3,
+      "celestial_ore": 1
+    },
+    "requires_research": false
+  }
+]

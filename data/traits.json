@@ -1,0 +1,706 @@
+[
+  {
+    "id": "iron_will",
+    "name_key": "trait_iron_will_name",
+    "name_ko": "강철 의지",
+    "name_en": "Iron Will",
+    "combat_bonus": {
+      "atk_pct": 0.0,
+      "def_pct": 0.12,
+      "hp_pct": 0.08
+    }
+  },
+  {
+    "id": "keen_edge",
+    "name_key": "trait_keen_edge_name",
+    "name_ko": "예리한 감각",
+    "name_en": "Keen Edge",
+    "combat_bonus": {
+      "atk_pct": 0.12,
+      "def_pct": 0.0,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "sturdy_frame",
+    "name_key": "trait_sturdy_frame_name",
+    "name_ko": "강건한 체격",
+    "name_en": "Sturdy Frame",
+    "combat_bonus": {
+      "atk_pct": 0.0,
+      "def_pct": 0.06,
+      "hp_pct": 0.15
+    }
+  },
+  {
+    "id": "swift_stride",
+    "name_key": "trait_swift_stride_name",
+    "name_ko": "민첩한 발걸음",
+    "name_en": "Swift Stride",
+    "combat_bonus": {
+      "atk_pct": 0.08,
+      "def_pct": 0.05,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "dragon_heart",
+    "name_key": "trait_dragon_heart_name",
+    "name_ko": "용의 심장",
+    "name_en": "Dragon Heart",
+    "combat_bonus": {
+      "atk_pct": 0.15,
+      "def_pct": 0.1,
+      "hp_pct": 0.12
+    }
+  },
+  {
+    "id": "lucky_finder",
+    "name_key": "trait_lucky_finder_name",
+    "name_ko": "행운의 탐색가",
+    "name_en": "Lucky Finder",
+    "combat_bonus": {
+      "atk_pct": 0.05,
+      "def_pct": 0.05,
+      "hp_pct": 0.05
+    }
+  },
+  {
+    "id": "frugal_scout",
+    "name_key": "trait_frugal_scout_name",
+    "name_ko": "알뜰한 정찰병",
+    "name_en": "Frugal Scout",
+    "combat_bonus": {
+      "atk_pct": 0.04,
+      "def_pct": 0.08,
+      "hp_pct": 0.06
+    }
+  },
+  {
+    "id": "guild_veteran",
+    "name_key": "trait_guild_veteran_name",
+    "name_ko": "길드 베테랑",
+    "name_en": "Guild Veteran",
+    "combat_bonus": {
+      "atk_pct": 0.1,
+      "def_pct": 0.1,
+      "hp_pct": 0.1
+    }
+  },
+  {
+    "id": "forge_blessed",
+    "name_key": "trait_forge_blessed_name",
+    "name_ko": "화로 축복",
+    "name_en": "Forge-Blessed",
+    "combat_bonus": {
+      "atk_pct": 0.11,
+      "def_pct": 0.08,
+      "hp_pct": 0.05
+    }
+  },
+  {
+    "id": "field_surgeon",
+    "name_key": "trait_field_surgeon_name",
+    "name_ko": "야전 치유 감각",
+    "name_en": "Field Surgeon",
+    "combat_bonus": {
+      "atk_pct": 0.02,
+      "def_pct": 0.08,
+      "hp_pct": 0.12
+    }
+  },
+  {
+    "id": "caravan_protector",
+    "name_key": "trait_caravan_protector_name",
+    "name_ko": "상단 호위 전문가",
+    "name_en": "Caravan Protector",
+    "combat_bonus": {
+      "atk_pct": 0.07,
+      "def_pct": 0.12,
+      "hp_pct": 0.08
+    }
+  },
+  {
+    "id": "ruin_scholar",
+    "name_key": "trait_ruin_scholar_name",
+    "name_ko": "유적 학자",
+    "name_en": "Ruin Scholar",
+    "combat_bonus": {
+      "atk_pct": 0.09,
+      "def_pct": 0.05,
+      "hp_pct": 0.06
+    }
+  },
+  {
+    "id": "undead_bane",
+    "name_key": "trait_undead_bane_name",
+    "name_ko": "언데드 학살자",
+    "name_en": "Undead Bane",
+    "combat_bonus": {
+      "atk_pct": 0.14,
+      "def_pct": 0.04,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "beast_tracker",
+    "name_key": "trait_beast_tracker_name",
+    "name_ko": "야수 추적자",
+    "name_en": "Beast Tracker",
+    "combat_bonus": {
+      "atk_pct": 0.13,
+      "def_pct": 0.03,
+      "hp_pct": 0.04
+    }
+  },
+  {
+    "id": "arcane_ward",
+    "name_key": "trait_arcane_ward_name",
+    "name_ko": "마력 저항체",
+    "name_en": "Arcane Ward",
+    "combat_bonus": {
+      "atk_pct": 0.03,
+      "def_pct": 0.14,
+      "hp_pct": 0.08
+    }
+  },
+  {
+    "id": "fearless_leader",
+    "name_key": "trait_fearless_leader_name",
+    "name_ko": "두려움 없는 지휘관",
+    "name_en": "Fearless Leader",
+    "combat_bonus": {
+      "atk_pct": 0.12,
+      "def_pct": 0.12,
+      "hp_pct": 0.1
+    }
+  },
+  {
+    "id": "born_iron_will",
+    "name_key": "trait_born_iron_will_name",
+    "name_ko": "타고난 강철 의지",
+    "name_en": "Innate Iron Will",
+    "combat_bonus": {
+      "atk_pct": 0.0,
+      "def_pct": 0.138,
+      "hp_pct": 0.092
+    }
+  },
+  {
+    "id": "born_keen_edge",
+    "name_key": "trait_born_keen_edge_name",
+    "name_ko": "타고난 예리한 감각",
+    "name_en": "Innate Keen Edge",
+    "combat_bonus": {
+      "atk_pct": 0.138,
+      "def_pct": 0.0,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "born_sturdy_frame",
+    "name_key": "trait_born_sturdy_frame_name",
+    "name_ko": "타고난 강건한 체격",
+    "name_en": "Innate Sturdy Frame",
+    "combat_bonus": {
+      "atk_pct": 0.0,
+      "def_pct": 0.069,
+      "hp_pct": 0.172
+    }
+  },
+  {
+    "id": "born_swift_stride",
+    "name_key": "trait_born_swift_stride_name",
+    "name_ko": "타고난 민첩한 발걸음",
+    "name_en": "Innate Swift Stride",
+    "combat_bonus": {
+      "atk_pct": 0.092,
+      "def_pct": 0.057,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "born_dragon_heart",
+    "name_key": "trait_born_dragon_heart_name",
+    "name_ko": "타고난 용의 심장",
+    "name_en": "Innate Dragon Heart",
+    "combat_bonus": {
+      "atk_pct": 0.172,
+      "def_pct": 0.115,
+      "hp_pct": 0.138
+    }
+  },
+  {
+    "id": "born_lucky_finder",
+    "name_key": "trait_born_lucky_finder_name",
+    "name_ko": "타고난 행운의 탐색가",
+    "name_en": "Innate Lucky Finder",
+    "combat_bonus": {
+      "atk_pct": 0.057,
+      "def_pct": 0.057,
+      "hp_pct": 0.057
+    }
+  },
+  {
+    "id": "born_frugal_scout",
+    "name_key": "trait_born_frugal_scout_name",
+    "name_ko": "타고난 알뜰한 정찰병",
+    "name_en": "Innate Frugal Scout",
+    "combat_bonus": {
+      "atk_pct": 0.046,
+      "def_pct": 0.092,
+      "hp_pct": 0.069
+    }
+  },
+  {
+    "id": "born_guild_veteran",
+    "name_key": "trait_born_guild_veteran_name",
+    "name_ko": "타고난 길드 베테랑",
+    "name_en": "Innate Guild Veteran",
+    "combat_bonus": {
+      "atk_pct": 0.115,
+      "def_pct": 0.115,
+      "hp_pct": 0.115
+    }
+  },
+  {
+    "id": "born_forge_blessed",
+    "name_key": "trait_born_forge_blessed_name",
+    "name_ko": "타고난 화로 축복",
+    "name_en": "Innate Forge-Blessed",
+    "combat_bonus": {
+      "atk_pct": 0.127,
+      "def_pct": 0.092,
+      "hp_pct": 0.057
+    }
+  },
+  {
+    "id": "born_field_surgeon",
+    "name_key": "trait_born_field_surgeon_name",
+    "name_ko": "타고난 야전 치유 감각",
+    "name_en": "Innate Field Surgeon",
+    "combat_bonus": {
+      "atk_pct": 0.023,
+      "def_pct": 0.092,
+      "hp_pct": 0.138
+    }
+  },
+  {
+    "id": "born_caravan_protector",
+    "name_key": "trait_born_caravan_protector_name",
+    "name_ko": "타고난 상단 호위 전문가",
+    "name_en": "Innate Caravan Protector",
+    "combat_bonus": {
+      "atk_pct": 0.081,
+      "def_pct": 0.138,
+      "hp_pct": 0.092
+    }
+  },
+  {
+    "id": "born_ruin_scholar",
+    "name_key": "trait_born_ruin_scholar_name",
+    "name_ko": "타고난 유적 학자",
+    "name_en": "Innate Ruin Scholar",
+    "combat_bonus": {
+      "atk_pct": 0.103,
+      "def_pct": 0.057,
+      "hp_pct": 0.069
+    }
+  },
+  {
+    "id": "born_undead_bane",
+    "name_key": "trait_born_undead_bane_name",
+    "name_ko": "타고난 언데드 학살자",
+    "name_en": "Innate Undead Bane",
+    "combat_bonus": {
+      "atk_pct": 0.161,
+      "def_pct": 0.046,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "born_beast_tracker",
+    "name_key": "trait_born_beast_tracker_name",
+    "name_ko": "타고난 야수 추적자",
+    "name_en": "Innate Beast Tracker",
+    "combat_bonus": {
+      "atk_pct": 0.149,
+      "def_pct": 0.034,
+      "hp_pct": 0.046
+    }
+  },
+  {
+    "id": "born_arcane_ward",
+    "name_key": "trait_born_arcane_ward_name",
+    "name_ko": "타고난 마력 저항체",
+    "name_en": "Innate Arcane Ward",
+    "combat_bonus": {
+      "atk_pct": 0.034,
+      "def_pct": 0.161,
+      "hp_pct": 0.092
+    }
+  },
+  {
+    "id": "born_fearless_leader",
+    "name_key": "trait_born_fearless_leader_name",
+    "name_ko": "타고난 두려움 없는 지휘관",
+    "name_en": "Innate Fearless Leader",
+    "combat_bonus": {
+      "atk_pct": 0.138,
+      "def_pct": 0.138,
+      "hp_pct": 0.115
+    }
+  },
+  {
+    "id": "master_iron_will",
+    "name_key": "trait_master_iron_will_name",
+    "name_ko": "숙련된 강철 의지",
+    "name_en": "Master Iron Will",
+    "combat_bonus": {
+      "atk_pct": 0.0,
+      "def_pct": 0.156,
+      "hp_pct": 0.104
+    }
+  },
+  {
+    "id": "master_keen_edge",
+    "name_key": "trait_master_keen_edge_name",
+    "name_ko": "숙련된 예리한 감각",
+    "name_en": "Master Keen Edge",
+    "combat_bonus": {
+      "atk_pct": 0.156,
+      "def_pct": 0.0,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "master_sturdy_frame",
+    "name_key": "trait_master_sturdy_frame_name",
+    "name_ko": "숙련된 강건한 체격",
+    "name_en": "Master Sturdy Frame",
+    "combat_bonus": {
+      "atk_pct": 0.0,
+      "def_pct": 0.078,
+      "hp_pct": 0.195
+    }
+  },
+  {
+    "id": "master_swift_stride",
+    "name_key": "trait_master_swift_stride_name",
+    "name_ko": "숙련된 민첩한 발걸음",
+    "name_en": "Master Swift Stride",
+    "combat_bonus": {
+      "atk_pct": 0.104,
+      "def_pct": 0.065,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "master_dragon_heart",
+    "name_key": "trait_master_dragon_heart_name",
+    "name_ko": "숙련된 용의 심장",
+    "name_en": "Master Dragon Heart",
+    "combat_bonus": {
+      "atk_pct": 0.195,
+      "def_pct": 0.13,
+      "hp_pct": 0.156
+    }
+  },
+  {
+    "id": "master_lucky_finder",
+    "name_key": "trait_master_lucky_finder_name",
+    "name_ko": "숙련된 행운의 탐색가",
+    "name_en": "Master Lucky Finder",
+    "combat_bonus": {
+      "atk_pct": 0.065,
+      "def_pct": 0.065,
+      "hp_pct": 0.065
+    }
+  },
+  {
+    "id": "master_frugal_scout",
+    "name_key": "trait_master_frugal_scout_name",
+    "name_ko": "숙련된 알뜰한 정찰병",
+    "name_en": "Master Frugal Scout",
+    "combat_bonus": {
+      "atk_pct": 0.052,
+      "def_pct": 0.104,
+      "hp_pct": 0.078
+    }
+  },
+  {
+    "id": "master_guild_veteran",
+    "name_key": "trait_master_guild_veteran_name",
+    "name_ko": "숙련된 길드 베테랑",
+    "name_en": "Master Guild Veteran",
+    "combat_bonus": {
+      "atk_pct": 0.13,
+      "def_pct": 0.13,
+      "hp_pct": 0.13
+    }
+  },
+  {
+    "id": "master_forge_blessed",
+    "name_key": "trait_master_forge_blessed_name",
+    "name_ko": "숙련된 화로 축복",
+    "name_en": "Master Forge-Blessed",
+    "combat_bonus": {
+      "atk_pct": 0.143,
+      "def_pct": 0.104,
+      "hp_pct": 0.065
+    }
+  },
+  {
+    "id": "master_field_surgeon",
+    "name_key": "trait_master_field_surgeon_name",
+    "name_ko": "숙련된 야전 치유 감각",
+    "name_en": "Master Field Surgeon",
+    "combat_bonus": {
+      "atk_pct": 0.026,
+      "def_pct": 0.104,
+      "hp_pct": 0.156
+    }
+  },
+  {
+    "id": "master_caravan_protector",
+    "name_key": "trait_master_caravan_protector_name",
+    "name_ko": "숙련된 상단 호위 전문가",
+    "name_en": "Master Caravan Protector",
+    "combat_bonus": {
+      "atk_pct": 0.091,
+      "def_pct": 0.156,
+      "hp_pct": 0.104
+    }
+  },
+  {
+    "id": "master_ruin_scholar",
+    "name_key": "trait_master_ruin_scholar_name",
+    "name_ko": "숙련된 유적 학자",
+    "name_en": "Master Ruin Scholar",
+    "combat_bonus": {
+      "atk_pct": 0.117,
+      "def_pct": 0.065,
+      "hp_pct": 0.078
+    }
+  },
+  {
+    "id": "master_undead_bane",
+    "name_key": "trait_master_undead_bane_name",
+    "name_ko": "숙련된 언데드 학살자",
+    "name_en": "Master Undead Bane",
+    "combat_bonus": {
+      "atk_pct": 0.182,
+      "def_pct": 0.052,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "master_beast_tracker",
+    "name_key": "trait_master_beast_tracker_name",
+    "name_ko": "숙련된 야수 추적자",
+    "name_en": "Master Beast Tracker",
+    "combat_bonus": {
+      "atk_pct": 0.169,
+      "def_pct": 0.039,
+      "hp_pct": 0.052
+    }
+  },
+  {
+    "id": "master_arcane_ward",
+    "name_key": "trait_master_arcane_ward_name",
+    "name_ko": "숙련된 마력 저항체",
+    "name_en": "Master Arcane Ward",
+    "combat_bonus": {
+      "atk_pct": 0.039,
+      "def_pct": 0.182,
+      "hp_pct": 0.104
+    }
+  },
+  {
+    "id": "master_fearless_leader",
+    "name_key": "trait_master_fearless_leader_name",
+    "name_ko": "숙련된 두려움 없는 지휘관",
+    "name_en": "Master Fearless Leader",
+    "combat_bonus": {
+      "atk_pct": 0.156,
+      "def_pct": 0.156,
+      "hp_pct": 0.13
+    }
+  },
+  {
+    "id": "legend_iron_will",
+    "name_key": "trait_legend_iron_will_name",
+    "name_ko": "전설의 강철 의지",
+    "name_en": "Legendary Iron Will",
+    "combat_bonus": {
+      "atk_pct": 0.0,
+      "def_pct": 0.18,
+      "hp_pct": 0.12
+    }
+  },
+  {
+    "id": "legend_keen_edge",
+    "name_key": "trait_legend_keen_edge_name",
+    "name_ko": "전설의 예리한 감각",
+    "name_en": "Legendary Keen Edge",
+    "combat_bonus": {
+      "atk_pct": 0.18,
+      "def_pct": 0.0,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "legend_sturdy_frame",
+    "name_key": "trait_legend_sturdy_frame_name",
+    "name_ko": "전설의 강건한 체격",
+    "name_en": "Legendary Sturdy Frame",
+    "combat_bonus": {
+      "atk_pct": 0.0,
+      "def_pct": 0.09,
+      "hp_pct": 0.225
+    }
+  },
+  {
+    "id": "legend_swift_stride",
+    "name_key": "trait_legend_swift_stride_name",
+    "name_ko": "전설의 민첩한 발걸음",
+    "name_en": "Legendary Swift Stride",
+    "combat_bonus": {
+      "atk_pct": 0.12,
+      "def_pct": 0.075,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "legend_dragon_heart",
+    "name_key": "trait_legend_dragon_heart_name",
+    "name_ko": "전설의 용의 심장",
+    "name_en": "Legendary Dragon Heart",
+    "combat_bonus": {
+      "atk_pct": 0.225,
+      "def_pct": 0.15,
+      "hp_pct": 0.18
+    }
+  },
+  {
+    "id": "legend_lucky_finder",
+    "name_key": "trait_legend_lucky_finder_name",
+    "name_ko": "전설의 행운의 탐색가",
+    "name_en": "Legendary Lucky Finder",
+    "combat_bonus": {
+      "atk_pct": 0.075,
+      "def_pct": 0.075,
+      "hp_pct": 0.075
+    }
+  },
+  {
+    "id": "legend_frugal_scout",
+    "name_key": "trait_legend_frugal_scout_name",
+    "name_ko": "전설의 알뜰한 정찰병",
+    "name_en": "Legendary Frugal Scout",
+    "combat_bonus": {
+      "atk_pct": 0.06,
+      "def_pct": 0.12,
+      "hp_pct": 0.09
+    }
+  },
+  {
+    "id": "legend_guild_veteran",
+    "name_key": "trait_legend_guild_veteran_name",
+    "name_ko": "전설의 길드 베테랑",
+    "name_en": "Legendary Guild Veteran",
+    "combat_bonus": {
+      "atk_pct": 0.15,
+      "def_pct": 0.15,
+      "hp_pct": 0.15
+    }
+  },
+  {
+    "id": "legend_forge_blessed",
+    "name_key": "trait_legend_forge_blessed_name",
+    "name_ko": "전설의 화로 축복",
+    "name_en": "Legendary Forge-Blessed",
+    "combat_bonus": {
+      "atk_pct": 0.165,
+      "def_pct": 0.12,
+      "hp_pct": 0.075
+    }
+  },
+  {
+    "id": "legend_field_surgeon",
+    "name_key": "trait_legend_field_surgeon_name",
+    "name_ko": "전설의 야전 치유 감각",
+    "name_en": "Legendary Field Surgeon",
+    "combat_bonus": {
+      "atk_pct": 0.03,
+      "def_pct": 0.12,
+      "hp_pct": 0.18
+    }
+  },
+  {
+    "id": "legend_caravan_protector",
+    "name_key": "trait_legend_caravan_protector_name",
+    "name_ko": "전설의 상단 호위 전문가",
+    "name_en": "Legendary Caravan Protector",
+    "combat_bonus": {
+      "atk_pct": 0.105,
+      "def_pct": 0.18,
+      "hp_pct": 0.12
+    }
+  },
+  {
+    "id": "legend_ruin_scholar",
+    "name_key": "trait_legend_ruin_scholar_name",
+    "name_ko": "전설의 유적 학자",
+    "name_en": "Legendary Ruin Scholar",
+    "combat_bonus": {
+      "atk_pct": 0.135,
+      "def_pct": 0.075,
+      "hp_pct": 0.09
+    }
+  },
+  {
+    "id": "legend_undead_bane",
+    "name_key": "trait_legend_undead_bane_name",
+    "name_ko": "전설의 언데드 학살자",
+    "name_en": "Legendary Undead Bane",
+    "combat_bonus": {
+      "atk_pct": 0.21,
+      "def_pct": 0.06,
+      "hp_pct": 0.0
+    }
+  },
+  {
+    "id": "legend_beast_tracker",
+    "name_key": "trait_legend_beast_tracker_name",
+    "name_ko": "전설의 야수 추적자",
+    "name_en": "Legendary Beast Tracker",
+    "combat_bonus": {
+      "atk_pct": 0.195,
+      "def_pct": 0.045,
+      "hp_pct": 0.06
+    }
+  },
+  {
+    "id": "legend_arcane_ward",
+    "name_key": "trait_legend_arcane_ward_name",
+    "name_ko": "전설의 마력 저항체",
+    "name_en": "Legendary Arcane Ward",
+    "combat_bonus": {
+      "atk_pct": 0.045,
+      "def_pct": 0.21,
+      "hp_pct": 0.12
+    }
+  },
+  {
+    "id": "legend_fearless_leader",
+    "name_key": "trait_legend_fearless_leader_name",
+    "name_ko": "전설의 두려움 없는 지휘관",
+    "name_en": "Legendary Fearless Leader",
+    "combat_bonus": {
+      "atk_pct": 0.18,
+      "def_pct": 0.18,
+      "hp_pct": 0.15
+    }
+  }
+]

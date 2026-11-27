@@ -1,0 +1,578 @@
+[
+  {
+    "id": "dng_iron_mine",
+    "name_key": "dng_dng_iron_mine_name",
+    "name_ko": "철로 폐광",
+    "name_en": "Abandoned Iron Mine",
+    "tier": 1,
+    "region_id": "reg_ironhearth_hills",
+    "monster_ids": [
+      "goblin_miner",
+      "veteran_goblin_miner"
+    ],
+    "boss_id": "boss_goblin_chieftain",
+    "drop_materials": [
+      "iron_ore",
+      "wyvern_leather"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_temperate.png"
+  },
+  {
+    "id": "dng_oak_den",
+    "name_key": "dng_dng_oak_den_name",
+    "name_ko": "참나무 야수굴",
+    "name_en": "Oakwood Beast Den",
+    "tier": 1,
+    "region_id": "reg_whispering_woods",
+    "monster_ids": [
+      "timber_wolf",
+      "veteran_timber_wolf"
+    ],
+    "boss_id": "boss_iron_golem",
+    "drop_materials": [
+      "coal_chunk",
+      "astral_weave"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_forest.png"
+  },
+  {
+    "id": "dng_copper_pit",
+    "name_key": "dng_dng_copper_pit_name",
+    "name_ko": "구리 채굴갱",
+    "name_en": "Copper Excavation Pit",
+    "tier": 1,
+    "region_id": "reg_copper_canyon",
+    "monster_ids": [
+      "cave_slime",
+      "veteran_cave_slime"
+    ],
+    "boss_id": "boss_swamp_hydra",
+    "drop_materials": [
+      "cobalt_ore",
+      "bloodroot"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_canyon.png"
+  },
+  {
+    "id": "dng_mist_ruin",
+    "name_key": "dng_dng_mist_ruin_name",
+    "name_ko": "안개 늪 제단",
+    "name_en": "Misty Swamp Shrine",
+    "tier": 1,
+    "region_id": "reg_misty_marsh",
+    "monster_ids": [
+      "rust_beetle",
+      "veteran_rust_beetle"
+    ],
+    "boss_id": "boss_bone_sovereign",
+    "drop_materials": [
+      "adamantite_ore",
+      "frostmint"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_swamp.png"
+  },
+  {
+    "id": "dng_silver_tunnel",
+    "name_key": "dng_dng_silver_tunnel_name",
+    "name_ko": "은맥 지하터널",
+    "name_en": "Silver Vein Tunnel",
+    "tier": 2,
+    "region_id": "reg_silver_ridge",
+    "monster_ids": [
+      "bog_leech",
+      "veteran_bog_leech"
+    ],
+    "boss_id": "boss_silver_griffin",
+    "drop_materials": [
+      "void_ore",
+      "alchemical_salt"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_mountain.png"
+  },
+  {
+    "id": "dng_crypt_hall",
+    "name_key": "dng_dng_crypt_hall_name",
+    "name_ko": "망자의 지하 회랑",
+    "name_en": "Crypt of the Fallen",
+    "tier": 2,
+    "region_id": "reg_sunken_crypts",
+    "monster_ids": [
+      "skeleton_footman",
+      "veteran_skeleton_footman"
+    ],
+    "boss_id": "boss_orc_warlord",
+    "drop_materials": [
+      "bronze_ingot",
+      "philosopher_dust"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_ruins.png"
+  },
+  {
+    "id": "dng_ember_camp",
+    "name_key": "dng_dng_ember_camp_name",
+    "name_ko": "불씨 오크 요새",
+    "name_en": "Ember Orc Encampment",
+    "tier": 2,
+    "region_id": "reg_ember_steppe",
+    "monster_ids": [
+      "orc_raider",
+      "veteran_orc_raider"
+    ],
+    "boss_id": "boss_kraken_spawn",
+    "drop_materials": [
+      "silver_ingot",
+      "enhance_stone_low"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_plains.png"
+  },
+  {
+    "id": "dng_sea_grotto",
+    "name_key": "dng_dng_sea_grotto_name",
+    "name_ko": "청옥 해식 동굴",
+    "name_en": "Azure Sea Grotto",
+    "tier": 3,
+    "region_id": "reg_azure_coast",
+    "monster_ids": [
+      "harpy_scout",
+      "veteran_harpy_scout"
+    ],
+    "boss_id": "boss_frost_giant",
+    "drop_materials": [
+      "mithril_ingot",
+      "enhance_stone_mythic"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_coast.png"
+  },
+  {
+    "id": "dng_frost_cave",
+    "name_key": "dng_dng_frost_cave_name",
+    "name_ko": "서리봉 빙하굴",
+    "name_en": "Frostpeak Ice Cavern",
+    "tier": 3,
+    "region_id": "reg_frostpeak_pass",
+    "monster_ids": [
+      "stone_imp",
+      "veteran_stone_imp"
+    ],
+    "boss_id": "boss_magma_colossus",
+    "drop_materials": [
+      "stariron_ingot",
+      "lucky_quench_oil"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_snow.png"
+  },
+  {
+    "id": "dng_basalt_forge",
+    "name_key": "dng_dng_basalt_forge_name",
+    "name_ko": "현무암 고대 화로",
+    "name_en": "Basalt Ancient Forge",
+    "tier": 3,
+    "region_id": "reg_basalt_badlands",
+    "monster_ids": [
+      "ghoul_stalker",
+      "veteran_ghoul_stalker"
+    ],
+    "boss_id": "boss_cobalt_wyrm",
+    "drop_materials": [
+      "oak_timber",
+      "reforge_flux"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_volcanic.png"
+  },
+  {
+    "id": "dng_cobalt_vault",
+    "name_key": "dng_dng_cobalt_vault_name",
+    "name_ko": "코발트 지하 금고",
+    "name_en": "Cobalt Subterranean Vault",
+    "tier": 4,
+    "region_id": "reg_cobalt_caverns",
+    "monster_ids": [
+      "frost_warg",
+      "veteran_frost_warg"
+    ],
+    "boss_id": "boss_arch_lich",
+    "drop_materials": [
+      "ironwood_timber",
+      "orc_tusk"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_cavern.png"
+  },
+  {
+    "id": "dng_abbey_catacomb",
+    "name_key": "dng_dng_abbey_catacomb_name",
+    "name_ko": "대수도원 납골당",
+    "name_en": "Abbey Catacombs",
+    "tier": 4,
+    "region_id": "reg_ruined_abbey",
+    "monster_ids": [
+      "ember_hound",
+      "veteran_ember_hound"
+    ],
+    "boss_id": "boss_mithril_sentinel",
+    "drop_materials": [
+      "boar_hide",
+      "troll_marrow"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_ruins.png"
+  },
+  {
+    "id": "dng_mithril_shaft",
+    "name_key": "dng_dng_mithril_shaft_name",
+    "name_ko": "미스릴 심층 갱도",
+    "name_en": "Mithril Deep Shaft",
+    "tier": 4,
+    "region_id": "reg_mithril_peaks",
+    "monster_ids": [
+      "crypt_archer",
+      "veteran_crypt_archer"
+    ],
+    "boss_id": "boss_crimson_chimera",
+    "drop_materials": [
+      "drake_scale",
+      "golem_core"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_mountain.png"
+  },
+  {
+    "id": "dng_caldera_core",
+    "name_key": "dng_dng_caldera_core_name",
+    "name_ko": "진홍 용암 심장부",
+    "name_en": "Crimson Caldera Core",
+    "tier": 5,
+    "region_id": "reg_crimson_caldera",
+    "monster_ids": [
+      "iron_automaton",
+      "veteran_iron_automaton"
+    ],
+    "boss_id": "boss_elder_treant",
+    "drop_materials": [
+      "basic_herb",
+      "chimera_horn"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_volcanic.png"
+  },
+  {
+    "id": "dng_emerald_grove",
+    "name_key": "dng_dng_emerald_grove_name",
+    "name_ko": "에메랄드 성림",
+    "name_en": "Emerald Sacred Grove",
+    "tier": 5,
+    "region_id": "reg_emerald_canopy",
+    "monster_ids": [
+      "arcane_wisp",
+      "veteran_arcane_wisp"
+    ],
+    "boss_id": "boss_storm_leviathan",
+    "drop_materials": [
+      "moonpetal",
+      "titan_plate"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_forest.png"
+  },
+  {
+    "id": "dng_sunken_armada",
+    "name_key": "dng_dng_sunken_armada_name",
+    "name_ko": "침몰한 함대 묘지",
+    "name_en": "Sunken Armada Graveyard",
+    "tier": 5,
+    "region_id": "reg_shattered_isles",
+    "monster_ids": [
+      "troll_bruiser",
+      "veteran_troll_bruiser"
+    ],
+    "boss_id": "boss_obsidian_drake",
+    "drop_materials": [
+      "dragon_lotus",
+      "chronos_sand"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_coast.png"
+  },
+  {
+    "id": "dng_dragon_lair",
+    "name_key": "dng_dng_dragon_lair_name",
+    "name_ko": "용척추 둥지",
+    "name_en": "Dragonspine Lair",
+    "tier": 6,
+    "region_id": "reg_dragonspine_crag",
+    "monster_ids": [
+      "gargoyle_sentry",
+      "veteran_gargoyle_sentry"
+    ],
+    "boss_id": "boss_dread_knight",
+    "drop_materials": [
+      "quicksilver",
+      "sapphire_shard"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_mountain.png"
+  },
+  {
+    "id": "dng_obsidian_keep",
+    "name_key": "dng_dng_obsidian_keep_name",
+    "name_ko": "흑요석 암흑 성채",
+    "name_en": "Obsidian Dark Keep",
+    "tier": 6,
+    "region_id": "reg_obsidian_wastes",
+    "monster_ids": [
+      "venom_basilisk",
+      "veteran_venom_basilisk"
+    ],
+    "boss_id": "boss_starfall_titan",
+    "drop_materials": [
+      "star_distillate",
+      "star_gem"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_volcanic.png"
+  },
+  {
+    "id": "dng_starfall_crater",
+    "name_key": "dng_dng_starfall_crater_name",
+    "name_ko": "별낙하 운석구",
+    "name_en": "Starfall Impact Crater",
+    "tier": 6,
+    "region_id": "reg_starfall_plateau",
+    "monster_ids": [
+      "wraith_mage",
+      "veteran_wraith_mage"
+    ],
+    "boss_id": "boss_sunforge_phoenix",
+    "drop_materials": [
+      "enhance_stone_mid",
+      "amber_wine"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_arcane.png"
+  },
+  {
+    "id": "dng_sunforge_sanctum",
+    "name_key": "dng_dng_sunforge_sanctum_name",
+    "name_ko": "태양화로 성소",
+    "name_en": "Sunforge Inner Sanctum",
+    "tier": 6,
+    "region_id": "reg_sunforge_ruins",
+    "monster_ids": [
+      "crystal_elemental",
+      "veteran_crystal_elemental"
+    ],
+    "boss_id": "boss_void_emperor",
+    "drop_materials": [
+      "protect_destroy_charm",
+      "glass_lens"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_ruins.png"
+  },
+  {
+    "id": "dng_astral_spire",
+    "name_key": "dng_dng_astral_spire_name",
+    "name_ko": "성광 관측 첨탑",
+    "name_en": "Astral Observatory Spire",
+    "tier": 7,
+    "region_id": "reg_astral_rift",
+    "monster_ids": [
+      "wyvern_hunter",
+      "veteran_wyvern_hunter"
+    ],
+    "boss_id": "boss_astral_dragon",
+    "drop_materials": [
+      "awakening_prism",
+      "royal_ink"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_arcane.png"
+  },
+  {
+    "id": "dng_void_chasm",
+    "name_key": "dng_dng_void_chasm_name",
+    "name_ko": "공허의 심연 협곡",
+    "name_en": "Chasm of the Void",
+    "tier": 7,
+    "region_id": "reg_primordial_citadel",
+    "monster_ids": [
+      "veteran_goblin_miner",
+      "dread_goblin_miner"
+    ],
+    "boss_id": "boss_chronos_warden",
+    "drop_materials": [
+      "goblin_tooth",
+      "ancient_tablet_frag"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_arcane.png"
+  },
+  {
+    "id": "dng_primordial_hall",
+    "name_key": "dng_dng_primordial_hall_name",
+    "name_ko": "태초 문명 전당",
+    "name_en": "Hall of Primordial Kings",
+    "tier": 7,
+    "region_id": "reg_ironhearth_hills",
+    "monster_ids": [
+      "veteran_timber_wolf",
+      "dread_timber_wolf"
+    ],
+    "boss_id": "boss_primordial_smith",
+    "drop_materials": [
+      "bone_shard",
+      "star_compass_needle"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_temperate.png"
+  },
+  {
+    "id": "dng_eternal_crucible",
+    "name_key": "dng_dng_eternal_crucible_name",
+    "name_ko": "영원의 시련 도가니",
+    "name_en": "Crucible of Eternity",
+    "tier": 8,
+    "region_id": "reg_whispering_woods",
+    "monster_ids": [
+      "veteran_cave_slime",
+      "dread_cave_slime"
+    ],
+    "boss_id": "boss_eclipse_sovereign",
+    "drop_materials": [
+      "gargoyle_stone",
+      "celestial_prism"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_forest.png"
+  },
+  {
+    "id": "dng_goblin_foundry",
+    "name_key": "dng_dng_goblin_foundry_name",
+    "name_ko": "고블린 밀수 공방",
+    "name_en": "Goblin Smuggler Foundry",
+    "tier": 8,
+    "region_id": "reg_copper_canyon",
+    "monster_ids": [
+      "veteran_rust_beetle",
+      "dread_rust_beetle"
+    ],
+    "boss_id": "boss_goblin_chieftain",
+    "drop_materials": [
+      "lich_phylactery_dust",
+      "eternity_thread"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_canyon.png"
+  },
+  {
+    "id": "dng_wolf_ridge",
+    "name_key": "dng_dng_wolf_ridge_name",
+    "name_ko": "늑대 고개 협곡",
+    "name_en": "Wolfridge Ravine",
+    "tier": 8,
+    "region_id": "reg_misty_marsh",
+    "monster_ids": [
+      "veteran_bog_leech",
+      "dread_bog_leech"
+    ],
+    "boss_id": "boss_iron_golem",
+    "drop_materials": [
+      "hydra_blood",
+      "iron_ore"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_swamp.png"
+  },
+  {
+    "id": "dng_alchemist_cellar",
+    "name_key": "dng_dng_alchemist_cellar_name",
+    "name_ko": "폐쇄된 연금 지하실",
+    "name_en": "Sealed Alchemy Cellar",
+    "tier": 9,
+    "region_id": "reg_silver_ridge",
+    "monster_ids": [
+      "veteran_skeleton_footman",
+      "dread_skeleton_footman"
+    ],
+    "boss_id": "boss_swamp_hydra",
+    "drop_materials": [
+      "abyss_shard",
+      "coal_chunk"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_mountain.png"
+  },
+  {
+    "id": "dng_gargoyle_belfry",
+    "name_key": "dng_dng_gargoyle_belfry_name",
+    "name_ko": "가고일 종탑",
+    "name_en": "Gargoyle Belfry",
+    "tier": 9,
+    "region_id": "reg_sunken_crypts",
+    "monster_ids": [
+      "veteran_orc_raider",
+      "dread_orc_raider"
+    ],
+    "boss_id": "boss_bone_sovereign",
+    "drop_materials": [
+      "quartz_crystal",
+      "cobalt_ore"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_ruins.png"
+  },
+  {
+    "id": "dng_hydra_marsh",
+    "name_key": "dng_dng_hydra_marsh_name",
+    "name_ko": "히드라 독늪",
+    "name_en": "Hydra Venom Marsh",
+    "tier": 9,
+    "region_id": "reg_ember_steppe",
+    "monster_ids": [
+      "veteran_harpy_scout",
+      "dread_harpy_scout"
+    ],
+    "boss_id": "boss_silver_griffin",
+    "drop_materials": [
+      "emerald_shard",
+      "adamantite_ore"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_plains.png"
+  },
+  {
+    "id": "dng_titan_quarry",
+    "name_key": "dng_dng_titan_quarry_name",
+    "name_ko": "거신 채석장",
+    "name_en": "Titan Stone Quarry",
+    "tier": 10,
+    "region_id": "reg_azure_coast",
+    "monster_ids": [
+      "veteran_stone_imp",
+      "dread_stone_imp"
+    ],
+    "boss_id": "boss_orc_warlord",
+    "drop_materials": [
+      "fine_cloth",
+      "void_ore"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_coast.png"
+  },
+  {
+    "id": "dng_eclipse_observatory",
+    "name_key": "dng_dng_eclipse_observatory_name",
+    "name_ko": "일식 천문대",
+    "name_en": "Eclipse Observatory",
+    "tier": 10,
+    "region_id": "reg_frostpeak_pass",
+    "monster_ids": [
+      "veteran_ghoul_stalker",
+      "dread_ghoul_stalker"
+    ],
+    "boss_id": "boss_kraken_spawn",
+    "drop_materials": [
+      "porcelain_ware",
+      "bronze_ingot"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_snow.png"
+  },
+  {
+    "id": "dng_throne_of_steel",
+    "name_key": "dng_dng_throne_of_steel_name",
+    "name_ko": "초월 강철의 시련장",
+    "name_en": "Trial of the Steel Throne",
+    "tier": 10,
+    "region_id": "reg_basalt_badlands",
+    "monster_ids": [
+      "veteran_frost_warg",
+      "dread_frost_warg"
+    ],
+    "boss_id": "boss_frost_giant",
+    "drop_materials": [
+      "brass_gear",
+      "silver_ingot"
+    ],
+    "background_path": "res://assets/art/backgrounds/bg_region_volcanic.png"
+  }
+]

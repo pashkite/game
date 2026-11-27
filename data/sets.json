@@ -1,0 +1,657 @@
+[
+  {
+    "id": "set_god_blacksmith",
+    "name_key": "set_set_god_blacksmith_name",
+    "name_ko": "신의 대장장이 세트",
+    "name_en": "God of Blacksmiths Set",
+    "set_type": "owned",
+    "item_ids": [
+      "immortal_hammer",
+      "starlight_anvil",
+      "eternal_flame"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "enhance_gold_cost_rel_red",
+        "value": 0.18
+      },
+      {
+        "pieces": 3,
+        "stat": "enhance_success_pp",
+        "value": 0.05
+      },
+      {
+        "pieces": 3,
+        "min_enhance": 15,
+        "stat": "enhance_destroy_rel_red",
+        "value": 0.2,
+        "unlocks_recipe": "recipe_genesis_anvil"
+      }
+    ]
+  },
+  {
+    "id": "set_forge_keepers",
+    "name_key": "set_set_forge_keepers_name",
+    "name_ko": "화로의 수호자 세트",
+    "name_en": "Keepers of the Hearth Set",
+    "set_type": "owned",
+    "item_ids": [
+      "hearth_bellows",
+      "ember_tongs",
+      "obsidian_quench_trough"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "craft_time_rel_red",
+        "value": 0.14
+      },
+      {
+        "pieces": 3,
+        "stat": "craft_quality_inc",
+        "value": 0.22
+      }
+    ]
+  },
+  {
+    "id": "set_fortune_guild",
+    "name_key": "set_set_fortune_guild_name",
+    "name_ko": "황금 길드 행운 세트",
+    "name_en": "Golden Guild Fortune Set",
+    "set_type": "owned",
+    "item_ids": [
+      "lucky_ring",
+      "guild_charter_seal",
+      "merchants_abacus"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "sell_price_rel_inc",
+        "value": 0.15
+      },
+      {
+        "pieces": 3,
+        "stat": "rare_find_pp",
+        "value": 0.05
+      }
+    ]
+  },
+  {
+    "id": "set_saint_healer",
+    "name_key": "set_set_saint_healer_name",
+    "name_ko": "성녀의 의술 세트",
+    "name_en": "Saint's Medicine Set",
+    "set_type": "owned",
+    "item_ids": [
+      "necklace_of_life",
+      "seraph_scalpel",
+      "apothecaries_mortar"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "heal_time_rel_red",
+        "value": 0.18
+      },
+      {
+        "pieces": 3,
+        "stat": "med_cost_rel_red",
+        "value": 0.2
+      }
+    ]
+  },
+  {
+    "id": "set_grand_caravan",
+    "name_key": "set_set_grand_caravan_name",
+    "name_ko": "대륙 황금 상단 세트",
+    "name_en": "Grand Continental Caravan Set",
+    "set_type": "owned",
+    "item_ids": [
+      "pioneers_compass",
+      "windrunner_rudder",
+      "aether_axle"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "caravan_capacity_rel_inc",
+        "value": 0.22
+      },
+      {
+        "pieces": 3,
+        "stat": "trade_profit_rel_inc",
+        "value": 0.25
+      }
+    ]
+  },
+  {
+    "id": "set_first_vanguard",
+    "name_key": "set_set_first_vanguard_name",
+    "name_ko": "초대 원정 영웅 세트",
+    "name_en": "First Vanguard Heroes Set",
+    "set_type": "owned",
+    "item_ids": [
+      "first_heros_sword",
+      "vanguard_shield_crest",
+      "warlords_gauntlets"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "adv_xp_rel_inc",
+        "value": 0.2
+      },
+      {
+        "pieces": 3,
+        "stat": "loot_yield_rel_inc",
+        "value": 0.25
+      }
+    ]
+  },
+  {
+    "id": "set_arcane_academy",
+    "name_key": "set_set_arcane_academy_name",
+    "name_ko": "왕립 현자 학회 세트",
+    "name_en": "Royal Sage Academy Set",
+    "set_type": "owned",
+    "item_ids": [
+      "sages_staff",
+      "astral_astrolabe",
+      "alembic_of_dawn"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "research_speed_rel_inc",
+        "value": 0.2
+      },
+      {
+        "pieces": 3,
+        "stat": "offline_max_hours_flat",
+        "value": 6.0
+      }
+    ]
+  },
+  {
+    "id": "set_harvest_lord",
+    "name_key": "set_set_harvest_lord_name",
+    "name_ko": "대지 풍요 영주 세트",
+    "name_en": "Harvest Lord Set",
+    "set_type": "owned",
+    "item_ids": [
+      "scythe_of_plenty",
+      "golden_plowshare",
+      "verdant_amulet"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "farm_prod_rel_inc",
+        "value": 0.25
+      },
+      {
+        "pieces": 3,
+        "stat": "resource_prod_rel_inc",
+        "value": 0.22
+      }
+    ]
+  },
+  {
+    "id": "set_sovereign_steel",
+    "name_key": "set_set_sovereign_steel_name",
+    "name_ko": "강철 건국 제왕 세트",
+    "name_en": "Steel Founder Sovereign Set",
+    "set_type": "owned",
+    "item_ids": [
+      "founders_crown",
+      "iron_king_scepter",
+      "steel_imperial_banner"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "all_business_eff_rel_inc",
+        "value": 0.2
+      },
+      {
+        "pieces": 3,
+        "stat": "military_power_rel_inc",
+        "value": 0.3
+      }
+    ]
+  },
+  {
+    "id": "set_master_builders",
+    "name_key": "set_set_master_builders_name",
+    "name_ko": "왕도 대건축가 세트",
+    "name_en": "Capital Master Builders Set",
+    "set_type": "owned",
+    "item_ids": [
+      "architects_plumb",
+      "titan_chisel",
+      "citadel_keystone"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "build_speed_rel_inc",
+        "value": 0.22
+      },
+      {
+        "pieces": 3,
+        "stat": "resource_prod_rel_inc",
+        "value": 0.2
+      }
+    ]
+  },
+  {
+    "id": "set_earth_harvesters",
+    "name_key": "set_set_earth_harvesters_name",
+    "name_ko": "대지 채집 명인 세트",
+    "name_en": "Earth Harvesters Set",
+    "set_type": "owned",
+    "item_ids": [
+      "deep_vein_pickaxe",
+      "riverking_rod",
+      "hearthstone_lantern"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "resource_prod_rel_inc",
+        "value": 0.18
+      },
+      {
+        "pieces": 3,
+        "stat": "offline_reward_rel_inc",
+        "value": 0.2
+      }
+    ]
+  },
+  {
+    "id": "set_celestial_alchemists",
+    "name_key": "set_set_celestial_alchemists_name",
+    "name_ko": "천체 연금술사 세트",
+    "name_en": "Celestial Alchemists Set",
+    "set_type": "owned",
+    "item_ids": [
+      "crucible_of_stars",
+      "elixir_chalice",
+      "moonlight_mortar"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "heal_time_rel_red",
+        "value": 0.2
+      },
+      {
+        "pieces": 3,
+        "stat": "enhance_fail_recover_pp",
+        "value": 0.08
+      }
+    ]
+  },
+  {
+    "id": "set_sky_merchants",
+    "name_key": "set_set_sky_merchants_name",
+    "name_ko": "창공 상단 연합 세트",
+    "name_en": "Sky Merchants Guild Set",
+    "set_type": "owned",
+    "item_ids": [
+      "skyship_gyro_core",
+      "silkroad_wheel",
+      "horizon_sextant"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "caravan_time_rel_red",
+        "value": 0.18
+      },
+      {
+        "pieces": 3,
+        "stat": "trade_profit_rel_inc",
+        "value": 0.3
+      }
+    ]
+  },
+  {
+    "id": "set_transcendent_era",
+    "name_key": "set_set_transcendent_era_name",
+    "name_ko": "초월 고대 문명 세트",
+    "name_en": "Transcendent Ancient Era Set",
+    "set_type": "owned",
+    "item_ids": [
+      "chronos_hourglass",
+      "primordial_crown",
+      "genesis_anvil"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "offline_max_hours_flat",
+        "value": 12.0
+      },
+      {
+        "pieces": 3,
+        "stat": "all_business_eff_rel_inc",
+        "value": 0.35
+      }
+    ]
+  },
+  {
+    "id": "set_astral_sovereign",
+    "name_key": "set_set_astral_sovereign_name",
+    "name_ko": "성광 대제국 통치 세트",
+    "name_en": "Astral Empire Sovereign Set",
+    "set_type": "owned",
+    "item_ids": [
+      "aether_scepter",
+      "world_seal",
+      "eternity_banner"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "military_power_rel_inc",
+        "value": 0.35
+      },
+      {
+        "pieces": 3,
+        "stat": "offline_reward_rel_inc",
+        "value": 0.35
+      }
+    ]
+  },
+  {
+    "id": "set_ironhearth_guard",
+    "name_key": "set_set_ironhearth_guard_name",
+    "name_ko": "철로 수비대 세트",
+    "name_en": "Ironhearth Guard Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "ironhearth_sword",
+      "ironhearth_helm",
+      "ironhearth_cuirass"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_def_rel_inc",
+        "value": 0.12
+      },
+      {
+        "pieces": 3,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.1
+      }
+    ]
+  },
+  {
+    "id": "set_silver_lancer",
+    "name_key": "set_set_silver_lancer_name",
+    "name_ko": "은빛 창기사 세트",
+    "name_en": "Silver Lancer Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "silver_lance",
+      "silver_shield",
+      "silver_greaves"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.16
+      },
+      {
+        "pieces": 3,
+        "stat": "combat_def_rel_inc",
+        "value": 0.14
+      }
+    ]
+  },
+  {
+    "id": "set_ember_berserker",
+    "name_key": "set_set_ember_berserker_name",
+    "name_ko": "불씨 광전사 세트",
+    "name_en": "Ember Berserker Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "ember_greataxe",
+      "ember_gauntlets",
+      "ember_ring"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.22
+      },
+      {
+        "pieces": 3,
+        "stat": "loot_yield_rel_inc",
+        "value": 0.15
+      }
+    ]
+  },
+  {
+    "id": "set_verdant_ranger",
+    "name_key": "set_set_verdant_ranger_name",
+    "name_ko": "신록 명궁수 세트",
+    "name_en": "Verdant Ranger Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "verdant_bow",
+      "verdant_boots",
+      "verdant_necklace"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.15
+      },
+      {
+        "pieces": 3,
+        "stat": "adv_xp_rel_inc",
+        "value": 0.14
+      }
+    ]
+  },
+  {
+    "id": "set_shadow_guild",
+    "name_key": "set_set_shadow_guild_name",
+    "name_ko": "암영 암살단 세트",
+    "name_en": "Shadow Guild Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "shadow_dagger",
+      "shadow_gloves",
+      "shadow_amulet"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.2
+      },
+      {
+        "pieces": 3,
+        "stat": "rare_find_pp",
+        "value": 0.04
+      }
+    ]
+  },
+  {
+    "id": "set_azure_archmage",
+    "name_key": "set_set_azure_archmage_name",
+    "name_ko": "청옥 대마법사 세트",
+    "name_en": "Azure Archmage Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "azure_staff",
+      "azure_circlet",
+      "azure_ring"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.26
+      },
+      {
+        "pieces": 3,
+        "stat": "research_speed_rel_inc",
+        "value": 0.18
+      }
+    ]
+  },
+  {
+    "id": "set_paladin_dawn",
+    "name_key": "set_set_paladin_dawn_name",
+    "name_ko": "여명 성기사 세트",
+    "name_en": "Dawn Paladin Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "dawn_broadblade",
+      "dawn_aegis",
+      "dawn_plate"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_def_rel_inc",
+        "value": 0.28
+      },
+      {
+        "pieces": 3,
+        "stat": "adv_injury_rel_red",
+        "value": 0.18
+      }
+    ]
+  },
+  {
+    "id": "set_dragon_slayer",
+    "name_key": "set_set_dragon_slayer_name",
+    "name_ko": "용살자 원정대 세트",
+    "name_en": "Dragonslayer Expedition Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "wyrmslayer_spear",
+      "wyrmscale_armor",
+      "wyrmfang_amulet"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.34
+      },
+      {
+        "pieces": 3,
+        "stat": "loot_yield_rel_inc",
+        "value": 0.25
+      }
+    ]
+  },
+  {
+    "id": "set_obsidian_warden",
+    "name_key": "set_set_obsidian_warden_name",
+    "name_ko": "흑요석 수호단 세트",
+    "name_en": "Obsidian Warden Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "obsidian_waraxe",
+      "obsidian_helm",
+      "obsidian_boots"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_def_rel_inc",
+        "value": 0.35
+      },
+      {
+        "pieces": 3,
+        "stat": "military_power_rel_inc",
+        "value": 0.25
+      }
+    ]
+  },
+  {
+    "id": "set_celestial_archer",
+    "name_key": "set_set_celestial_archer_name",
+    "name_ko": "성광 천궁 세트",
+    "name_en": "Celestial Archer Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "celestial_bow",
+      "celestial_gloves",
+      "celestial_necklace"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.32
+      },
+      {
+        "pieces": 3,
+        "stat": "adv_xp_rel_inc",
+        "value": 0.25
+      }
+    ]
+  },
+  {
+    "id": "set_void_assassin",
+    "name_key": "set_set_void_assassin_name",
+    "name_ko": "공허 그림자 세트",
+    "name_en": "Void Shadow Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "void_kris",
+      "void_ring",
+      "void_boots"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.42
+      },
+      {
+        "pieces": 3,
+        "stat": "rare_find_pp",
+        "value": 0.06
+      }
+    ]
+  },
+  {
+    "id": "set_transcendent_sovereign",
+    "name_key": "set_set_transcendent_sovereign_name",
+    "name_ko": "초월 제왕 근위 세트",
+    "name_en": "Transcendent Sovereign Guard Set",
+    "set_type": "equipped",
+    "item_ids": [
+      "sovereign_excalibur",
+      "sovereign_plate",
+      "sovereign_shield"
+    ],
+    "bonuses": [
+      {
+        "pieces": 2,
+        "stat": "combat_atk_rel_inc",
+        "value": 0.48
+      },
+      {
+        "pieces": 3,
+        "stat": "combat_def_rel_inc",
+        "value": 0.45
+      }
+    ]
+  }
+]

@@ -1,0 +1,537 @@
+keys,ko,en,_notes
+ach_ach_augment_01_desc,운명의 증강 선택자 목표 1 달성,Reach 1 for Master of Augments,achievement
+ach_ach_augment_01_name,운명의 증강 선택자 1,Master of Augments 1,achievement
+ach_ach_augment_02_desc,운명의 증강 선택자 목표 2 달성,Reach 2 for Master of Augments,achievement
+ach_ach_augment_02_name,운명의 증강 선택자 2,Master of Augments 2,achievement
+ach_ach_augment_03_desc,운명의 증강 선택자 목표 4 달성,Reach 4 for Master of Augments,achievement
+ach_ach_augment_03_name,운명의 증강 선택자 3,Master of Augments 3,achievement
+ach_ach_augment_04_desc,운명의 증강 선택자 목표 6 달성,Reach 6 for Master of Augments,achievement
+ach_ach_augment_04_name,운명의 증강 선택자 4,Master of Augments 4,achievement
+ach_ach_augment_05_desc,운명의 증강 선택자 목표 9 달성,Reach 9 for Master of Augments,achievement
+ach_ach_augment_05_name,운명의 증강 선택자 5,Master of Augments 5,achievement
+ach_ach_augment_06_desc,운명의 증강 선택자 목표 12 달성,Reach 12 for Master of Augments,achievement
+ach_ach_augment_06_name,운명의 증강 선택자 6,Master of Augments 6,achievement
+ach_ach_augment_07_desc,운명의 증강 선택자 목표 16 달성,Reach 16 for Master of Augments,achievement
+ach_ach_augment_07_name,운명의 증강 선택자 7,Master of Augments 7,achievement
+ach_ach_augment_08_desc,운명의 증강 선택자 목표 20 달성,Reach 20 for Master of Augments,achievement
+ach_ach_augment_08_name,운명의 증강 선택자 8,Master of Augments 8,achievement
+ach_ach_augment_09_desc,운명의 증강 선택자 목표 25 달성,Reach 25 for Master of Augments,achievement
+ach_ach_augment_09_name,운명의 증강 선택자 9,Master of Augments 9,achievement
+ach_ach_augment_10_desc,운명의 증강 선택자 목표 30 달성,Reach 30 for Master of Augments,achievement
+ach_ach_augment_10_name,운명의 증강 선택자 10,Master of Augments 10,achievement
+ach_ach_augment_11_desc,운명의 증강 선택자 목표 40 달성,Reach 40 for Master of Augments,achievement
+ach_ach_augment_11_name,운명의 증강 선택자 11,Master of Augments 11,achievement
+ach_ach_augment_12_desc,운명의 증강 선택자 목표 50 달성,Reach 50 for Master of Augments,achievement
+ach_ach_augment_12_name,운명의 증강 선택자 12,Master of Augments 12,achievement
+ach_ach_codex_01_desc,장비 도감 수집가 목표 3 달성,Reach 3 for Codex Collector,achievement
+ach_ach_codex_01_name,장비 도감 수집가 1,Codex Collector 1,achievement
+ach_ach_codex_02_desc,장비 도감 수집가 목표 10 달성,Reach 10 for Codex Collector,achievement
+ach_ach_codex_02_name,장비 도감 수집가 2,Codex Collector 2,achievement
+ach_ach_codex_03_desc,장비 도감 수집가 목표 25 달성,Reach 25 for Codex Collector,achievement
+ach_ach_codex_03_name,장비 도감 수집가 3,Codex Collector 3,achievement
+ach_ach_codex_04_desc,장비 도감 수집가 목표 50 달성,Reach 50 for Codex Collector,achievement
+ach_ach_codex_04_name,장비 도감 수집가 4,Codex Collector 4,achievement
+ach_ach_codex_05_desc,장비 도감 수집가 목표 80 달성,Reach 80 for Codex Collector,achievement
+ach_ach_codex_05_name,장비 도감 수집가 5,Codex Collector 5,achievement
+ach_ach_codex_06_desc,장비 도감 수집가 목표 120 달성,Reach 120 for Codex Collector,achievement
+ach_ach_codex_06_name,장비 도감 수집가 6,Codex Collector 6,achievement
+ach_ach_codex_07_desc,장비 도감 수집가 목표 160 달성,Reach 160 for Codex Collector,achievement
+ach_ach_codex_07_name,장비 도감 수집가 7,Codex Collector 7,achievement
+ach_ach_codex_08_desc,장비 도감 수집가 목표 200 달성,Reach 200 for Codex Collector,achievement
+ach_ach_codex_08_name,장비 도감 수집가 8,Codex Collector 8,achievement
+ach_ach_codex_09_desc,장비 도감 수집가 목표 240 달성,Reach 240 for Codex Collector,achievement
+ach_ach_codex_09_name,장비 도감 수집가 9,Codex Collector 9,achievement
+ach_ach_codex_10_desc,장비 도감 수집가 목표 270 달성,Reach 270 for Codex Collector,achievement
+ach_ach_codex_10_name,장비 도감 수집가 10,Codex Collector 10,achievement
+ach_ach_codex_11_desc,장비 도감 수집가 목표 300 달성,Reach 300 for Codex Collector,achievement
+ach_ach_codex_11_name,장비 도감 수집가 11,Codex Collector 11,achievement
+ach_ach_codex_12_desc,장비 도감 수집가 목표 320 달성,Reach 320 for Codex Collector,achievement
+ach_ach_codex_12_name,장비 도감 수집가 12,Codex Collector 12,achievement
+ach_ach_craft_01_desc,대장장이 장인 목표 1 달성,Reach 1 for Master Blacksmith,achievement
+ach_ach_craft_01_name,대장장이 장인 1,Master Blacksmith 1,achievement
+ach_ach_craft_02_desc,대장장이 장인 목표 5 달성,Reach 5 for Master Blacksmith,achievement
+ach_ach_craft_02_name,대장장이 장인 2,Master Blacksmith 2,achievement
+ach_ach_craft_03_desc,대장장이 장인 목표 15 달성,Reach 15 for Master Blacksmith,achievement
+ach_ach_craft_03_name,대장장이 장인 3,Master Blacksmith 3,achievement
+ach_ach_craft_04_desc,대장장이 장인 목표 40 달성,Reach 40 for Master Blacksmith,achievement
+ach_ach_craft_04_name,대장장이 장인 4,Master Blacksmith 4,achievement
+ach_ach_craft_05_desc,대장장이 장인 목표 100 달성,Reach 100 for Master Blacksmith,achievement
+ach_ach_craft_05_name,대장장이 장인 5,Master Blacksmith 5,achievement
+ach_ach_craft_06_desc,대장장이 장인 목표 250 달성,Reach 250 for Master Blacksmith,achievement
+ach_ach_craft_06_name,대장장이 장인 6,Master Blacksmith 6,achievement
+ach_ach_craft_07_desc,대장장이 장인 목표 500 달성,Reach 500 for Master Blacksmith,achievement
+ach_ach_craft_07_name,대장장이 장인 7,Master Blacksmith 7,achievement
+ach_ach_craft_08_desc,대장장이 장인 목표 1000 달성,Reach 1000 for Master Blacksmith,achievement
+ach_ach_craft_08_name,대장장이 장인 8,Master Blacksmith 8,achievement
+ach_ach_craft_09_desc,대장장이 장인 목표 2500 달성,Reach 2500 for Master Blacksmith,achievement
+ach_ach_craft_09_name,대장장이 장인 9,Master Blacksmith 9,achievement
+ach_ach_craft_10_desc,대장장이 장인 목표 5000 달성,Reach 5000 for Master Blacksmith,achievement
+ach_ach_craft_10_name,대장장이 장인 10,Master Blacksmith 10,achievement
+ach_ach_craft_11_desc,대장장이 장인 목표 10000 달성,Reach 10000 for Master Blacksmith,achievement
+ach_ach_craft_11_name,대장장이 장인 11,Master Blacksmith 11,achievement
+ach_ach_craft_12_desc,대장장이 장인 목표 25000 달성,Reach 25000 for Master Blacksmith,achievement
+ach_ach_craft_12_name,대장장이 장인 12,Master Blacksmith 12,achievement
+ach_ach_enhance_01_desc,강화의 달인 목표 1 달성,Reach 1 for Enhancement Master,achievement
+ach_ach_enhance_01_name,강화의 달인 1,Enhancement Master 1,achievement
+ach_ach_enhance_02_desc,강화의 달인 목표 5 달성,Reach 5 for Enhancement Master,achievement
+ach_ach_enhance_02_name,강화의 달인 2,Enhancement Master 2,achievement
+ach_ach_enhance_03_desc,강화의 달인 목표 15 달성,Reach 15 for Enhancement Master,achievement
+ach_ach_enhance_03_name,강화의 달인 3,Enhancement Master 3,achievement
+ach_ach_enhance_04_desc,강화의 달인 목표 40 달성,Reach 40 for Enhancement Master,achievement
+ach_ach_enhance_04_name,강화의 달인 4,Enhancement Master 4,achievement
+ach_ach_enhance_05_desc,강화의 달인 목표 100 달성,Reach 100 for Enhancement Master,achievement
+ach_ach_enhance_05_name,강화의 달인 5,Enhancement Master 5,achievement
+ach_ach_enhance_06_desc,강화의 달인 목표 250 달성,Reach 250 for Enhancement Master,achievement
+ach_ach_enhance_06_name,강화의 달인 6,Enhancement Master 6,achievement
+ach_ach_enhance_07_desc,강화의 달인 목표 500 달성,Reach 500 for Enhancement Master,achievement
+ach_ach_enhance_07_name,강화의 달인 7,Enhancement Master 7,achievement
+ach_ach_enhance_08_desc,강화의 달인 목표 1000 달성,Reach 1000 for Enhancement Master,achievement
+ach_ach_enhance_08_name,강화의 달인 8,Enhancement Master 8,achievement
+ach_ach_enhance_09_desc,강화의 달인 목표 2500 달성,Reach 2500 for Enhancement Master,achievement
+ach_ach_enhance_09_name,강화의 달인 9,Enhancement Master 9,achievement
+ach_ach_enhance_10_desc,강화의 달인 목표 5000 달성,Reach 5000 for Enhancement Master,achievement
+ach_ach_enhance_10_name,강화의 달인 10,Enhancement Master 10,achievement
+ach_ach_enhance_11_desc,강화의 달인 목표 10000 달성,Reach 10000 for Enhancement Master,achievement
+ach_ach_enhance_11_name,강화의 달인 11,Enhancement Master 11,achievement
+ach_ach_enhance_12_desc,강화의 달인 목표 25000 달성,Reach 25000 for Enhancement Master,achievement
+ach_ach_enhance_12_name,강화의 달인 12,Enhancement Master 12,achievement
+ach_ach_expedition_01_desc,원정 길드 영웅 목표 1 달성,Reach 1 for Guild Expedition Hero,achievement
+ach_ach_expedition_01_name,원정 길드 영웅 1,Guild Expedition Hero 1,achievement
+ach_ach_expedition_02_desc,원정 길드 영웅 목표 3 달성,Reach 3 for Guild Expedition Hero,achievement
+ach_ach_expedition_02_name,원정 길드 영웅 2,Guild Expedition Hero 2,achievement
+ach_ach_expedition_03_desc,원정 길드 영웅 목표 10 달성,Reach 10 for Guild Expedition Hero,achievement
+ach_ach_expedition_03_name,원정 길드 영웅 3,Guild Expedition Hero 3,achievement
+ach_ach_expedition_04_desc,원정 길드 영웅 목표 25 달성,Reach 25 for Guild Expedition Hero,achievement
+ach_ach_expedition_04_name,원정 길드 영웅 4,Guild Expedition Hero 4,achievement
+ach_ach_expedition_05_desc,원정 길드 영웅 목표 60 달성,Reach 60 for Guild Expedition Hero,achievement
+ach_ach_expedition_05_name,원정 길드 영웅 5,Guild Expedition Hero 5,achievement
+ach_ach_expedition_06_desc,원정 길드 영웅 목표 120 달성,Reach 120 for Guild Expedition Hero,achievement
+ach_ach_expedition_06_name,원정 길드 영웅 6,Guild Expedition Hero 6,achievement
+ach_ach_expedition_07_desc,원정 길드 영웅 목표 250 달성,Reach 250 for Guild Expedition Hero,achievement
+ach_ach_expedition_07_name,원정 길드 영웅 7,Guild Expedition Hero 7,achievement
+ach_ach_expedition_08_desc,원정 길드 영웅 목표 500 달성,Reach 500 for Guild Expedition Hero,achievement
+ach_ach_expedition_08_name,원정 길드 영웅 8,Guild Expedition Hero 8,achievement
+ach_ach_expedition_09_desc,원정 길드 영웅 목표 1000 달성,Reach 1000 for Guild Expedition Hero,achievement
+ach_ach_expedition_09_name,원정 길드 영웅 9,Guild Expedition Hero 9,achievement
+ach_ach_expedition_10_desc,원정 길드 영웅 목표 2000 달성,Reach 2000 for Guild Expedition Hero,achievement
+ach_ach_expedition_10_name,원정 길드 영웅 10,Guild Expedition Hero 10,achievement
+ach_ach_expedition_11_desc,원정 길드 영웅 목표 4000 달성,Reach 4000 for Guild Expedition Hero,achievement
+ach_ach_expedition_11_name,원정 길드 영웅 11,Guild Expedition Hero 11,achievement
+ach_ach_expedition_12_desc,원정 길드 영웅 목표 8000 달성,Reach 8000 for Guild Expedition Hero,achievement
+ach_ach_expedition_12_name,원정 길드 영웅 12,Guild Expedition Hero 12,achievement
+ach_ach_hospital_01_desc,생명의 수호자 목표 1 달성,Reach 1 for Guardian of Life,achievement
+ach_ach_hospital_01_name,생명의 수호자 1,Guardian of Life 1,achievement
+ach_ach_hospital_02_desc,생명의 수호자 목표 5 달성,Reach 5 for Guardian of Life,achievement
+ach_ach_hospital_02_name,생명의 수호자 2,Guardian of Life 2,achievement
+ach_ach_hospital_03_desc,생명의 수호자 목표 15 달성,Reach 15 for Guardian of Life,achievement
+ach_ach_hospital_03_name,생명의 수호자 3,Guardian of Life 3,achievement
+ach_ach_hospital_04_desc,생명의 수호자 목표 40 달성,Reach 40 for Guardian of Life,achievement
+ach_ach_hospital_04_name,생명의 수호자 4,Guardian of Life 4,achievement
+ach_ach_hospital_05_desc,생명의 수호자 목표 100 달성,Reach 100 for Guardian of Life,achievement
+ach_ach_hospital_05_name,생명의 수호자 5,Guardian of Life 5,achievement
+ach_ach_hospital_06_desc,생명의 수호자 목표 250 달성,Reach 250 for Guardian of Life,achievement
+ach_ach_hospital_06_name,생명의 수호자 6,Guardian of Life 6,achievement
+ach_ach_hospital_07_desc,생명의 수호자 목표 500 달성,Reach 500 for Guardian of Life,achievement
+ach_ach_hospital_07_name,생명의 수호자 7,Guardian of Life 7,achievement
+ach_ach_hospital_08_desc,생명의 수호자 목표 1000 달성,Reach 1000 for Guardian of Life,achievement
+ach_ach_hospital_08_name,생명의 수호자 8,Guardian of Life 8,achievement
+ach_ach_hospital_09_desc,생명의 수호자 목표 2000 달성,Reach 2000 for Guardian of Life,achievement
+ach_ach_hospital_09_name,생명의 수호자 9,Guardian of Life 9,achievement
+ach_ach_hospital_10_desc,생명의 수호자 목표 4000 달성,Reach 4000 for Guardian of Life,achievement
+ach_ach_hospital_10_name,생명의 수호자 10,Guardian of Life 10,achievement
+ach_ach_hospital_11_desc,생명의 수호자 목표 8000 달성,Reach 8000 for Guardian of Life,achievement
+ach_ach_hospital_11_name,생명의 수호자 11,Guardian of Life 11,achievement
+ach_ach_hospital_12_desc,생명의 수호자 목표 15000 달성,Reach 15000 for Guardian of Life,achievement
+ach_ach_hospital_12_name,생명의 수호자 12,Guardian of Life 12,achievement
+ach_ach_research_01_desc,왕립 대학자 목표 1 달성,Reach 1 for Royal Grand Scholar,achievement
+ach_ach_research_01_name,왕립 대학자 1,Royal Grand Scholar 1,achievement
+ach_ach_research_02_desc,왕립 대학자 목표 3 달성,Reach 3 for Royal Grand Scholar,achievement
+ach_ach_research_02_name,왕립 대학자 2,Royal Grand Scholar 2,achievement
+ach_ach_research_03_desc,왕립 대학자 목표 8 달성,Reach 8 for Royal Grand Scholar,achievement
+ach_ach_research_03_name,왕립 대학자 3,Royal Grand Scholar 3,achievement
+ach_ach_research_04_desc,왕립 대학자 목표 15 달성,Reach 15 for Royal Grand Scholar,achievement
+ach_ach_research_04_name,왕립 대학자 4,Royal Grand Scholar 4,achievement
+ach_ach_research_05_desc,왕립 대학자 목표 25 달성,Reach 25 for Royal Grand Scholar,achievement
+ach_ach_research_05_name,왕립 대학자 5,Royal Grand Scholar 5,achievement
+ach_ach_research_06_desc,왕립 대학자 목표 35 달성,Reach 35 for Royal Grand Scholar,achievement
+ach_ach_research_06_name,왕립 대학자 6,Royal Grand Scholar 6,achievement
+ach_ach_research_07_desc,왕립 대학자 목표 45 달성,Reach 45 for Royal Grand Scholar,achievement
+ach_ach_research_07_name,왕립 대학자 7,Royal Grand Scholar 7,achievement
+ach_ach_research_08_desc,왕립 대학자 목표 60 달성,Reach 60 for Royal Grand Scholar,achievement
+ach_ach_research_08_name,왕립 대학자 8,Royal Grand Scholar 8,achievement
+ach_ach_research_09_desc,왕립 대학자 목표 75 달성,Reach 75 for Royal Grand Scholar,achievement
+ach_ach_research_09_name,왕립 대학자 9,Royal Grand Scholar 9,achievement
+ach_ach_research_10_desc,왕립 대학자 목표 88 달성,Reach 88 for Royal Grand Scholar,achievement
+ach_ach_research_10_name,왕립 대학자 10,Royal Grand Scholar 10,achievement
+ach_ach_research_11_desc,왕립 대학자 목표 98 달성,Reach 98 for Royal Grand Scholar,achievement
+ach_ach_research_11_name,왕립 대학자 11,Royal Grand Scholar 11,achievement
+ach_ach_research_12_desc,왕립 대학자 목표 108 달성,Reach 108 for Royal Grand Scholar,achievement
+ach_ach_research_12_name,왕립 대학자 12,Royal Grand Scholar 12,achievement
+ach_ach_stage_01_desc,시대의 개척자 목표 2 달성,Reach 2 for Pioneer of Eras,achievement
+ach_ach_stage_01_name,시대의 개척자 1,Pioneer of Eras 1,achievement
+ach_ach_stage_02_desc,시대의 개척자 목표 3 달성,Reach 3 for Pioneer of Eras,achievement
+ach_ach_stage_02_name,시대의 개척자 2,Pioneer of Eras 2,achievement
+ach_ach_stage_03_desc,시대의 개척자 목표 4 달성,Reach 4 for Pioneer of Eras,achievement
+ach_ach_stage_03_name,시대의 개척자 3,Pioneer of Eras 3,achievement
+ach_ach_stage_04_desc,시대의 개척자 목표 5 달성,Reach 5 for Pioneer of Eras,achievement
+ach_ach_stage_04_name,시대의 개척자 4,Pioneer of Eras 4,achievement
+ach_ach_stage_05_desc,시대의 개척자 목표 6 달성,Reach 6 for Pioneer of Eras,achievement
+ach_ach_stage_05_name,시대의 개척자 5,Pioneer of Eras 5,achievement
+ach_ach_stage_06_desc,시대의 개척자 목표 7 달성,Reach 7 for Pioneer of Eras,achievement
+ach_ach_stage_06_name,시대의 개척자 6,Pioneer of Eras 6,achievement
+ach_ach_stage_07_desc,시대의 개척자 목표 8 달성,Reach 8 for Pioneer of Eras,achievement
+ach_ach_stage_07_name,시대의 개척자 7,Pioneer of Eras 7,achievement
+ach_ach_stage_08_desc,시대의 개척자 목표 9 달성,Reach 9 for Pioneer of Eras,achievement
+ach_ach_stage_08_name,시대의 개척자 8,Pioneer of Eras 8,achievement
+ach_ach_stage_09_desc,시대의 개척자 목표 10 달성,Reach 10 for Pioneer of Eras,achievement
+ach_ach_stage_09_name,시대의 개척자 9,Pioneer of Eras 9,achievement
+ach_ach_stage_10_desc,시대의 개척자 목표 11 달성,Reach 11 for Pioneer of Eras,achievement
+ach_ach_stage_10_name,시대의 개척자 10,Pioneer of Eras 10,achievement
+ach_ach_stage_11_desc,시대의 개척자 목표 11 달성,Reach 11 for Pioneer of Eras,achievement
+ach_ach_stage_11_name,시대의 개척자 11,Pioneer of Eras 11,achievement
+ach_ach_stage_12_desc,시대의 개척자 목표 11 달성,Reach 11 for Pioneer of Eras,achievement
+ach_ach_stage_12_name,시대의 개척자 12,Pioneer of Eras 12,achievement
+ach_ach_trade_01_desc,황금 상단 거상 목표 1 달성,Reach 1 for Golden Caravan Tycoon,achievement
+ach_ach_trade_01_name,황금 상단 거상 1,Golden Caravan Tycoon 1,achievement
+ach_ach_trade_02_desc,황금 상단 거상 목표 3 달성,Reach 3 for Golden Caravan Tycoon,achievement
+ach_ach_trade_02_name,황금 상단 거상 2,Golden Caravan Tycoon 2,achievement
+ach_ach_trade_03_desc,황금 상단 거상 목표 10 달성,Reach 10 for Golden Caravan Tycoon,achievement
+ach_ach_trade_03_name,황금 상단 거상 3,Golden Caravan Tycoon 3,achievement
+ach_ach_trade_04_desc,황금 상단 거상 목표 25 달성,Reach 25 for Golden Caravan Tycoon,achievement
+ach_ach_trade_04_name,황금 상단 거상 4,Golden Caravan Tycoon 4,achievement
+ach_ach_trade_05_desc,황금 상단 거상 목표 60 달성,Reach 60 for Golden Caravan Tycoon,achievement
+ach_ach_trade_05_name,황금 상단 거상 5,Golden Caravan Tycoon 5,achievement
+ach_ach_trade_06_desc,황금 상단 거상 목표 120 달성,Reach 120 for Golden Caravan Tycoon,achievement
+ach_ach_trade_06_name,황금 상단 거상 6,Golden Caravan Tycoon 6,achievement
+ach_ach_trade_07_desc,황금 상단 거상 목표 250 달성,Reach 250 for Golden Caravan Tycoon,achievement
+ach_ach_trade_07_name,황금 상단 거상 7,Golden Caravan Tycoon 7,achievement
+ach_ach_trade_08_desc,황금 상단 거상 목표 500 달성,Reach 500 for Golden Caravan Tycoon,achievement
+ach_ach_trade_08_name,황금 상단 거상 8,Golden Caravan Tycoon 8,achievement
+ach_ach_trade_09_desc,황금 상단 거상 목표 1000 달성,Reach 1000 for Golden Caravan Tycoon,achievement
+ach_ach_trade_09_name,황금 상단 거상 9,Golden Caravan Tycoon 9,achievement
+ach_ach_trade_10_desc,황금 상단 거상 목표 2000 달성,Reach 2000 for Golden Caravan Tycoon,achievement
+ach_ach_trade_10_name,황금 상단 거상 10,Golden Caravan Tycoon 10,achievement
+ach_ach_trade_11_desc,황금 상단 거상 목표 4000 달성,Reach 4000 for Golden Caravan Tycoon,achievement
+ach_ach_trade_11_name,황금 상단 거상 11,Golden Caravan Tycoon 11,achievement
+ach_ach_trade_12_desc,황금 상단 거상 목표 8000 달성,Reach 8000 for Golden Caravan Tycoon,achievement
+ach_ach_trade_12_name,황금 상단 거상 12,Golden Caravan Tycoon 12,achievement
+quest_q_daily_01_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,daily
+quest_q_daily_01_name,[일일 의뢰] 제1장,[Daily Commission] #1,daily
+quest_q_daily_02_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,daily
+quest_q_daily_02_name,[일일 의뢰] 제2장,[Daily Commission] #2,daily
+quest_q_daily_03_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,daily
+quest_q_daily_03_name,[일일 의뢰] 제3장,[Daily Commission] #3,daily
+quest_q_daily_04_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,daily
+quest_q_daily_04_name,[일일 의뢰] 제4장,[Daily Commission] #4,daily
+quest_q_daily_05_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,daily
+quest_q_daily_05_name,[일일 의뢰] 제5장,[Daily Commission] #5,daily
+quest_q_daily_06_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,daily
+quest_q_daily_06_name,[일일 의뢰] 제6장,[Daily Commission] #6,daily
+quest_q_daily_07_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,daily
+quest_q_daily_07_name,[일일 의뢰] 제7장,[Daily Commission] #7,daily
+quest_q_daily_08_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,daily
+quest_q_daily_08_name,[일일 의뢰] 제8장,[Daily Commission] #8,daily
+quest_q_daily_09_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,daily
+quest_q_daily_09_name,[일일 의뢰] 제9장,[Daily Commission] #9,daily
+quest_q_daily_10_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,daily
+quest_q_daily_10_name,[일일 의뢰] 제10장,[Daily Commission] #10,daily
+quest_q_daily_11_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,daily
+quest_q_daily_11_name,[일일 의뢰] 제11장,[Daily Commission] #11,daily
+quest_q_daily_12_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,daily
+quest_q_daily_12_name,[일일 의뢰] 제12장,[Daily Commission] #12,daily
+quest_q_daily_13_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,daily
+quest_q_daily_13_name,[일일 의뢰] 제13장,[Daily Commission] #13,daily
+quest_q_daily_14_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,daily
+quest_q_daily_14_name,[일일 의뢰] 제14장,[Daily Commission] #14,daily
+quest_q_daily_15_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,daily
+quest_q_daily_15_name,[일일 의뢰] 제15장,[Daily Commission] #15,daily
+quest_q_daily_16_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,daily
+quest_q_daily_16_name,[일일 의뢰] 제16장,[Daily Commission] #16,daily
+quest_q_daily_17_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,daily
+quest_q_daily_17_name,[일일 의뢰] 제17장,[Daily Commission] #17,daily
+quest_q_daily_18_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,daily
+quest_q_daily_18_name,[일일 의뢰] 제18장,[Daily Commission] #18,daily
+quest_q_daily_19_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,daily
+quest_q_daily_19_name,[일일 의뢰] 제19장,[Daily Commission] #19,daily
+quest_q_daily_20_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,daily
+quest_q_daily_20_name,[일일 의뢰] 제20장,[Daily Commission] #20,daily
+quest_q_daily_21_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,daily
+quest_q_daily_21_name,[일일 의뢰] 제21장,[Daily Commission] #21,daily
+quest_q_daily_22_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,daily
+quest_q_daily_22_name,[일일 의뢰] 제22장,[Daily Commission] #22,daily
+quest_q_daily_23_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,daily
+quest_q_daily_23_name,[일일 의뢰] 제23장,[Daily Commission] #23,daily
+quest_q_daily_24_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,daily
+quest_q_daily_24_name,[일일 의뢰] 제24장,[Daily Commission] #24,daily
+quest_q_daily_25_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,daily
+quest_q_daily_25_name,[일일 의뢰] 제25장,[Daily Commission] #25,daily
+quest_q_daily_26_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,daily
+quest_q_daily_26_name,[일일 의뢰] 제26장,[Daily Commission] #26,daily
+quest_q_daily_27_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,daily
+quest_q_daily_27_name,[일일 의뢰] 제27장,[Daily Commission] #27,daily
+quest_q_daily_28_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,daily
+quest_q_daily_28_name,[일일 의뢰] 제28장,[Daily Commission] #28,daily
+quest_q_daily_29_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,daily
+quest_q_daily_29_name,[일일 의뢰] 제29장,[Daily Commission] #29,daily
+quest_q_daily_30_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,daily
+quest_q_daily_30_name,[일일 의뢰] 제30장,[Daily Commission] #30,daily
+quest_q_daily_31_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,daily
+quest_q_daily_31_name,[일일 의뢰] 제31장,[Daily Commission] #31,daily
+quest_q_daily_32_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,daily
+quest_q_daily_32_name,[일일 의뢰] 제32장,[Daily Commission] #32,daily
+quest_q_daily_33_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,daily
+quest_q_daily_33_name,[일일 의뢰] 제33장,[Daily Commission] #33,daily
+quest_q_daily_34_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,daily
+quest_q_daily_34_name,[일일 의뢰] 제34장,[Daily Commission] #34,daily
+quest_q_daily_35_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,daily
+quest_q_daily_35_name,[일일 의뢰] 제35장,[Daily Commission] #35,daily
+quest_q_daily_36_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,daily
+quest_q_daily_36_name,[일일 의뢰] 제36장,[Daily Commission] #36,daily
+quest_q_daily_37_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,daily
+quest_q_daily_37_name,[일일 의뢰] 제37장,[Daily Commission] #37,daily
+quest_q_daily_38_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,daily
+quest_q_daily_38_name,[일일 의뢰] 제38장,[Daily Commission] #38,daily
+quest_q_daily_39_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,daily
+quest_q_daily_39_name,[일일 의뢰] 제39장,[Daily Commission] #39,daily
+quest_q_daily_40_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,daily
+quest_q_daily_40_name,[일일 의뢰] 제40장,[Daily Commission] #40,daily
+quest_q_main_01_desc,craft 활동 1회 완수하기,Complete 1 craft task(s).,main
+quest_q_main_01_name,[메인 성장 퀘스트] 제1장,[Main Growth Quest] #1,main
+quest_q_main_02_desc,enhance 활동 2회 완수하기,Complete 2 enhance task(s).,main
+quest_q_main_02_name,[메인 성장 퀘스트] 제2장,[Main Growth Quest] #2,main
+quest_q_main_03_desc,expedition 활동 3회 완수하기,Complete 3 expedition task(s).,main
+quest_q_main_03_name,[메인 성장 퀘스트] 제3장,[Main Growth Quest] #3,main
+quest_q_main_04_desc,trade 활동 4회 완수하기,Complete 4 trade task(s).,main
+quest_q_main_04_name,[메인 성장 퀘스트] 제4장,[Main Growth Quest] #4,main
+quest_q_main_05_desc,heal 활동 5회 완수하기,Complete 5 heal task(s).,main
+quest_q_main_05_name,[메인 성장 퀘스트] 제5장,[Main Growth Quest] #5,main
+quest_q_main_06_desc,stage 활동 6회 완수하기,Complete 6 stage task(s).,main
+quest_q_main_06_name,[메인 성장 퀘스트] 제6장,[Main Growth Quest] #6,main
+quest_q_main_07_desc,craft 활동 7회 완수하기,Complete 7 craft task(s).,main
+quest_q_main_07_name,[메인 성장 퀘스트] 제7장,[Main Growth Quest] #7,main
+quest_q_main_08_desc,enhance 활동 8회 완수하기,Complete 8 enhance task(s).,main
+quest_q_main_08_name,[메인 성장 퀘스트] 제8장,[Main Growth Quest] #8,main
+quest_q_main_09_desc,expedition 활동 9회 완수하기,Complete 9 expedition task(s).,main
+quest_q_main_09_name,[메인 성장 퀘스트] 제9장,[Main Growth Quest] #9,main
+quest_q_main_10_desc,trade 활동 10회 완수하기,Complete 10 trade task(s).,main
+quest_q_main_10_name,[메인 성장 퀘스트] 제10장,[Main Growth Quest] #10,main
+quest_q_main_11_desc,heal 활동 11회 완수하기,Complete 11 heal task(s).,main
+quest_q_main_11_name,[메인 성장 퀘스트] 제11장,[Main Growth Quest] #11,main
+quest_q_main_12_desc,stage 활동 12회 완수하기,Complete 12 stage task(s).,main
+quest_q_main_12_name,[메인 성장 퀘스트] 제12장,[Main Growth Quest] #12,main
+quest_q_main_13_desc,craft 활동 13회 완수하기,Complete 13 craft task(s).,main
+quest_q_main_13_name,[메인 성장 퀘스트] 제13장,[Main Growth Quest] #13,main
+quest_q_main_14_desc,enhance 활동 14회 완수하기,Complete 14 enhance task(s).,main
+quest_q_main_14_name,[메인 성장 퀘스트] 제14장,[Main Growth Quest] #14,main
+quest_q_main_15_desc,expedition 활동 15회 완수하기,Complete 15 expedition task(s).,main
+quest_q_main_15_name,[메인 성장 퀘스트] 제15장,[Main Growth Quest] #15,main
+quest_q_main_16_desc,trade 활동 16회 완수하기,Complete 16 trade task(s).,main
+quest_q_main_16_name,[메인 성장 퀘스트] 제16장,[Main Growth Quest] #16,main
+quest_q_main_17_desc,heal 활동 17회 완수하기,Complete 17 heal task(s).,main
+quest_q_main_17_name,[메인 성장 퀘스트] 제17장,[Main Growth Quest] #17,main
+quest_q_main_18_desc,stage 활동 18회 완수하기,Complete 18 stage task(s).,main
+quest_q_main_18_name,[메인 성장 퀘스트] 제18장,[Main Growth Quest] #18,main
+quest_q_main_19_desc,craft 활동 19회 완수하기,Complete 19 craft task(s).,main
+quest_q_main_19_name,[메인 성장 퀘스트] 제19장,[Main Growth Quest] #19,main
+quest_q_main_20_desc,enhance 활동 20회 완수하기,Complete 20 enhance task(s).,main
+quest_q_main_20_name,[메인 성장 퀘스트] 제20장,[Main Growth Quest] #20,main
+quest_q_main_21_desc,expedition 활동 21회 완수하기,Complete 21 expedition task(s).,main
+quest_q_main_21_name,[메인 성장 퀘스트] 제21장,[Main Growth Quest] #21,main
+quest_q_main_22_desc,trade 활동 22회 완수하기,Complete 22 trade task(s).,main
+quest_q_main_22_name,[메인 성장 퀘스트] 제22장,[Main Growth Quest] #22,main
+quest_q_main_23_desc,heal 활동 23회 완수하기,Complete 23 heal task(s).,main
+quest_q_main_23_name,[메인 성장 퀘스트] 제23장,[Main Growth Quest] #23,main
+quest_q_main_24_desc,stage 활동 24회 완수하기,Complete 24 stage task(s).,main
+quest_q_main_24_name,[메인 성장 퀘스트] 제24장,[Main Growth Quest] #24,main
+quest_q_main_25_desc,craft 활동 25회 완수하기,Complete 25 craft task(s).,main
+quest_q_main_25_name,[메인 성장 퀘스트] 제25장,[Main Growth Quest] #25,main
+quest_q_main_26_desc,enhance 활동 26회 완수하기,Complete 26 enhance task(s).,main
+quest_q_main_26_name,[메인 성장 퀘스트] 제26장,[Main Growth Quest] #26,main
+quest_q_main_27_desc,expedition 활동 27회 완수하기,Complete 27 expedition task(s).,main
+quest_q_main_27_name,[메인 성장 퀘스트] 제27장,[Main Growth Quest] #27,main
+quest_q_main_28_desc,trade 활동 28회 완수하기,Complete 28 trade task(s).,main
+quest_q_main_28_name,[메인 성장 퀘스트] 제28장,[Main Growth Quest] #28,main
+quest_q_main_29_desc,heal 활동 29회 완수하기,Complete 29 heal task(s).,main
+quest_q_main_29_name,[메인 성장 퀘스트] 제29장,[Main Growth Quest] #29,main
+quest_q_main_30_desc,stage 활동 30회 완수하기,Complete 30 stage task(s).,main
+quest_q_main_30_name,[메인 성장 퀘스트] 제30장,[Main Growth Quest] #30,main
+quest_q_main_31_desc,craft 활동 31회 완수하기,Complete 31 craft task(s).,main
+quest_q_main_31_name,[메인 성장 퀘스트] 제31장,[Main Growth Quest] #31,main
+quest_q_main_32_desc,enhance 활동 32회 완수하기,Complete 32 enhance task(s).,main
+quest_q_main_32_name,[메인 성장 퀘스트] 제32장,[Main Growth Quest] #32,main
+quest_q_main_33_desc,expedition 활동 33회 완수하기,Complete 33 expedition task(s).,main
+quest_q_main_33_name,[메인 성장 퀘스트] 제33장,[Main Growth Quest] #33,main
+quest_q_main_34_desc,trade 활동 34회 완수하기,Complete 34 trade task(s).,main
+quest_q_main_34_name,[메인 성장 퀘스트] 제34장,[Main Growth Quest] #34,main
+quest_q_main_35_desc,heal 활동 35회 완수하기,Complete 35 heal task(s).,main
+quest_q_main_35_name,[메인 성장 퀘스트] 제35장,[Main Growth Quest] #35,main
+quest_q_main_36_desc,stage 활동 36회 완수하기,Complete 36 stage task(s).,main
+quest_q_main_36_name,[메인 성장 퀘스트] 제36장,[Main Growth Quest] #36,main
+quest_q_main_37_desc,craft 활동 37회 완수하기,Complete 37 craft task(s).,main
+quest_q_main_37_name,[메인 성장 퀘스트] 제37장,[Main Growth Quest] #37,main
+quest_q_main_38_desc,enhance 활동 38회 완수하기,Complete 38 enhance task(s).,main
+quest_q_main_38_name,[메인 성장 퀘스트] 제38장,[Main Growth Quest] #38,main
+quest_q_main_39_desc,expedition 활동 39회 완수하기,Complete 39 expedition task(s).,main
+quest_q_main_39_name,[메인 성장 퀘스트] 제39장,[Main Growth Quest] #39,main
+quest_q_main_40_desc,trade 활동 40회 완수하기,Complete 40 trade task(s).,main
+quest_q_main_40_name,[메인 성장 퀘스트] 제40장,[Main Growth Quest] #40,main
+quest_q_special_01_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,special
+quest_q_special_01_name,[왕실 특별 주문] 제1장,[Royal Special Order] #1,special
+quest_q_special_02_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,special
+quest_q_special_02_name,[왕실 특별 주문] 제2장,[Royal Special Order] #2,special
+quest_q_special_03_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,special
+quest_q_special_03_name,[왕실 특별 주문] 제3장,[Royal Special Order] #3,special
+quest_q_special_04_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,special
+quest_q_special_04_name,[왕실 특별 주문] 제4장,[Royal Special Order] #4,special
+quest_q_special_05_desc,craft 활동 1회 완수하기,Complete 1 craft task(s).,special
+quest_q_special_05_name,[왕실 특별 주문] 제5장,[Royal Special Order] #5,special
+quest_q_special_06_desc,enhance 활동 2회 완수하기,Complete 2 enhance task(s).,special
+quest_q_special_06_name,[왕실 특별 주문] 제6장,[Royal Special Order] #6,special
+quest_q_special_07_desc,expedition 활동 3회 완수하기,Complete 3 expedition task(s).,special
+quest_q_special_07_name,[왕실 특별 주문] 제7장,[Royal Special Order] #7,special
+quest_q_special_08_desc,trade 활동 4회 완수하기,Complete 4 trade task(s).,special
+quest_q_special_08_name,[왕실 특별 주문] 제8장,[Royal Special Order] #8,special
+quest_q_special_09_desc,craft 활동 5회 완수하기,Complete 5 craft task(s).,special
+quest_q_special_09_name,[왕실 특별 주문] 제9장,[Royal Special Order] #9,special
+quest_q_special_10_desc,enhance 활동 1회 완수하기,Complete 1 enhance task(s).,special
+quest_q_special_10_name,[왕실 특별 주문] 제10장,[Royal Special Order] #10,special
+quest_q_special_11_desc,expedition 활동 2회 완수하기,Complete 2 expedition task(s).,special
+quest_q_special_11_name,[왕실 특별 주문] 제11장,[Royal Special Order] #11,special
+quest_q_special_12_desc,trade 활동 3회 완수하기,Complete 3 trade task(s).,special
+quest_q_special_12_name,[왕실 특별 주문] 제12장,[Royal Special Order] #12,special
+quest_q_special_13_desc,craft 활동 4회 완수하기,Complete 4 craft task(s).,special
+quest_q_special_13_name,[왕실 특별 주문] 제13장,[Royal Special Order] #13,special
+quest_q_special_14_desc,enhance 활동 5회 완수하기,Complete 5 enhance task(s).,special
+quest_q_special_14_name,[왕실 특별 주문] 제14장,[Royal Special Order] #14,special
+quest_q_special_15_desc,expedition 활동 1회 완수하기,Complete 1 expedition task(s).,special
+quest_q_special_15_name,[왕실 특별 주문] 제15장,[Royal Special Order] #15,special
+quest_q_special_16_desc,trade 활동 2회 완수하기,Complete 2 trade task(s).,special
+quest_q_special_16_name,[왕실 특별 주문] 제16장,[Royal Special Order] #16,special
+quest_q_special_17_desc,craft 활동 3회 완수하기,Complete 3 craft task(s).,special
+quest_q_special_17_name,[왕실 특별 주문] 제17장,[Royal Special Order] #17,special
+quest_q_special_18_desc,enhance 활동 4회 완수하기,Complete 4 enhance task(s).,special
+quest_q_special_18_name,[왕실 특별 주문] 제18장,[Royal Special Order] #18,special
+quest_q_special_19_desc,expedition 활동 5회 완수하기,Complete 5 expedition task(s).,special
+quest_q_special_19_name,[왕실 특별 주문] 제19장,[Royal Special Order] #19,special
+quest_q_special_20_desc,trade 활동 1회 완수하기,Complete 1 trade task(s).,special
+quest_q_special_20_name,[왕실 특별 주문] 제20장,[Royal Special Order] #20,special
+quest_q_special_21_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,special
+quest_q_special_21_name,[왕실 특별 주문] 제21장,[Royal Special Order] #21,special
+quest_q_special_22_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,special
+quest_q_special_22_name,[왕실 특별 주문] 제22장,[Royal Special Order] #22,special
+quest_q_special_23_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,special
+quest_q_special_23_name,[왕실 특별 주문] 제23장,[Royal Special Order] #23,special
+quest_q_special_24_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,special
+quest_q_special_24_name,[왕실 특별 주문] 제24장,[Royal Special Order] #24,special
+quest_q_special_25_desc,craft 활동 1회 완수하기,Complete 1 craft task(s).,special
+quest_q_special_25_name,[왕실 특별 주문] 제25장,[Royal Special Order] #25,special
+quest_q_special_26_desc,enhance 활동 2회 완수하기,Complete 2 enhance task(s).,special
+quest_q_special_26_name,[왕실 특별 주문] 제26장,[Royal Special Order] #26,special
+quest_q_special_27_desc,expedition 활동 3회 완수하기,Complete 3 expedition task(s).,special
+quest_q_special_27_name,[왕실 특별 주문] 제27장,[Royal Special Order] #27,special
+quest_q_special_28_desc,trade 활동 4회 완수하기,Complete 4 trade task(s).,special
+quest_q_special_28_name,[왕실 특별 주문] 제28장,[Royal Special Order] #28,special
+quest_q_special_29_desc,craft 활동 5회 완수하기,Complete 5 craft task(s).,special
+quest_q_special_29_name,[왕실 특별 주문] 제29장,[Royal Special Order] #29,special
+quest_q_special_30_desc,enhance 활동 1회 완수하기,Complete 1 enhance task(s).,special
+quest_q_special_30_name,[왕실 특별 주문] 제30장,[Royal Special Order] #30,special
+quest_q_special_31_desc,expedition 활동 2회 완수하기,Complete 2 expedition task(s).,special
+quest_q_special_31_name,[왕실 특별 주문] 제31장,[Royal Special Order] #31,special
+quest_q_special_32_desc,trade 활동 3회 완수하기,Complete 3 trade task(s).,special
+quest_q_special_32_name,[왕실 특별 주문] 제32장,[Royal Special Order] #32,special
+quest_q_special_33_desc,craft 활동 4회 완수하기,Complete 4 craft task(s).,special
+quest_q_special_33_name,[왕실 특별 주문] 제33장,[Royal Special Order] #33,special
+quest_q_special_34_desc,enhance 활동 5회 완수하기,Complete 5 enhance task(s).,special
+quest_q_special_34_name,[왕실 특별 주문] 제34장,[Royal Special Order] #34,special
+quest_q_special_35_desc,expedition 활동 1회 완수하기,Complete 1 expedition task(s).,special
+quest_q_special_35_name,[왕실 특별 주문] 제35장,[Royal Special Order] #35,special
+quest_q_special_36_desc,trade 활동 2회 완수하기,Complete 2 trade task(s).,special
+quest_q_special_36_name,[왕실 특별 주문] 제36장,[Royal Special Order] #36,special
+quest_q_special_37_desc,craft 활동 3회 완수하기,Complete 3 craft task(s).,special
+quest_q_special_37_name,[왕실 특별 주문] 제37장,[Royal Special Order] #37,special
+quest_q_special_38_desc,enhance 활동 4회 완수하기,Complete 4 enhance task(s).,special
+quest_q_special_38_name,[왕실 특별 주문] 제38장,[Royal Special Order] #38,special
+quest_q_special_39_desc,expedition 활동 5회 완수하기,Complete 5 expedition task(s).,special
+quest_q_special_39_name,[왕실 특별 주문] 제39장,[Royal Special Order] #39,special
+quest_q_special_40_desc,trade 활동 1회 완수하기,Complete 1 trade task(s).,special
+quest_q_special_40_name,[왕실 특별 주문] 제40장,[Royal Special Order] #40,special
+quest_q_weekly_01_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,weekly
+quest_q_weekly_01_name,[주간 대계약] 제1장,[Weekly Grand Contract] #1,weekly
+quest_q_weekly_02_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,weekly
+quest_q_weekly_02_name,[주간 대계약] 제2장,[Weekly Grand Contract] #2,weekly
+quest_q_weekly_03_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,weekly
+quest_q_weekly_03_name,[주간 대계약] 제3장,[Weekly Grand Contract] #3,weekly
+quest_q_weekly_04_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,weekly
+quest_q_weekly_04_name,[주간 대계약] 제4장,[Weekly Grand Contract] #4,weekly
+quest_q_weekly_05_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,weekly
+quest_q_weekly_05_name,[주간 대계약] 제5장,[Weekly Grand Contract] #5,weekly
+quest_q_weekly_06_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,weekly
+quest_q_weekly_06_name,[주간 대계약] 제6장,[Weekly Grand Contract] #6,weekly
+quest_q_weekly_07_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,weekly
+quest_q_weekly_07_name,[주간 대계약] 제7장,[Weekly Grand Contract] #7,weekly
+quest_q_weekly_08_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,weekly
+quest_q_weekly_08_name,[주간 대계약] 제8장,[Weekly Grand Contract] #8,weekly
+quest_q_weekly_09_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,weekly
+quest_q_weekly_09_name,[주간 대계약] 제9장,[Weekly Grand Contract] #9,weekly
+quest_q_weekly_10_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,weekly
+quest_q_weekly_10_name,[주간 대계약] 제10장,[Weekly Grand Contract] #10,weekly
+quest_q_weekly_11_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,weekly
+quest_q_weekly_11_name,[주간 대계약] 제11장,[Weekly Grand Contract] #11,weekly
+quest_q_weekly_12_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,weekly
+quest_q_weekly_12_name,[주간 대계약] 제12장,[Weekly Grand Contract] #12,weekly
+quest_q_weekly_13_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,weekly
+quest_q_weekly_13_name,[주간 대계약] 제13장,[Weekly Grand Contract] #13,weekly
+quest_q_weekly_14_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,weekly
+quest_q_weekly_14_name,[주간 대계약] 제14장,[Weekly Grand Contract] #14,weekly
+quest_q_weekly_15_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,weekly
+quest_q_weekly_15_name,[주간 대계약] 제15장,[Weekly Grand Contract] #15,weekly
+quest_q_weekly_16_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,weekly
+quest_q_weekly_16_name,[주간 대계약] 제16장,[Weekly Grand Contract] #16,weekly
+quest_q_weekly_17_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,weekly
+quest_q_weekly_17_name,[주간 대계약] 제17장,[Weekly Grand Contract] #17,weekly
+quest_q_weekly_18_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,weekly
+quest_q_weekly_18_name,[주간 대계약] 제18장,[Weekly Grand Contract] #18,weekly
+quest_q_weekly_19_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,weekly
+quest_q_weekly_19_name,[주간 대계약] 제19장,[Weekly Grand Contract] #19,weekly
+quest_q_weekly_20_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,weekly
+quest_q_weekly_20_name,[주간 대계약] 제20장,[Weekly Grand Contract] #20,weekly
+quest_q_weekly_21_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,weekly
+quest_q_weekly_21_name,[주간 대계약] 제21장,[Weekly Grand Contract] #21,weekly
+quest_q_weekly_22_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,weekly
+quest_q_weekly_22_name,[주간 대계약] 제22장,[Weekly Grand Contract] #22,weekly
+quest_q_weekly_23_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,weekly
+quest_q_weekly_23_name,[주간 대계약] 제23장,[Weekly Grand Contract] #23,weekly
+quest_q_weekly_24_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,weekly
+quest_q_weekly_24_name,[주간 대계약] 제24장,[Weekly Grand Contract] #24,weekly
+quest_q_weekly_25_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,weekly
+quest_q_weekly_25_name,[주간 대계약] 제25장,[Weekly Grand Contract] #25,weekly
+quest_q_weekly_26_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,weekly
+quest_q_weekly_26_name,[주간 대계약] 제26장,[Weekly Grand Contract] #26,weekly
+quest_q_weekly_27_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,weekly
+quest_q_weekly_27_name,[주간 대계약] 제27장,[Weekly Grand Contract] #27,weekly
+quest_q_weekly_28_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,weekly
+quest_q_weekly_28_name,[주간 대계약] 제28장,[Weekly Grand Contract] #28,weekly
+quest_q_weekly_29_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,weekly
+quest_q_weekly_29_name,[주간 대계약] 제29장,[Weekly Grand Contract] #29,weekly
+quest_q_weekly_30_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,weekly
+quest_q_weekly_30_name,[주간 대계약] 제30장,[Weekly Grand Contract] #30,weekly
+quest_q_weekly_31_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,weekly
+quest_q_weekly_31_name,[주간 대계약] 제31장,[Weekly Grand Contract] #31,weekly
+quest_q_weekly_32_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,weekly
+quest_q_weekly_32_name,[주간 대계약] 제32장,[Weekly Grand Contract] #32,weekly
+quest_q_weekly_33_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,weekly
+quest_q_weekly_33_name,[주간 대계약] 제33장,[Weekly Grand Contract] #33,weekly
+quest_q_weekly_34_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,weekly
+quest_q_weekly_34_name,[주간 대계약] 제34장,[Weekly Grand Contract] #34,weekly
+quest_q_weekly_35_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,weekly
+quest_q_weekly_35_name,[주간 대계약] 제35장,[Weekly Grand Contract] #35,weekly
+quest_q_weekly_36_desc,craft 활동 2회 완수하기,Complete 2 craft task(s).,weekly
+quest_q_weekly_36_name,[주간 대계약] 제36장,[Weekly Grand Contract] #36,weekly
+quest_q_weekly_37_desc,enhance 활동 3회 완수하기,Complete 3 enhance task(s).,weekly
+quest_q_weekly_37_name,[주간 대계약] 제37장,[Weekly Grand Contract] #37,weekly
+quest_q_weekly_38_desc,expedition 활동 4회 완수하기,Complete 4 expedition task(s).,weekly
+quest_q_weekly_38_name,[주간 대계약] 제38장,[Weekly Grand Contract] #38,weekly
+quest_q_weekly_39_desc,trade 활동 5회 완수하기,Complete 5 trade task(s).,weekly
+quest_q_weekly_39_name,[주간 대계약] 제39장,[Weekly Grand Contract] #39,weekly
+quest_q_weekly_40_desc,heal 활동 1회 완수하기,Complete 1 heal task(s).,weekly
+quest_q_weekly_40_name,[주간 대계약] 제40장,[Weekly Grand Contract] #40,weekly

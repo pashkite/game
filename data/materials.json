@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "iron_ore",
+    "name_key": "mat_iron_ore_name",
+    "desc_key": "mat_iron_ore_desc",
+    "name_ko": "철광석",
+    "name_en": "Iron Ore",
+    "tier": 1,
+    "category": "ore",
+    "base_price": 8,
+    "icon_path": "res://assets/art/icons/materials/mat_iron_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "copper_ore",
+    "name_key": "mat_copper_ore_name",
+    "desc_key": "mat_copper_ore_desc",
+    "name_ko": "구리 광석",
+    "name_en": "Copper Ore",
+    "tier": 1,
+    "category": "ore",
+    "base_price": 7,
+    "icon_path": "res://assets/art/icons/materials/mat_copper_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "tin_ore",
+    "name_key": "mat_tin_ore_name",
+    "desc_key": "mat_tin_ore_desc",
+    "name_ko": "주석 광석",
+    "name_en": "Tin Ore",
+    "tier": 1,
+    "category": "ore",
+    "base_price": 9,
+    "icon_path": "res://assets/art/icons/materials/mat_tin_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "coal_chunk",
+    "name_key": "mat_coal_chunk_name",
+    "desc_key": "mat_coal_chunk_desc",
+    "name_ko": "석탄 덩어리",
+    "name_en": "Coal Chunk",
+    "tier": 1,
+    "category": "ore",
+    "base_price": 6,
+    "icon_path": "res://assets/art/icons/materials/mat_coal_chunk.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "silver_ore",
+    "name_key": "mat_silver_ore_name",
+    "desc_key": "mat_silver_ore_desc",
+    "name_ko": "은광석",
+    "name_en": "Silver Ore",
+    "tier": 2,
+    "category": "ore",
+    "base_price": 22,
+    "icon_path": "res://assets/art/icons/materials/mat_silver_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "gold_ore",
+    "name_key": "mat_gold_ore_name",
+    "desc_key": "mat_gold_ore_desc",
+    "name_ko": "금광석",
+    "name_en": "Gold Ore",
+    "tier": 3,
+    "category": "ore",
+    "base_price": 45,
+    "icon_path": "res://assets/art/icons/materials/mat_gold_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "cobalt_ore",
+    "name_key": "mat_cobalt_ore_name",
+    "desc_key": "mat_cobalt_ore_desc",
+    "name_ko": "코발트 광석",
+    "name_en": "Cobalt Ore",
+    "tier": 3,
+    "category": "ore",
+    "base_price": 55,
+    "icon_path": "res://assets/art/icons/materials/mat_cobalt_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "mithril_ore",
+    "name_key": "mat_mithril_ore_name",
+    "desc_key": "mat_mithril_ore_desc",
+    "name_ko": "미스릴 원석",
+    "name_en": "Mithril Ore",
+    "tier": 4,
+    "category": "ore",
+    "base_price": 120,
+    "icon_path": "res://assets/art/icons/materials/mat_mithril_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "orichalcum_ore",
+    "name_key": "mat_orichalcum_ore_name",
+    "desc_key": "mat_orichalcum_ore_desc",
+    "name_ko": "오리할콘 광석",
+    "name_en": "Orichalcum Ore",
+    "tier": 5,
+    "category": "ore",
+    "base_price": 260,
+    "icon_path": "res://assets/art/icons/materials/mat_orichalcum_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "adamantite_ore",
+    "name_key": "mat_adamantite_ore_name",
+    "desc_key": "mat_adamantite_ore_desc",
+    "name_ko": "아다만타이트 원석",
+    "name_en": "Adamantite Ore",
+    "tier": 5,
+    "category": "ore",
+    "base_price": 340,
+    "icon_path": "res://assets/art/icons/materials/mat_adamantite_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "stariron_ore",
+    "name_key": "mat_stariron_ore_name",
+    "desc_key": "mat_stariron_ore_desc",
+    "name_ko": "별철 운석",
+    "name_en": "Stariron Meteorite",
+    "tier": 6,
+    "category": "ore",
+    "base_price": 680,
+    "icon_path": "res://assets/art/icons/materials/mat_stariron_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "sunsteel_ore",
+    "name_key": "mat_sunsteel_ore_name",
+    "desc_key": "mat_sunsteel_ore_desc",
+    "name_ko": "태양강 원석",
+    "name_en": "Sunsteel Ore",
+    "tier": 6,
+    "category": "ore",
+    "base_price": 820,
+    "icon_path": "res://assets/art/icons/materials/mat_sunsteel_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "void_ore",
+    "name_key": "mat_void_ore_name",
+    "desc_key": "mat_void_ore_desc",
+    "name_ko": "공허광석",
+    "name_en": "Void Ore",
+    "tier": 7,
+    "category": "ore",
+    "base_price": 1600,
+    "icon_path": "res://assets/art/icons/materials/mat_void_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "aether_ore",
+    "name_key": "mat_aether_ore_name",
+    "desc_key": "mat_aether_ore_desc",
+    "name_ko": "에테르 결정광",
+    "name_en": "Aether Ore",
+    "tier": 7,
+    "category": "ore",
+    "base_price": 2100,
+    "icon_path": "res://assets/art/icons/materials/mat_aether_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "celestial_ore",
+    "name_key": "mat_celestial_ore_name",
+    "desc_key": "mat_celestial_ore_desc",
+    "name_ko": "천체 성광석",
+    "name_en": "Celestial Ore",
+    "tier": 7,
+    "category": "ore",
+    "base_price": 3200,
+    "icon_path": "res://assets/art/icons/materials/mat_celestial_ore.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "bronze_ingot",
+    "name_key": "mat_bronze_ingot_name",
+    "desc_key": "mat_bronze_ingot_desc",
+    "name_ko": "청동 주괴",
+    "name_en": "Bronze Ingot",
+    "tier": 1,
+    "category": "ingot",
+    "base_price": 24,
+    "icon_path": "res://assets/art/icons/materials/mat_bronze_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "iron_ingot",
+    "name_key": "mat_iron_ingot_name",
+    "desc_key": "mat_iron_ingot_desc",
+    "name_ko": "철 주괴",
+    "name_en": "Iron Ingot",
+    "tier": 1,
+    "category": "ingot",
+    "base_price": 28,
+    "icon_path": "res://assets/art/icons/materials/mat_iron_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "steel_ingot",
+    "name_key": "mat_steel_ingot_name",
+    "desc_key": "mat_steel_ingot_desc",
+    "name_ko": "강철 주괴",
+    "name_en": "Steel Ingot",
+    "tier": 2,
+    "category": "ingot",
+    "base_price": 60,
+    "icon_path": "res://assets/art/icons/materials/mat_steel_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "silver_ingot",
+    "name_key": "mat_silver_ingot_name",
+    "desc_key": "mat_silver_ingot_desc",
+    "name_ko": "은 주괴",
+    "name_en": "Silver Ingot",
+    "tier": 2,
+    "category": "ingot",
+    "base_price": 75,
+    "icon_path": "res://assets/art/icons/materials/mat_silver_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "tempered_steel",
+    "name_key": "mat_tempered_steel_name",
+    "desc_key": "mat_tempered_steel_desc",
+    "name_ko": "담금질 강철",
+    "name_en": "Tempered Steel",
+    "tier": 3,
+    "category": "ingot",
+    "base_price": 130,
+    "icon_path": "res://assets/art/icons/materials/mat_tempered_steel.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "cobalt_ingot",
+    "name_key": "mat_cobalt_ingot_name",
+    "desc_key": "mat_cobalt_ingot_desc",
+    "name_ko": "코발트 주괴",
+    "name_en": "Cobalt Ingot",
+    "tier": 3,
+    "category": "ingot",
+    "base_price": 160,
+    "icon_path": "res://assets/art/icons/materials/mat_cobalt_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "mithril_ingot",
+    "name_key": "mat_mithril_ingot_name",
+    "desc_key": "mat_mithril_ingot_desc",
+    "name_ko": "미스릴 주괴",
+    "name_en": "Mithril Ingot",
+    "tier": 4,
+    "category": "ingot",
+    "base_price": 340,
+    "icon_path": "res://assets/art/icons/materials/mat_mithril_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "orichalcum_ingot",
+    "name_key": "mat_orichalcum_ingot_name",
+    "desc_key": "mat_orichalcum_ingot_desc",
+    "name_ko": "오리할콘 주괴",
+    "name_en": "Orichalcum Ingot",
+    "tier": 5,
+    "category": "ingot",
+    "base_price": 720,
+    "icon_path": "res://assets/art/icons/materials/mat_orichalcum_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "adamantite_ingot",
+    "name_key": "mat_adamantite_ingot_name",
+    "desc_key": "mat_adamantite_ingot_desc",
+    "name_ko": "아다만타이트 주괴",
+    "name_en": "Adamantite Ingot",
+    "tier": 5,
+    "category": "ingot",
+    "base_price": 950,
+    "icon_path": "res://assets/art/icons/materials/mat_adamantite_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "stariron_ingot",
+    "name_key": "mat_stariron_ingot_name",
+    "desc_key": "mat_stariron_ingot_desc",
+    "name_ko": "별빛 강철 주괴",
+    "name_en": "Starlight Steel Ingot",
+    "tier": 6,
+    "category": "ingot",
+    "base_price": 1900,
+    "icon_path": "res://assets/art/icons/materials/mat_stariron_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "sunsteel_ingot",
+    "name_key": "mat_sunsteel_ingot_name",
+    "desc_key": "mat_sunsteel_ingot_desc",
+    "name_ko": "태양강철 주괴",
+    "name_en": "Sunsteel Ingot",
+    "tier": 6,
+    "category": "ingot",
+    "base_price": 2400,
+    "icon_path": "res://assets/art/icons/materials/mat_sunsteel_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "aetherium_ingot",
+    "name_key": "mat_aetherium_ingot_name",
+    "desc_key": "mat_aetherium_ingot_desc",
+    "name_ko": "에테리움 성주괴",
+    "name_en": "Aetherium Ingot",
+    "tier": 7,
+    "category": "ingot",
+    "base_price": 5200,
+    "icon_path": "res://assets/art/icons/materials/mat_aetherium_ingot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "oak_timber",
+    "name_key": "mat_oak_timber_name",
+    "desc_key": "mat_oak_timber_desc",
+    "name_ko": "참나무 목재",
+    "name_en": "Oak Timber",
+    "tier": 1,
+    "category": "timber",
+    "base_price": 8,
+    "icon_path": "res://assets/art/icons/materials/mat_oak_timber.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "pine_timber",
+    "name_key": "mat_pine_timber_name",
+    "desc_key": "mat_pine_timber_desc",
+    "name_ko": "소나무 목재",
+    "name_en": "Pine Timber",
+    "tier": 1,
+    "category": "timber",
+    "base_price": 7,
+    "icon_path": "res://assets/art/icons/materials/mat_pine_timber.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "ash_timber",
+    "name_key": "mat_ash_timber_name",
+    "desc_key": "mat_ash_timber_desc",
+    "name_ko": "물푸레 목재",
+    "name_en": "Ash Timber",
+    "tier": 2,
+    "category": "timber",
+    "base_price": 22,
+    "icon_path": "res://assets/art/icons/materials/mat_ash_timber.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "ironwood_timber",
+    "name_key": "mat_ironwood_timber_name",
+    "desc_key": "mat_ironwood_timber_desc",
+    "name_ko": "철목 원목",
+    "name_en": "Ironwood Timber",
+    "tier": 3,
+    "category": "timber",
+    "base_price": 65,
+    "icon_path": "res://assets/art/icons/materials/mat_ironwood_timber.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "silverleaf_wood",
+    "name_key": "mat_silverleaf_wood_name",
+    "desc_key": "mat_silverleaf_wood_desc",
+    "name_ko": "은잎 고목",
+    "name_en": "Silverleaf Wood",
+    "tier": 4,
+    "category": "timber",
+    "base_price": 160,
+    "icon_path": "res://assets/art/icons/materials/mat_silverleaf_wood.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "worldtree_bough",
+    "name_key": "mat_worldtree_bough_name",
+    "desc_key": "mat_worldtree_bough_desc",
+    "name_ko": "세계수 가지",
+    "name_en": "Worldtree Bough",
+    "tier": 6,
+    "category": "timber",
+    "base_price": 1100,
+    "icon_path": "res://assets/art/icons/materials/mat_worldtree_bough.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "boar_hide",
+    "name_key": "mat_boar_hide_name",
+    "desc_key": "mat_boar_hide_desc",
+    "name_ko": "멧돼지 가죽",
+    "name_en": "Boar Hide",
+    "tier": 1,
+    "category": "leather",
+    "base_price": 12,
+    "icon_path": "res://assets/art/icons/materials/mat_boar_hide.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "wolf_pelt",
+    "name_key": "mat_wolf_pelt_name",
+    "desc_key": "mat_wolf_pelt_desc",
+    "name_ko": "늑대 모피",
+    "name_en": "Wolf Pelt",
+    "tier": 2,
+    "category": "leather",
+    "base_price": 28,
+    "icon_path": "res://assets/art/icons/materials/mat_wolf_pelt.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "wyvern_leather",
+    "name_key": "mat_wyvern_leather_name",
+    "desc_key": "mat_wyvern_leather_desc",
+    "name_ko": "와이번 가죽",
+    "name_en": "Wyvern Leather",
+    "tier": 4,
+    "category": "leather",
+    "base_price": 180,
+    "icon_path": "res://assets/art/icons/materials/mat_wyvern_leather.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "drake_scale",
+    "name_key": "mat_drake_scale_name",
+    "desc_key": "mat_drake_scale_desc",
+    "name_ko": "드레이크 비늘",
+    "name_en": "Drake Scale",
+    "tier": 5,
+    "category": "leather",
+    "base_price": 420,
+    "icon_path": "res://assets/art/icons/materials/mat_drake_scale.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "phoenix_silk",
+    "name_key": "mat_phoenix_silk_name",
+    "desc_key": "mat_phoenix_silk_desc",
+    "name_ko": "불사조 비단",
+    "name_en": "Phoenix Silk",
+    "tier": 6,
+    "category": "leather",
+    "base_price": 1250,
+    "icon_path": "res://assets/art/icons/materials/mat_phoenix_silk.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "astral_weave",
+    "name_key": "mat_astral_weave_name",
+    "desc_key": "mat_astral_weave_desc",
+    "name_ko": "성광 직물",
+    "name_en": "Astral Weave",
+    "tier": 7,
+    "category": "leather",
+    "base_price": 2600,
+    "icon_path": "res://assets/art/icons/materials/mat_astral_weave.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "basic_herb",
+    "name_key": "mat_basic_herb_name",
+    "desc_key": "mat_basic_herb_desc",
+    "name_ko": "들약초",
+    "name_en": "Meadow Herb",
+    "tier": 1,
+    "category": "herb",
+    "base_price": 10,
+    "icon_path": "res://assets/art/icons/materials/mat_basic_herb.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "silverleaf_herb",
+    "name_key": "mat_silverleaf_herb_name",
+    "desc_key": "mat_silverleaf_herb_desc",
+    "name_ko": "은잎 약초",
+    "name_en": "Silverleaf Herb",
+    "tier": 2,
+    "category": "herb",
+    "base_price": 26,
+    "icon_path": "res://assets/art/icons/materials/mat_silverleaf_herb.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "bloodroot",
+    "name_key": "mat_bloodroot_name",
+    "desc_key": "mat_bloodroot_desc",
+    "name_ko": "핏빛 뿌리",
+    "name_en": "Bloodroot",
+    "tier": 2,
+    "category": "herb",
+    "base_price": 34,
+    "icon_path": "res://assets/art/icons/materials/mat_bloodroot.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "moonpetal",
+    "name_key": "mat_moonpetal_name",
+    "desc_key": "mat_moonpetal_desc",
+    "name_ko": "달꽃잎",
+    "name_en": "Moonpetal",
+    "tier": 3,
+    "category": "herb",
+    "base_price": 72,
+    "icon_path": "res://assets/art/icons/materials/mat_moonpetal.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "sunblossom",
+    "name_key": "mat_sunblossom_name",
+    "desc_key": "mat_sunblossom_desc",
+    "name_ko": "태양화",
+    "name_en": "Sunblossom",
+    "tier": 4,
+    "category": "herb",
+    "base_price": 145,
+    "icon_path": "res://assets/art/icons/materials/mat_sunblossom.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "frostmint",
+    "name_key": "mat_frostmint_name",
+    "desc_key": "mat_frostmint_desc",
+    "name_ko": "서리박하",
+    "name_en": "Frostmint",
+    "tier": 3,
+    "category": "herb",
+    "base_price": 68,
+    "icon_path": "res://assets/art/icons/materials/mat_frostmint.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "dragon_lotus",
+    "name_key": "mat_dragon_lotus_name",
+    "desc_key": "mat_dragon_lotus_desc",
+    "name_ko": "용연꽃",
+    "name_en": "Dragon Lotus",
+    "tier": 5,
+    "category": "herb",
+    "base_price": 390,
+    "icon_path": "res://assets/art/icons/materials/mat_dragon_lotus.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "elixir_dew",
+    "name_key": "mat_elixir_dew_name",
+    "desc_key": "mat_elixir_dew_desc",
+    "name_ko": "영약 이슬",
+    "name_en": "Elixir Dew",
+    "tier": 6,
+    "category": "herb",
+    "base_price": 980,
+    "icon_path": "res://assets/art/icons/materials/mat_elixir_dew.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "alchemical_salt",
+    "name_key": "mat_alchemical_salt_name",
+    "desc_key": "mat_alchemical_salt_desc",
+    "name_ko": "연금술 소금",
+    "name_en": "Alchemical Salt",
+    "tier": 2,
+    "category": "alchemy",
+    "base_price": 30,
+    "icon_path": "res://assets/art/icons/materials/mat_alchemical_salt.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "quicksilver",
+    "name_key": "mat_quicksilver_name",
+    "desc_key": "mat_quicksilver_desc",
+    "name_ko": "정제 수은",
+    "name_en": "Refined Quicksilver",
+    "tier": 3,
+    "category": "alchemy",
+    "base_price": 88,
+    "icon_path": "res://assets/art/icons/materials/mat_quicksilver.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "amber_resin",
+    "name_key": "mat_amber_resin_name",
+    "desc_key": "mat_amber_resin_desc",
+    "name_ko": "호박 수지",
+    "name_en": "Amber Resin",
+    "tier": 2,
+    "category": "alchemy",
+    "base_price": 36,
+    "icon_path": "res://assets/art/icons/materials/mat_amber_resin.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "philosopher_dust",
+    "name_key": "mat_philosopher_dust_name",
+    "desc_key": "mat_philosopher_dust_desc",
+    "name_ko": "현자의 가루",
+    "name_en": "Philosopher Dust",
+    "tier": 5,
+    "category": "alchemy",
+    "base_price": 520,
+    "icon_path": "res://assets/art/icons/materials/mat_philosopher_dust.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "star_distillate",
+    "name_key": "mat_star_distillate_name",
+    "desc_key": "mat_star_distillate_desc",
+    "name_ko": "별빛 증류액",
+    "name_en": "Starlight Distillate",
+    "tier": 6,
+    "category": "alchemy",
+    "base_price": 1400,
+    "icon_path": "res://assets/art/icons/materials/mat_star_distillate.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "panacea_essence",
+    "name_key": "mat_panacea_essence_name",
+    "desc_key": "mat_panacea_essence_desc",
+    "name_ko": "만병통치 정수",
+    "name_en": "Panacea Essence",
+    "tier": 7,
+    "category": "alchemy",
+    "base_price": 2900,
+    "icon_path": "res://assets/art/icons/materials/mat_panacea_essence.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "enhance_stone_low",
+    "name_key": "mat_enhance_stone_low_name",
+    "desc_key": "mat_enhance_stone_low_desc",
+    "name_ko": "하급 강화석",
+    "name_en": "Minor Enhance Stone",
+    "tier": 1,
+    "category": "enhance",
+    "base_price": 35,
+    "icon_path": "res://assets/art/icons/materials/mat_enhance_stone_low.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "enhance_stone_mid",
+    "name_key": "mat_enhance_stone_mid_name",
+    "desc_key": "mat_enhance_stone_mid_desc",
+    "name_ko": "중급 강화석",
+    "name_en": "Greater Enhance Stone",
+    "tier": 3,
+    "category": "enhance",
+    "base_price": 140,
+    "icon_path": "res://assets/art/icons/materials/mat_enhance_stone_mid.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "enhance_stone_high",
+    "name_key": "mat_enhance_stone_high_name",
+    "desc_key": "mat_enhance_stone_high_desc",
+    "name_ko": "상급 강화석",
+    "name_en": "Master Enhance Stone",
+    "tier": 5,
+    "category": "enhance",
+    "base_price": 620,
+    "icon_path": "res://assets/art/icons/materials/mat_enhance_stone_high.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "enhance_stone_mythic",
+    "name_key": "mat_enhance_stone_mythic_name",
+    "desc_key": "mat_enhance_stone_mythic_desc",
+    "name_ko": "신화 강화석",
+    "name_en": "Mythic Enhance Stone",
+    "tier": 7,
+    "category": "enhance",
+    "base_price": 2800,
+    "icon_path": "res://assets/art/icons/materials/mat_enhance_stone_mythic.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "protect_destroy_charm",
+    "name_key": "mat_protect_destroy_charm_name",
+    "desc_key": "mat_protect_destroy_charm_desc",
+    "name_ko": "파괴 방지 부적",
+    "name_en": "Destruction Ward Charm",
+    "tier": 3,
+    "category": "protect",
+    "base_price": 380,
+    "icon_path": "res://assets/art/icons/materials/mat_protect_destroy_charm.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "protect_downgrade_seal",
+    "name_key": "mat_protect_downgrade_seal_name",
+    "desc_key": "mat_protect_downgrade_seal_desc",
+    "name_ko": "하락 방지 인장",
+    "name_en": "Stability Seal",
+    "tier": 3,
+    "category": "protect",
+    "base_price": 280,
+    "icon_path": "res://assets/art/icons/materials/mat_protect_downgrade_seal.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "lucky_quench_oil",
+    "name_key": "mat_lucky_quench_oil_name",
+    "desc_key": "mat_lucky_quench_oil_desc",
+    "name_ko": "행운의 담금질 기름",
+    "name_en": "Lucky Quench Oil",
+    "tier": 2,
+    "category": "protect",
+    "base_price": 180,
+    "icon_path": "res://assets/art/icons/materials/mat_lucky_quench_oil.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "awakening_prism",
+    "name_key": "mat_awakening_prism_name",
+    "desc_key": "mat_awakening_prism_desc",
+    "name_ko": "각성 프리즘",
+    "name_en": "Awakening Prism",
+    "tier": 5,
+    "category": "enhance",
+    "base_price": 850,
+    "icon_path": "res://assets/art/icons/materials/mat_awakening_prism.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "transcend_core",
+    "name_key": "mat_transcend_core_name",
+    "desc_key": "mat_transcend_core_desc",
+    "name_ko": "초월의 핵",
+    "name_en": "Transcendence Core",
+    "tier": 7,
+    "category": "enhance",
+    "base_price": 3500,
+    "icon_path": "res://assets/art/icons/materials/mat_transcend_core.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "reforge_flux",
+    "name_key": "mat_reforge_flux_name",
+    "desc_key": "mat_reforge_flux_desc",
+    "name_ko": "재련 융제",
+    "name_en": "Reforge Flux",
+    "tier": 2,
+    "category": "enhance",
+    "base_price": 65,
+    "icon_path": "res://assets/art/icons/materials/mat_reforge_flux.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "goblin_tooth",
+    "name_key": "mat_goblin_tooth_name",
+    "desc_key": "mat_goblin_tooth_desc",
+    "name_ko": "고블린 송곳니",
+    "name_en": "Goblin Fang",
+    "tier": 1,
+    "category": "monster",
+    "base_price": 15,
+    "icon_path": "res://assets/art/icons/materials/mat_goblin_tooth.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "slime_gel",
+    "name_key": "mat_slime_gel_name",
+    "desc_key": "mat_slime_gel_desc",
+    "name_ko": "슬라임 점액",
+    "name_en": "Slime Gel",
+    "tier": 1,
+    "category": "monster",
+    "base_price": 14,
+    "icon_path": "res://assets/art/icons/materials/mat_slime_gel.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "orc_tusk",
+    "name_key": "mat_orc_tusk_name",
+    "desc_key": "mat_orc_tusk_desc",
+    "name_ko": "오크 엄니",
+    "name_en": "Orc Tusk",
+    "tier": 2,
+    "category": "monster",
+    "base_price": 42,
+    "icon_path": "res://assets/art/icons/materials/mat_orc_tusk.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "bone_shard",
+    "name_key": "mat_bone_shard_name",
+    "desc_key": "mat_bone_shard_desc",
+    "name_ko": "고대 뼈 파편",
+    "name_en": "Ancient Bone Shard",
+    "tier": 2,
+    "category": "monster",
+    "base_price": 38,
+    "icon_path": "res://assets/art/icons/materials/mat_bone_shard.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "harpy_feather",
+    "name_key": "mat_harpy_feather_name",
+    "desc_key": "mat_harpy_feather_desc",
+    "name_ko": "하피 깃털",
+    "name_en": "Harpy Feather",
+    "tier": 2,
+    "category": "monster",
+    "base_price": 48,
+    "icon_path": "res://assets/art/icons/materials/mat_harpy_feather.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "troll_marrow",
+    "name_key": "mat_troll_marrow_name",
+    "desc_key": "mat_troll_marrow_desc",
+    "name_ko": "트롤 골수",
+    "name_en": "Troll Marrow",
+    "tier": 3,
+    "category": "monster",
+    "base_price": 96,
+    "icon_path": "res://assets/art/icons/materials/mat_troll_marrow.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "gargoyle_stone",
+    "name_key": "mat_gargoyle_stone_name",
+    "desc_key": "mat_gargoyle_stone_desc",
+    "name_ko": "가고일 석편",
+    "name_en": "Gargoyle Stone",
+    "tier": 3,
+    "category": "monster",
+    "base_price": 110,
+    "icon_path": "res://assets/art/icons/materials/mat_gargoyle_stone.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "basilisk_venom",
+    "name_key": "mat_basilisk_venom_name",
+    "desc_key": "mat_basilisk_venom_desc",
+    "name_ko": "바실리스크 맹독",
+    "name_en": "Basilisk Venom",
+    "tier": 4,
+    "category": "monster",
+    "base_price": 210,
+    "icon_path": "res://assets/art/icons/materials/mat_basilisk_venom.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "golem_core",
+    "name_key": "mat_golem_core_name",
+    "desc_key": "mat_golem_core_desc",
+    "name_ko": "골렘 동력핵",
+    "name_en": "Golem Power Core",
+    "tier": 4,
+    "category": "monster",
+    "base_price": 260,
+    "icon_path": "res://assets/art/icons/materials/mat_golem_core.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "lich_phylactery_dust",
+    "name_key": "mat_lich_phylactery_dust_name",
+    "desc_key": "mat_lich_phylactery_dust_desc",
+    "name_ko": "리치 성물 가루",
+    "name_en": "Lich Phylactery Dust",
+    "tier": 5,
+    "category": "monster",
+    "base_price": 540,
+    "icon_path": "res://assets/art/icons/materials/mat_lich_phylactery_dust.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "griffin_plume",
+    "name_key": "mat_griffin_plume_name",
+    "desc_key": "mat_griffin_plume_desc",
+    "name_ko": "그리핀 깃털",
+    "name_en": "Griffin Plume",
+    "tier": 4,
+    "category": "monster",
+    "base_price": 230,
+    "icon_path": "res://assets/art/icons/materials/mat_griffin_plume.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "chimera_horn",
+    "name_key": "mat_chimera_horn_name",
+    "desc_key": "mat_chimera_horn_desc",
+    "name_ko": "키메라 뿔",
+    "name_en": "Chimera Horn",
+    "tier": 5,
+    "category": "monster",
+    "base_price": 480,
+    "icon_path": "res://assets/art/icons/materials/mat_chimera_horn.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "hydra_blood",
+    "name_key": "mat_hydra_blood_name",
+    "desc_key": "mat_hydra_blood_desc",
+    "name_ko": "히드라 혈액",
+    "name_en": "Hydra Blood",
+    "tier": 5,
+    "category": "monster",
+    "base_price": 560,
+    "icon_path": "res://assets/art/icons/materials/mat_hydra_blood.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "wyrm_heart",
+    "name_key": "mat_wyrm_heart_name",
+    "desc_key": "mat_wyrm_heart_desc",
+    "name_ko": "고룡의 심장",
+    "name_en": "Elder Wyrm Heart",
+    "tier": 6,
+    "category": "monster",
+    "base_price": 1450,
+    "icon_path": "res://assets/art/icons/materials/mat_wyrm_heart.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "titan_plate",
+    "name_key": "mat_titan_plate_name",
+    "desc_key": "mat_titan_plate_desc",
+    "name_ko": "거신 장갑판",
+    "name_en": "Titan Armor Plate",
+    "tier": 6,
+    "category": "monster",
+    "base_price": 1600,
+    "icon_path": "res://assets/art/icons/materials/mat_titan_plate.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "abyss_shard",
+    "name_key": "mat_abyss_shard_name",
+    "desc_key": "mat_abyss_shard_desc",
+    "name_ko": "심연의 결정편",
+    "name_en": "Abyssal Shard",
+    "tier": 6,
+    "category": "monster",
+    "base_price": 1750,
+    "icon_path": "res://assets/art/icons/materials/mat_abyss_shard.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "eclipse_feather",
+    "name_key": "mat_eclipse_feather_name",
+    "desc_key": "mat_eclipse_feather_desc",
+    "name_ko": "일식 불사조 깃",
+    "name_en": "Eclipse Phoenix Plume",
+    "tier": 7,
+    "category": "monster",
+    "base_price": 3100,
+    "icon_path": "res://assets/art/icons/materials/mat_eclipse_feather.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "chronos_sand",
+    "name_key": "mat_chronos_sand_name",
+    "desc_key": "mat_chronos_sand_desc",
+    "name_ko": "시간의 모래",
+    "name_en": "Sands of Chronos",
+    "tier": 7,
+    "category": "monster",
+    "base_price": 3800,
+    "icon_path": "res://assets/art/icons/materials/mat_chronos_sand.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "quartz_crystal",
+    "name_key": "mat_quartz_crystal_name",
+    "desc_key": "mat_quartz_crystal_desc",
+    "name_ko": "석영 수정",
+    "name_en": "Quartz Crystal",
+    "tier": 1,
+    "category": "gem",
+    "base_price": 24,
+    "icon_path": "res://assets/art/icons/materials/mat_quartz_crystal.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "ruby_shard",
+    "name_key": "mat_ruby_shard_name",
+    "desc_key": "mat_ruby_shard_desc",
+    "name_ko": "루비 원석",
+    "name_en": "Raw Ruby",
+    "tier": 3,
+    "category": "gem",
+    "base_price": 150,
+    "icon_path": "res://assets/art/icons/materials/mat_ruby_shard.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "sapphire_shard",
+    "name_key": "mat_sapphire_shard_name",
+    "desc_key": "mat_sapphire_shard_desc",
+    "name_ko": "사파이어 원석",
+    "name_en": "Raw Sapphire",
+    "tier": 3,
+    "category": "gem",
+    "base_price": 150,
+    "icon_path": "res://assets/art/icons/materials/mat_sapphire_shard.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "emerald_shard",
+    "name_key": "mat_emerald_shard_name",
+    "desc_key": "mat_emerald_shard_desc",
+    "name_ko": "에메랄드 원석",
+    "name_en": "Raw Emerald",
+    "tier": 3,
+    "category": "gem",
+    "base_price": 155,
+    "icon_path": "res://assets/art/icons/materials/mat_emerald_shard.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "diamond_core",
+    "name_key": "mat_diamond_core_name",
+    "desc_key": "mat_diamond_core_desc",
+    "name_ko": "다이아몬드 핵",
+    "name_en": "Diamond Core",
+    "tier": 5,
+    "category": "gem",
+    "base_price": 650,
+    "icon_path": "res://assets/art/icons/materials/mat_diamond_core.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "star_gem",
+    "name_key": "mat_star_gem_name",
+    "desc_key": "mat_star_gem_desc",
+    "name_ko": "성광 보석",
+    "name_en": "Starlight Gem",
+    "tier": 6,
+    "category": "gem",
+    "base_price": 1800,
+    "icon_path": "res://assets/art/icons/materials/mat_star_gem.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "fine_cloth",
+    "name_key": "mat_fine_cloth_name",
+    "desc_key": "mat_fine_cloth_desc",
+    "name_ko": "고급 모직물",
+    "name_en": "Fine Wool Cloth",
+    "tier": 1,
+    "category": "trade",
+    "base_price": 25,
+    "icon_path": "res://assets/art/icons/materials/mat_fine_cloth.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "royal_spices",
+    "name_key": "mat_royal_spices_name",
+    "desc_key": "mat_royal_spices_desc",
+    "name_ko": "왕실 향신료",
+    "name_en": "Royal Spices",
+    "tier": 2,
+    "category": "trade",
+    "base_price": 62,
+    "icon_path": "res://assets/art/icons/materials/mat_royal_spices.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "amber_wine",
+    "name_key": "mat_amber_wine_name",
+    "desc_key": "mat_amber_wine_desc",
+    "name_ko": "호박 포도주",
+    "name_en": "Amber Wine",
+    "tier": 2,
+    "category": "trade",
+    "base_price": 58,
+    "icon_path": "res://assets/art/icons/materials/mat_amber_wine.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "porcelain_ware",
+    "name_key": "mat_porcelain_ware_name",
+    "desc_key": "mat_porcelain_ware_desc",
+    "name_ko": "백자 도자기",
+    "name_en": "Ivory Porcelain",
+    "tier": 3,
+    "category": "trade",
+    "base_price": 125,
+    "icon_path": "res://assets/art/icons/materials/mat_porcelain_ware.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "silk_bolt",
+    "name_key": "mat_silk_bolt_name",
+    "desc_key": "mat_silk_bolt_desc",
+    "name_ko": "동방 비단 필",
+    "name_en": "Eastern Silk Bolt",
+    "tier": 4,
+    "category": "trade",
+    "base_price": 240,
+    "icon_path": "res://assets/art/icons/materials/mat_silk_bolt.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "glass_lens",
+    "name_key": "mat_glass_lens_name",
+    "desc_key": "mat_glass_lens_desc",
+    "name_ko": "정밀 유리 렌즈",
+    "name_en": "Precision Glass Lens",
+    "tier": 3,
+    "category": "trade",
+    "base_price": 115,
+    "icon_path": "res://assets/art/icons/materials/mat_glass_lens.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "brass_gear",
+    "name_key": "mat_brass_gear_name",
+    "desc_key": "mat_brass_gear_desc",
+    "name_ko": "황동 톱니바퀴",
+    "name_en": "Brass Gearwork",
+    "tier": 3,
+    "category": "trade",
+    "base_price": 105,
+    "icon_path": "res://assets/art/icons/materials/mat_brass_gear.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "rune_parchment",
+    "name_key": "mat_rune_parchment_name",
+    "desc_key": "mat_rune_parchment_desc",
+    "name_ko": "룬 양피지",
+    "name_en": "Runed Parchment",
+    "tier": 4,
+    "category": "trade",
+    "base_price": 220,
+    "icon_path": "res://assets/art/icons/materials/mat_rune_parchment.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "royal_ink",
+    "name_key": "mat_royal_ink_name",
+    "desc_key": "mat_royal_ink_desc",
+    "name_ko": "왕실 밀랍 잉크",
+    "name_en": "Royal Wax Ink",
+    "tier": 4,
+    "category": "trade",
+    "base_price": 190,
+    "icon_path": "res://assets/art/icons/materials/mat_royal_ink.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "sun_oil",
+    "name_key": "mat_sun_oil_name",
+    "desc_key": "mat_sun_oil_desc",
+    "name_ko": "태양 등유",
+    "name_en": "Solar Lamp Oil",
+    "tier": 5,
+    "category": "trade",
+    "base_price": 420,
+    "icon_path": "res://assets/art/icons/materials/mat_sun_oil.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "imperial_velvet",
+    "name_key": "mat_imperial_velvet_name",
+    "desc_key": "mat_imperial_velvet_desc",
+    "name_ko": "제국 진홍 벨벳",
+    "name_en": "Imperial Crimson Velvet",
+    "tier": 6,
+    "category": "trade",
+    "base_price": 950,
+    "icon_path": "res://assets/art/icons/materials/mat_imperial_velvet.png",
+    "sources": [
+      "production"
+    ]
+  },
+  {
+    "id": "ancient_tablet_frag",
+    "name_key": "mat_ancient_tablet_frag_name",
+    "desc_key": "mat_ancient_tablet_frag_desc",
+    "name_ko": "고대 석판 조각",
+    "name_en": "Ancient Tablet Fragment",
+    "tier": 4,
+    "category": "ancient",
+    "base_price": 290,
+    "icon_path": "res://assets/art/icons/materials/mat_ancient_tablet_frag.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "runic_bronze_cog",
+    "name_key": "mat_runic_bronze_cog_name",
+    "desc_key": "mat_runic_bronze_cog_desc",
+    "name_ko": "룬 청동 기어",
+    "name_en": "Runic Bronze Cog",
+    "tier": 4,
+    "category": "ancient",
+    "base_price": 310,
+    "icon_path": "res://assets/art/icons/materials/mat_runic_bronze_cog.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "sunforge_ember",
+    "name_key": "mat_sunforge_ember_name",
+    "desc_key": "mat_sunforge_ember_desc",
+    "name_ko": "태양화로 불씨",
+    "name_en": "Sunforge Ember",
+    "tier": 5,
+    "category": "ancient",
+    "base_price": 680,
+    "icon_path": "res://assets/art/icons/materials/mat_sunforge_ember.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "star_compass_needle",
+    "name_key": "mat_star_compass_needle_name",
+    "desc_key": "mat_star_compass_needle_desc",
+    "name_ko": "성좌 나침반 바늘",
+    "name_en": "Astral Compass Needle",
+    "tier": 5,
+    "category": "ancient",
+    "base_price": 740,
+    "icon_path": "res://assets/art/icons/materials/mat_star_compass_needle.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "dragonsteel_rivet",
+    "name_key": "mat_dragonsteel_rivet_name",
+    "desc_key": "mat_dragonsteel_rivet_desc",
+    "name_ko": "용강철 리벳",
+    "name_en": "Dragonsteel Rivet",
+    "tier": 6,
+    "category": "ancient",
+    "base_price": 1300,
+    "icon_path": "res://assets/art/icons/materials/mat_dragonsteel_rivet.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "ancient_aether_coil",
+    "name_key": "mat_ancient_aether_coil_name",
+    "desc_key": "mat_ancient_aether_coil_desc",
+    "name_ko": "고대 에테르 코일",
+    "name_en": "Ancient Aether Coil",
+    "tier": 6,
+    "category": "ancient",
+    "base_price": 1650,
+    "icon_path": "res://assets/art/icons/materials/mat_ancient_aether_coil.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "celestial_prism",
+    "name_key": "mat_celestial_prism_name",
+    "desc_key": "mat_celestial_prism_desc",
+    "name_ko": "천체 프리즘",
+    "name_en": "Celestial Prism",
+    "tier": 7,
+    "category": "ancient",
+    "base_price": 2900,
+    "icon_path": "res://assets/art/icons/materials/mat_celestial_prism.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "world_anvil_splinter",
+    "name_key": "mat_world_anvil_splinter_name",
+    "desc_key": "mat_world_anvil_splinter_desc",
+    "name_ko": "태초 모루 파편",
+    "name_en": "Primordial Anvil Splinter",
+    "tier": 7,
+    "category": "ancient",
+    "base_price": 3400,
+    "icon_path": "res://assets/art/icons/materials/mat_world_anvil_splinter.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "sovereign_seal_wax",
+    "name_key": "mat_sovereign_seal_wax_name",
+    "desc_key": "mat_sovereign_seal_wax_desc",
+    "name_ko": "제왕 옥새 밀랍",
+    "name_en": "Sovereign Seal Wax",
+    "tier": 6,
+    "category": "ancient",
+    "base_price": 1200,
+    "icon_path": "res://assets/art/icons/materials/mat_sovereign_seal_wax.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "eternity_thread",
+    "name_key": "mat_eternity_thread_name",
+    "desc_key": "mat_eternity_thread_desc",
+    "name_ko": "영원의 실타래",
+    "name_en": "Thread of Eternity",
+    "tier": 7,
+    "category": "ancient",
+    "base_price": 3600,
+    "icon_path": "res://assets/art/icons/materials/mat_eternity_thread.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "origin_spark",
+    "name_key": "mat_origin_spark_name",
+    "desc_key": "mat_origin_spark_desc",
+    "name_ko": "기원의 불꽃핵",
+    "name_en": "Origin Spark Core",
+    "tier": 7,
+    "category": "ancient",
+    "base_price": 4200,
+    "icon_path": "res://assets/art/icons/materials/mat_origin_spark.png",
+    "sources": [
+      "expedition"
+    ]
+  },
+  {
+    "id": "transcendent_alloy",
+    "name_key": "mat_transcendent_alloy_name",
+    "desc_key": "mat_transcendent_alloy_desc",
+    "name_ko": "초월 합금",
+    "name_en": "Transcendent Alloy",
+    "tier": 7,
+    "category": "ancient",
+    "base_price": 4800,
+    "icon_path": "res://assets/art/icons/materials/mat_transcendent_alloy.png",
+    "sources": [
+      "expedition"
+    ]
+  }
+]

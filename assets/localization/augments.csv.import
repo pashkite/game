@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://ycc7ki18g55o"
+
+[deps]
+
+files=["res://assets/localization/augments.ko.translation", "res://assets/localization/augments.en.translation"]
+
+source_file="res://assets/localization/augments.csv"
+dest_files=["res://assets/localization/augments.ko.translation", "res://assets/localization/augments.en.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

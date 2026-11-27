@@ -1,0 +1,3354 @@
+{
+  "entries": [
+    {
+      "id": "aug_artisan_tenacity",
+      "name_key": "aug_aug_artisan_tenacity_name",
+      "desc_key": "aug_aug_artisan_tenacity_desc",
+      "name_ko": "장인의 집념",
+      "name_en": "Artisan's Tenacity",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "aug_golden_anvil",
+      "name_key": "aug_aug_golden_anvil_name",
+      "desc_key": "aug_aug_golden_anvil_desc",
+      "name_ko": "황금의 모루",
+      "name_en": "Golden Anvil",
+      "domain": "blacksmith",
+      "tier": "prismatic",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_prismatic.png",
+      "effects": [
+        {
+          "stat": "craft_quality_inc",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "aug_midas_hammer",
+      "name_key": "aug_aug_midas_hammer_name",
+      "desc_key": "aug_aug_midas_hammer_desc",
+      "name_ko": "미다스의 망치",
+      "name_en": "Midas Hammer",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "aug_mass_production",
+      "name_key": "aug_aug_mass_production_name",
+      "desc_key": "aug_aug_mass_production_desc",
+      "name_ko": "대량 생산",
+      "name_en": "Mass Production",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "extra_craft_output_pp",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "aug_gods_anvil",
+      "name_key": "aug_aug_gods_anvil_name",
+      "desc_key": "aug_aug_gods_anvil_desc",
+      "name_ko": "신의 모루",
+      "name_en": "God's Anvil",
+      "domain": "blacksmith",
+      "tier": "mythic",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_mythic.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "aug_artisan_legacy",
+      "name_key": "aug_aug_artisan_legacy_name",
+      "desc_key": "aug_aug_artisan_legacy_desc",
+      "name_ko": "장인의 유산",
+      "name_en": "Artisan's Legacy",
+      "domain": "blacksmith",
+      "tier": "prismatic",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_prismatic.png",
+      "effects": [
+        {
+          "stat": "craft_quality_inc",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "aug_we_are_family",
+      "name_key": "aug_aug_we_are_family_name",
+      "desc_key": "aug_aug_we_are_family_desc",
+      "name_ko": "우리는 가족",
+      "name_en": "We Are Family",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "combat_atk_rel_inc",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_lone_wolf",
+      "name_key": "aug_aug_lone_wolf_name",
+      "desc_key": "aug_aug_lone_wolf_desc",
+      "name_ko": "외로운 늑대",
+      "name_en": "Lone Wolf",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "combat_atk_rel_inc",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "aug_unyielding_expedition",
+      "name_key": "aug_aug_unyielding_expedition_name",
+      "desc_key": "aug_aug_unyielding_expedition_desc",
+      "name_ko": "불굴의 원정대",
+      "name_en": "Unyielding Expedition",
+      "domain": "adventurer",
+      "tier": "prismatic",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_prismatic.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "aug_greedy_expedition",
+      "name_key": "aug_aug_greedy_expedition_name",
+      "desc_key": "aug_aug_greedy_expedition_desc",
+      "name_ko": "탐욕의 원정대",
+      "name_en": "Greedy Expedition",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "loot_yield_rel_inc",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "aug_miracle_touch",
+      "name_key": "aug_aug_miracle_touch_name",
+      "desc_key": "aug_aug_miracle_touch_desc",
+      "name_ko": "기적의 손길",
+      "name_en": "Miracle Touch",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "heal_time_rel_red",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "aug_blessing_in_disguise",
+      "name_key": "aug_aug_blessing_in_disguise_name",
+      "desc_key": "aug_aug_blessing_in_disguise_desc",
+      "name_ko": "전화위복",
+      "name_en": "Blessing in Disguise",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "heal_time_rel_red",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_free_clinic",
+      "name_key": "aug_aug_free_clinic_name",
+      "desc_key": "aug_aug_free_clinic_desc",
+      "name_ko": "무료 진료소",
+      "name_en": "Free Clinic",
+      "domain": "hospital",
+      "tier": "silver",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_silver.png",
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 8.0
+        }
+      ]
+    },
+    {
+      "id": "aug_alchemy_lab",
+      "name_key": "aug_aug_alchemy_lab_name",
+      "desc_key": "aug_aug_alchemy_lab_desc",
+      "name_ko": "연금술 연구소",
+      "name_en": "Alchemy Laboratory",
+      "domain": "hospital",
+      "tier": "gold",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_gold.png",
+      "effects": [
+        {
+          "stat": "med_cost_rel_red",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "aug_silk_monopoly",
+      "name_key": "aug_aug_silk_monopoly_name",
+      "desc_key": "aug_aug_silk_monopoly_desc",
+      "name_ko": "비단길 독점권",
+      "name_en": "Silk Road Monopoly",
+      "domain": "caravan",
+      "tier": "prismatic",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_prismatic.png",
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "aug_royal_charter",
+      "name_key": "aug_aug_royal_charter_name",
+      "desc_key": "aug_aug_royal_charter_desc",
+      "name_ko": "강철 왕실 칙허장",
+      "name_en": "Steel Royal Charter",
+      "domain": "kingdom",
+      "tier": "mythic",
+      "rule_changing": true,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_mythic.png",
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.22
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_ember_quench_silver_0",
+      "name_key": "aug_aug_blacksmith_ember_quench_silver_0_name",
+      "desc_key": "aug_aug_blacksmith_ember_quench_silver_0_desc",
+      "name_ko": "불씨 담금질 I",
+      "name_en": "Ember Quenching I",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.015
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_iron_conservation_silver_1",
+      "name_key": "aug_aug_blacksmith_iron_conservation_silver_1_name",
+      "desc_key": "aug_aug_blacksmith_iron_conservation_silver_1_desc",
+      "name_ko": "철광 절약술 I",
+      "name_en": "Ore Conservation I",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "enhance_mat_cost_rel_red",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_forge_rhythm_silver_2",
+      "name_key": "aug_aug_blacksmith_forge_rhythm_silver_2_name",
+      "desc_key": "aug_aug_blacksmith_forge_rhythm_silver_2_desc",
+      "name_ko": "모루 박자 I",
+      "name_en": "Anvil Rhythm I",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "craft_time_rel_red",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_safety_temper_silver_3",
+      "name_key": "aug_aug_blacksmith_safety_temper_silver_3_name",
+      "desc_key": "aug_aug_blacksmith_safety_temper_silver_3_desc",
+      "name_ko": "안정 화입 I",
+      "name_en": "Stable Tempering I",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "enhance_downgrade_rel_red",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_warded_crucible_silver_4",
+      "name_key": "aug_aug_blacksmith_warded_crucible_silver_4_name",
+      "desc_key": "aug_aug_blacksmith_warded_crucible_silver_4_desc",
+      "name_ko": "수호 도가니 I",
+      "name_en": "Warded Crucible I",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "enhance_destroy_rel_red",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_masterwork_polish_silver_5",
+      "name_key": "aug_aug_blacksmith_masterwork_polish_silver_5_name",
+      "desc_key": "aug_aug_blacksmith_masterwork_polish_silver_5_desc",
+      "name_ko": "명장 연마 I",
+      "name_en": "Masterwork Polish I",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "craft_quality_inc",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_phoenix_salvage_silver_6",
+      "name_key": "aug_aug_blacksmith_phoenix_salvage_silver_6_name",
+      "desc_key": "aug_aug_blacksmith_phoenix_salvage_silver_6_desc",
+      "name_ko": "불사조 복구술 I",
+      "name_en": "Phoenix Recovery I",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "enhance_fail_recover_pp",
+          "value": 0.06
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_royal_appraisal_silver_7",
+      "name_key": "aug_aug_blacksmith_royal_appraisal_silver_7_name",
+      "desc_key": "aug_aug_blacksmith_royal_appraisal_silver_7_desc",
+      "name_ko": "왕실 감정안 I",
+      "name_en": "Royal Appraisal I",
+      "domain": "blacksmith",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_silver.png",
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_ember_quench_gold_8",
+      "name_key": "aug_aug_blacksmith_ember_quench_gold_8_name",
+      "desc_key": "aug_aug_blacksmith_ember_quench_gold_8_desc",
+      "name_ko": "불씨 담금질 II",
+      "name_en": "Ember Quenching II",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.0217
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_iron_conservation_gold_9",
+      "name_key": "aug_aug_blacksmith_iron_conservation_gold_9_name",
+      "desc_key": "aug_aug_blacksmith_iron_conservation_gold_9_desc",
+      "name_ko": "철광 절약술 II",
+      "name_en": "Ore Conservation II",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "enhance_mat_cost_rel_red",
+          "value": 0.116
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_forge_rhythm_gold_10",
+      "name_key": "aug_aug_blacksmith_forge_rhythm_gold_10_name",
+      "desc_key": "aug_aug_blacksmith_forge_rhythm_gold_10_desc",
+      "name_ko": "모루 박자 II",
+      "name_en": "Anvil Rhythm II",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "craft_time_rel_red",
+          "value": 0.145
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_safety_temper_gold_11",
+      "name_key": "aug_aug_blacksmith_safety_temper_gold_11_name",
+      "desc_key": "aug_aug_blacksmith_safety_temper_gold_11_desc",
+      "name_ko": "안정 화입 II",
+      "name_en": "Stable Tempering II",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "enhance_downgrade_rel_red",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_warded_crucible_gold_12",
+      "name_key": "aug_aug_blacksmith_warded_crucible_gold_12_name",
+      "desc_key": "aug_aug_blacksmith_warded_crucible_gold_12_desc",
+      "name_ko": "수호 도가니 II",
+      "name_en": "Warded Crucible II",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "enhance_destroy_rel_red",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_masterwork_polish_gold_13",
+      "name_key": "aug_aug_blacksmith_masterwork_polish_gold_13_name",
+      "desc_key": "aug_aug_blacksmith_masterwork_polish_gold_13_desc",
+      "name_ko": "명장 연마 II",
+      "name_en": "Masterwork Polish II",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "craft_quality_inc",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_phoenix_salvage_gold_14",
+      "name_key": "aug_aug_blacksmith_phoenix_salvage_gold_14_name",
+      "desc_key": "aug_aug_blacksmith_phoenix_salvage_gold_14_desc",
+      "name_ko": "불사조 복구술 II",
+      "name_en": "Phoenix Recovery II",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "enhance_fail_recover_pp",
+          "value": 0.087
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_royal_appraisal_gold_15",
+      "name_key": "aug_aug_blacksmith_royal_appraisal_gold_15_name",
+      "desc_key": "aug_aug_blacksmith_royal_appraisal_gold_15_desc",
+      "name_ko": "왕실 감정안 II",
+      "name_en": "Royal Appraisal II",
+      "domain": "blacksmith",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_gold.png",
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.203
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_ember_quench_prismatic_16",
+      "name_key": "aug_aug_blacksmith_ember_quench_prismatic_16_name",
+      "desc_key": "aug_aug_blacksmith_ember_quench_prismatic_16_desc",
+      "name_ko": "불씨 담금질 III",
+      "name_en": "Ember Quenching III",
+      "domain": "blacksmith",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_prismatic.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_iron_conservation_prismatic_17",
+      "name_key": "aug_aug_blacksmith_iron_conservation_prismatic_17_name",
+      "desc_key": "aug_aug_blacksmith_iron_conservation_prismatic_17_desc",
+      "name_ko": "철광 절약술 III",
+      "name_en": "Ore Conservation III",
+      "domain": "blacksmith",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_prismatic.png",
+      "effects": [
+        {
+          "stat": "enhance_mat_cost_rel_red",
+          "value": 0.16
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_forge_rhythm_prismatic_18",
+      "name_key": "aug_aug_blacksmith_forge_rhythm_prismatic_18_name",
+      "desc_key": "aug_aug_blacksmith_forge_rhythm_prismatic_18_desc",
+      "name_ko": "모루 박자 III",
+      "name_en": "Anvil Rhythm III",
+      "domain": "blacksmith",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_prismatic.png",
+      "effects": [
+        {
+          "stat": "craft_time_rel_red",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_safety_temper_prismatic_19",
+      "name_key": "aug_aug_blacksmith_safety_temper_prismatic_19_name",
+      "desc_key": "aug_aug_blacksmith_safety_temper_prismatic_19_desc",
+      "name_ko": "안정 화입 III",
+      "name_en": "Stable Tempering III",
+      "domain": "blacksmith",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_prismatic.png",
+      "effects": [
+        {
+          "stat": "enhance_downgrade_rel_red",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_blacksmith_warded_crucible_prismatic_20",
+      "name_key": "aug_aug_blacksmith_warded_crucible_prismatic_20_name",
+      "desc_key": "aug_aug_blacksmith_warded_crucible_prismatic_20_desc",
+      "name_ko": "수호 도가니 III",
+      "name_en": "Warded Crucible III",
+      "domain": "blacksmith",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_blacksmith_prismatic.png",
+      "effects": [
+        {
+          "stat": "enhance_destroy_rel_red",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_vanguard_drill_silver_0",
+      "name_key": "aug_aug_adventurer_vanguard_drill_silver_0_name",
+      "desc_key": "aug_aug_adventurer_vanguard_drill_silver_0_desc",
+      "name_ko": "선봉대 전술 훈련 I",
+      "name_en": "Vanguard Tactics I",
+      "domain": "adventurer",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_silver.png",
+      "effects": [
+        {
+          "stat": "combat_atk_rel_inc",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_shield_wall_oath_silver_1",
+      "name_key": "aug_aug_adventurer_shield_wall_oath_silver_1_name",
+      "desc_key": "aug_aug_adventurer_shield_wall_oath_silver_1_desc",
+      "name_ko": "방패벽 서약 I",
+      "name_en": "Shieldwall Oath I",
+      "domain": "adventurer",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_silver.png",
+      "effects": [
+        {
+          "stat": "combat_def_rel_inc",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_veteran_mentorship_silver_2",
+      "name_key": "aug_aug_adventurer_veteran_mentorship_silver_2_name",
+      "desc_key": "aug_aug_adventurer_veteran_mentorship_silver_2_desc",
+      "name_ko": "베테랑 사사 I",
+      "name_en": "Veteran Mentorship I",
+      "domain": "adventurer",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_silver.png",
+      "effects": [
+        {
+          "stat": "adv_xp_rel_inc",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_treasure_instinct_silver_3",
+      "name_key": "aug_aug_adventurer_treasure_instinct_silver_3_name",
+      "desc_key": "aug_aug_adventurer_treasure_instinct_silver_3_desc",
+      "name_ko": "보물 탐지 감각 I",
+      "name_en": "Treasure Sense I",
+      "domain": "adventurer",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_silver.png",
+      "effects": [
+        {
+          "stat": "loot_yield_rel_inc",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_field_first_aid_silver_4",
+      "name_key": "aug_aug_adventurer_field_first_aid_silver_4_name",
+      "desc_key": "aug_aug_adventurer_field_first_aid_silver_4_desc",
+      "name_ko": "야전 응급처치 I",
+      "name_en": "Field First Aid I",
+      "domain": "adventurer",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_silver.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_relic_hunter_eye_silver_5",
+      "name_key": "aug_aug_adventurer_relic_hunter_eye_silver_5_name",
+      "desc_key": "aug_aug_adventurer_relic_hunter_eye_silver_5_desc",
+      "name_ko": "유물 사냥꾼의 눈 I",
+      "name_en": "Relic Hunter's Eye I",
+      "domain": "adventurer",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_silver.png",
+      "effects": [
+        {
+          "stat": "rare_find_pp",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_expedition_rations_silver_6",
+      "name_key": "aug_aug_adventurer_expedition_rations_silver_6_name",
+      "desc_key": "aug_aug_adventurer_expedition_rations_silver_6_desc",
+      "name_ko": "원정 비상식량 I",
+      "name_en": "Expedition Rations I",
+      "domain": "adventurer",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_silver.png",
+      "effects": [
+        {
+          "stat": "offline_reward_rel_inc",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_vanguard_drill_gold_7",
+      "name_key": "aug_aug_adventurer_vanguard_drill_gold_7_name",
+      "desc_key": "aug_aug_adventurer_vanguard_drill_gold_7_desc",
+      "name_ko": "선봉대 전술 훈련 II",
+      "name_en": "Vanguard Tactics II",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "combat_atk_rel_inc",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_shield_wall_oath_gold_8",
+      "name_key": "aug_aug_adventurer_shield_wall_oath_gold_8_name",
+      "desc_key": "aug_aug_adventurer_shield_wall_oath_gold_8_desc",
+      "name_ko": "방패벽 서약 II",
+      "name_en": "Shieldwall Oath II",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "combat_def_rel_inc",
+          "value": 0.203
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_veteran_mentorship_gold_9",
+      "name_key": "aug_aug_adventurer_veteran_mentorship_gold_9_name",
+      "desc_key": "aug_aug_adventurer_veteran_mentorship_gold_9_desc",
+      "name_ko": "베테랑 사사 II",
+      "name_en": "Veteran Mentorship II",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "adv_xp_rel_inc",
+          "value": 0.261
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_treasure_instinct_gold_10",
+      "name_key": "aug_aug_adventurer_treasure_instinct_gold_10_name",
+      "desc_key": "aug_aug_adventurer_treasure_instinct_gold_10_desc",
+      "name_ko": "보물 탐지 감각 II",
+      "name_en": "Treasure Sense II",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "loot_yield_rel_inc",
+          "value": 0.2175
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_field_first_aid_gold_11",
+      "name_key": "aug_aug_adventurer_field_first_aid_gold_11_name",
+      "desc_key": "aug_aug_adventurer_field_first_aid_gold_11_desc",
+      "name_ko": "야전 응급처치 II",
+      "name_en": "Field First Aid II",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.203
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_relic_hunter_eye_gold_12",
+      "name_key": "aug_aug_adventurer_relic_hunter_eye_gold_12_name",
+      "desc_key": "aug_aug_adventurer_relic_hunter_eye_gold_12_desc",
+      "name_ko": "유물 사냥꾼의 눈 II",
+      "name_en": "Relic Hunter's Eye II",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "rare_find_pp",
+          "value": 0.0435
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_expedition_rations_gold_13",
+      "name_key": "aug_aug_adventurer_expedition_rations_gold_13_name",
+      "desc_key": "aug_aug_adventurer_expedition_rations_gold_13_desc",
+      "name_ko": "원정 비상식량 II",
+      "name_en": "Expedition Rations II",
+      "domain": "adventurer",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_gold.png",
+      "effects": [
+        {
+          "stat": "offline_reward_rel_inc",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_vanguard_drill_prismatic_14",
+      "name_key": "aug_aug_adventurer_vanguard_drill_prismatic_14_name",
+      "desc_key": "aug_aug_adventurer_vanguard_drill_prismatic_14_desc",
+      "name_ko": "선봉대 전술 훈련 III",
+      "name_en": "Vanguard Tactics III",
+      "domain": "adventurer",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_prismatic.png",
+      "effects": [
+        {
+          "stat": "combat_atk_rel_inc",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_shield_wall_oath_prismatic_15",
+      "name_key": "aug_aug_adventurer_shield_wall_oath_prismatic_15_name",
+      "desc_key": "aug_aug_adventurer_shield_wall_oath_prismatic_15_desc",
+      "name_ko": "방패벽 서약 III",
+      "name_en": "Shieldwall Oath III",
+      "domain": "adventurer",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_prismatic.png",
+      "effects": [
+        {
+          "stat": "combat_def_rel_inc",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_veteran_mentorship_prismatic_16",
+      "name_key": "aug_aug_adventurer_veteran_mentorship_prismatic_16_name",
+      "desc_key": "aug_aug_adventurer_veteran_mentorship_prismatic_16_desc",
+      "name_ko": "베테랑 사사 III",
+      "name_en": "Veteran Mentorship III",
+      "domain": "adventurer",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_prismatic.png",
+      "effects": [
+        {
+          "stat": "adv_xp_rel_inc",
+          "value": 0.36
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_treasure_instinct_prismatic_17",
+      "name_key": "aug_aug_adventurer_treasure_instinct_prismatic_17_name",
+      "desc_key": "aug_aug_adventurer_treasure_instinct_prismatic_17_desc",
+      "name_ko": "보물 탐지 감각 III",
+      "name_en": "Treasure Sense III",
+      "domain": "adventurer",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_prismatic.png",
+      "effects": [
+        {
+          "stat": "loot_yield_rel_inc",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_field_first_aid_prismatic_18",
+      "name_key": "aug_aug_adventurer_field_first_aid_prismatic_18_name",
+      "desc_key": "aug_aug_adventurer_field_first_aid_prismatic_18_desc",
+      "name_ko": "야전 응급처치 III",
+      "name_en": "Field First Aid III",
+      "domain": "adventurer",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_prismatic.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_relic_hunter_eye_prismatic_19",
+      "name_key": "aug_aug_adventurer_relic_hunter_eye_prismatic_19_name",
+      "desc_key": "aug_aug_adventurer_relic_hunter_eye_prismatic_19_desc",
+      "name_ko": "유물 사냥꾼의 눈 III",
+      "name_en": "Relic Hunter's Eye III",
+      "domain": "adventurer",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_prismatic.png",
+      "effects": [
+        {
+          "stat": "rare_find_pp",
+          "value": 0.06
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_expedition_rations_prismatic_20",
+      "name_key": "aug_aug_adventurer_expedition_rations_prismatic_20_name",
+      "desc_key": "aug_aug_adventurer_expedition_rations_prismatic_20_desc",
+      "name_ko": "원정 비상식량 III",
+      "name_en": "Expedition Rations III",
+      "domain": "adventurer",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_prismatic.png",
+      "effects": [
+        {
+          "stat": "offline_reward_rel_inc",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_vanguard_drill_mythic_21",
+      "name_key": "aug_aug_adventurer_vanguard_drill_mythic_21_name",
+      "desc_key": "aug_aug_adventurer_vanguard_drill_mythic_21_desc",
+      "name_ko": "선봉대 전술 훈련 IV",
+      "name_en": "Vanguard Tactics IV",
+      "domain": "adventurer",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_mythic.png",
+      "effects": [
+        {
+          "stat": "combat_atk_rel_inc",
+          "value": 0.318
+        }
+      ]
+    },
+    {
+      "id": "aug_adventurer_shield_wall_oath_mythic_22",
+      "name_key": "aug_aug_adventurer_shield_wall_oath_mythic_22_name",
+      "desc_key": "aug_aug_adventurer_shield_wall_oath_mythic_22_desc",
+      "name_ko": "방패벽 서약 IV",
+      "name_en": "Shieldwall Oath IV",
+      "domain": "adventurer",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_adventurer_mythic.png",
+      "effects": [
+        {
+          "stat": "combat_def_rel_inc",
+          "value": 0.371
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_swift_axles_silver_0",
+      "name_key": "aug_aug_caravan_swift_axles_silver_0_name",
+      "desc_key": "aug_aug_caravan_swift_axles_silver_0_desc",
+      "name_ko": "경량 강철 차축 I",
+      "name_en": "Lightweight Axles I",
+      "domain": "caravan",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_silver.png",
+      "effects": [
+        {
+          "stat": "caravan_time_rel_red",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_expanded_wagons_silver_1",
+      "name_key": "aug_aug_caravan_expanded_wagons_silver_1_name",
+      "desc_key": "aug_aug_caravan_expanded_wagons_silver_1_desc",
+      "name_ko": "확장 마차 적재함 I",
+      "name_en": "Expanded Cargo Holds I",
+      "domain": "caravan",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_silver.png",
+      "effects": [
+        {
+          "stat": "caravan_capacity_rel_inc",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_silver_tongue_silver_2",
+      "name_key": "aug_aug_caravan_silver_tongue_silver_2_name",
+      "desc_key": "aug_aug_caravan_silver_tongue_silver_2_desc",
+      "name_ko": "은빛 협상술 I",
+      "name_en": "Silver Tongue I",
+      "domain": "caravan",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_silver.png",
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_customs_exemption_silver_3",
+      "name_key": "aug_aug_caravan_customs_exemption_silver_3_name",
+      "desc_key": "aug_aug_caravan_customs_exemption_silver_3_desc",
+      "name_ko": "관세 면제 특약 I",
+      "name_en": "Tariff Exemption I",
+      "domain": "caravan",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_silver.png",
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_port_warehouses_silver_4",
+      "name_key": "aug_aug_caravan_port_warehouses_silver_4_name",
+      "desc_key": "aug_aug_caravan_port_warehouses_silver_4_desc",
+      "name_ko": "항구 물류 창고 I",
+      "name_en": "Harbor Warehouses I",
+      "domain": "caravan",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_silver.png",
+      "effects": [
+        {
+          "stat": "offline_max_hours_flat",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_caravan_escorts_silver_5",
+      "name_key": "aug_aug_caravan_caravan_escorts_silver_5_name",
+      "desc_key": "aug_aug_caravan_caravan_escorts_silver_5_desc",
+      "name_ko": "정예 호위 계약 I",
+      "name_en": "Elite Escort Pact I",
+      "domain": "caravan",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_silver.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_continental_ledger_silver_6",
+      "name_key": "aug_aug_caravan_continental_ledger_silver_6_name",
+      "desc_key": "aug_aug_caravan_continental_ledger_silver_6_desc",
+      "name_ko": "대륙 통합 장부 I",
+      "name_en": "Continental Ledger I",
+      "domain": "caravan",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_silver.png",
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_swift_axles_gold_7",
+      "name_key": "aug_aug_caravan_swift_axles_gold_7_name",
+      "desc_key": "aug_aug_caravan_swift_axles_gold_7_desc",
+      "name_ko": "경량 강철 차축 II",
+      "name_en": "Lightweight Axles II",
+      "domain": "caravan",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_gold.png",
+      "effects": [
+        {
+          "stat": "caravan_time_rel_red",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_expanded_wagons_gold_8",
+      "name_key": "aug_aug_caravan_expanded_wagons_gold_8_name",
+      "desc_key": "aug_aug_caravan_expanded_wagons_gold_8_desc",
+      "name_ko": "확장 마차 적재함 II",
+      "name_en": "Expanded Cargo Holds II",
+      "domain": "caravan",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_gold.png",
+      "effects": [
+        {
+          "stat": "caravan_capacity_rel_inc",
+          "value": 0.261
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_silver_tongue_gold_9",
+      "name_key": "aug_aug_caravan_silver_tongue_gold_9_name",
+      "desc_key": "aug_aug_caravan_silver_tongue_gold_9_desc",
+      "name_ko": "은빛 협상술 II",
+      "name_en": "Silver Tongue II",
+      "domain": "caravan",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_gold.png",
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.2175
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_customs_exemption_gold_10",
+      "name_key": "aug_aug_caravan_customs_exemption_gold_10_name",
+      "desc_key": "aug_aug_caravan_customs_exemption_gold_10_desc",
+      "name_ko": "관세 면제 특약 II",
+      "name_en": "Tariff Exemption II",
+      "domain": "caravan",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_gold.png",
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_port_warehouses_gold_11",
+      "name_key": "aug_aug_caravan_port_warehouses_gold_11_name",
+      "desc_key": "aug_aug_caravan_port_warehouses_gold_11_desc",
+      "name_ko": "항구 물류 창고 II",
+      "name_en": "Harbor Warehouses II",
+      "domain": "caravan",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_gold.png",
+      "effects": [
+        {
+          "stat": "offline_max_hours_flat",
+          "value": 4.35
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_caravan_escorts_gold_12",
+      "name_key": "aug_aug_caravan_caravan_escorts_gold_12_name",
+      "desc_key": "aug_aug_caravan_caravan_escorts_gold_12_desc",
+      "name_ko": "정예 호위 계약 II",
+      "name_en": "Elite Escort Pact II",
+      "domain": "caravan",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_gold.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.145
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_continental_ledger_gold_13",
+      "name_key": "aug_aug_caravan_continental_ledger_gold_13_name",
+      "desc_key": "aug_aug_caravan_continental_ledger_gold_13_desc",
+      "name_ko": "대륙 통합 장부 II",
+      "name_en": "Continental Ledger II",
+      "domain": "caravan",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_gold.png",
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.145
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_swift_axles_prismatic_14",
+      "name_key": "aug_aug_caravan_swift_axles_prismatic_14_name",
+      "desc_key": "aug_aug_caravan_swift_axles_prismatic_14_desc",
+      "name_ko": "경량 강철 차축 III",
+      "name_en": "Lightweight Axles III",
+      "domain": "caravan",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_prismatic.png",
+      "effects": [
+        {
+          "stat": "caravan_time_rel_red",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_expanded_wagons_prismatic_15",
+      "name_key": "aug_aug_caravan_expanded_wagons_prismatic_15_name",
+      "desc_key": "aug_aug_caravan_expanded_wagons_prismatic_15_desc",
+      "name_ko": "확장 마차 적재함 III",
+      "name_en": "Expanded Cargo Holds III",
+      "domain": "caravan",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_prismatic.png",
+      "effects": [
+        {
+          "stat": "caravan_capacity_rel_inc",
+          "value": 0.36
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_silver_tongue_prismatic_16",
+      "name_key": "aug_aug_caravan_silver_tongue_prismatic_16_name",
+      "desc_key": "aug_aug_caravan_silver_tongue_prismatic_16_desc",
+      "name_ko": "은빛 협상술 III",
+      "name_en": "Silver Tongue III",
+      "domain": "caravan",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_prismatic.png",
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_customs_exemption_prismatic_17",
+      "name_key": "aug_aug_caravan_customs_exemption_prismatic_17_name",
+      "desc_key": "aug_aug_caravan_customs_exemption_prismatic_17_desc",
+      "name_ko": "관세 면제 특약 III",
+      "name_en": "Tariff Exemption III",
+      "domain": "caravan",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_prismatic.png",
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_port_warehouses_prismatic_18",
+      "name_key": "aug_aug_caravan_port_warehouses_prismatic_18_name",
+      "desc_key": "aug_aug_caravan_port_warehouses_prismatic_18_desc",
+      "name_ko": "항구 물류 창고 III",
+      "name_en": "Harbor Warehouses III",
+      "domain": "caravan",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_prismatic.png",
+      "effects": [
+        {
+          "stat": "offline_max_hours_flat",
+          "value": 6.0
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_caravan_escorts_prismatic_19",
+      "name_key": "aug_aug_caravan_caravan_escorts_prismatic_19_name",
+      "desc_key": "aug_aug_caravan_caravan_escorts_prismatic_19_desc",
+      "name_ko": "정예 호위 계약 III",
+      "name_en": "Elite Escort Pact III",
+      "domain": "caravan",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_prismatic.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_continental_ledger_prismatic_20",
+      "name_key": "aug_aug_caravan_continental_ledger_prismatic_20_name",
+      "desc_key": "aug_aug_caravan_continental_ledger_prismatic_20_desc",
+      "name_ko": "대륙 통합 장부 III",
+      "name_en": "Continental Ledger III",
+      "domain": "caravan",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_prismatic.png",
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_swift_axles_mythic_21",
+      "name_key": "aug_aug_caravan_swift_axles_mythic_21_name",
+      "desc_key": "aug_aug_caravan_swift_axles_mythic_21_desc",
+      "name_ko": "경량 강철 차축 IV",
+      "name_en": "Lightweight Axles IV",
+      "domain": "caravan",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_mythic.png",
+      "effects": [
+        {
+          "stat": "caravan_time_rel_red",
+          "value": 0.318
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_expanded_wagons_mythic_22",
+      "name_key": "aug_aug_caravan_expanded_wagons_mythic_22_name",
+      "desc_key": "aug_aug_caravan_expanded_wagons_mythic_22_desc",
+      "name_ko": "확장 마차 적재함 IV",
+      "name_en": "Expanded Cargo Holds IV",
+      "domain": "caravan",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_mythic.png",
+      "effects": [
+        {
+          "stat": "caravan_capacity_rel_inc",
+          "value": 0.477
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_silver_tongue_mythic_23",
+      "name_key": "aug_aug_caravan_silver_tongue_mythic_23_name",
+      "desc_key": "aug_aug_caravan_silver_tongue_mythic_23_desc",
+      "name_ko": "은빛 협상술 IV",
+      "name_en": "Silver Tongue IV",
+      "domain": "caravan",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_mythic.png",
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.3975
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_customs_exemption_mythic_24",
+      "name_key": "aug_aug_caravan_customs_exemption_mythic_24_name",
+      "desc_key": "aug_aug_caravan_customs_exemption_mythic_24_desc",
+      "name_ko": "관세 면제 특약 IV",
+      "name_en": "Tariff Exemption IV",
+      "domain": "caravan",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_mythic.png",
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.318
+        }
+      ]
+    },
+    {
+      "id": "aug_caravan_port_warehouses_mythic_25",
+      "name_key": "aug_aug_caravan_port_warehouses_mythic_25_name",
+      "desc_key": "aug_aug_caravan_port_warehouses_mythic_25_desc",
+      "name_ko": "항구 물류 창고 IV",
+      "name_en": "Harbor Warehouses IV",
+      "domain": "caravan",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_caravan_mythic.png",
+      "effects": [
+        {
+          "stat": "offline_max_hours_flat",
+          "value": 7.95
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_triage_protocol_silver_0",
+      "name_key": "aug_aug_hospital_triage_protocol_silver_0_name",
+      "desc_key": "aug_aug_hospital_triage_protocol_silver_0_desc",
+      "name_ko": "신속 분류 체계 I",
+      "name_en": "Rapid Triage Protocol I",
+      "domain": "hospital",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_silver.png",
+      "effects": [
+        {
+          "stat": "heal_time_rel_red",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_herbal_stewardship_silver_1",
+      "name_key": "aug_aug_hospital_herbal_stewardship_silver_1_name",
+      "desc_key": "aug_aug_hospital_herbal_stewardship_silver_1_desc",
+      "name_ko": "약초 보존 관리 I",
+      "name_en": "Herbal Stewardship I",
+      "domain": "hospital",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_silver.png",
+      "effects": [
+        {
+          "stat": "med_cost_rel_red",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_sanctuary_wards_silver_2",
+      "name_key": "aug_aug_hospital_sanctuary_wards_silver_2_name",
+      "desc_key": "aug_aug_hospital_sanctuary_wards_silver_2_desc",
+      "name_ko": "성소 치유 병동 I",
+      "name_en": "Sanctuary Wards I",
+      "domain": "hospital",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_silver.png",
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_combat_medics_silver_3",
+      "name_key": "aug_aug_hospital_combat_medics_silver_3_name",
+      "desc_key": "aug_aug_hospital_combat_medics_silver_3_desc",
+      "name_ko": "군진 의무대 I",
+      "name_en": "Battlefield Medics I",
+      "domain": "hospital",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_silver.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_medical_academy_silver_4",
+      "name_key": "aug_aug_hospital_medical_academy_silver_4_name",
+      "desc_key": "aug_aug_hospital_medical_academy_silver_4_desc",
+      "name_ko": "왕립 의학 아카데미 I",
+      "name_en": "Royal Medical Academy I",
+      "domain": "hospital",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_silver.png",
+      "effects": [
+        {
+          "stat": "research_speed_rel_inc",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_rehab_regimen_silver_5",
+      "name_key": "aug_aug_hospital_rehab_regimen_silver_5_name",
+      "desc_key": "aug_aug_hospital_rehab_regimen_silver_5_desc",
+      "name_ko": "재활 단련 프로그램 I",
+      "name_en": "Rehab Conditioning I",
+      "domain": "hospital",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_silver.png",
+      "effects": [
+        {
+          "stat": "combat_def_rel_inc",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_preventive_hygiene_silver_6",
+      "name_key": "aug_aug_hospital_preventive_hygiene_silver_6_name",
+      "desc_key": "aug_aug_hospital_preventive_hygiene_silver_6_desc",
+      "name_ko": "예방 위생 행정 I",
+      "name_en": "Preventive Hygiene I",
+      "domain": "hospital",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_silver.png",
+      "effects": [
+        {
+          "stat": "resource_prod_rel_inc",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_triage_protocol_gold_7",
+      "name_key": "aug_aug_hospital_triage_protocol_gold_7_name",
+      "desc_key": "aug_aug_hospital_triage_protocol_gold_7_desc",
+      "name_ko": "신속 분류 체계 II",
+      "name_en": "Rapid Triage Protocol II",
+      "domain": "hospital",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_gold.png",
+      "effects": [
+        {
+          "stat": "heal_time_rel_red",
+          "value": 0.203
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_herbal_stewardship_gold_8",
+      "name_key": "aug_aug_hospital_herbal_stewardship_gold_8_name",
+      "desc_key": "aug_aug_hospital_herbal_stewardship_gold_8_desc",
+      "name_ko": "약초 보존 관리 II",
+      "name_en": "Herbal Stewardship II",
+      "domain": "hospital",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_gold.png",
+      "effects": [
+        {
+          "stat": "med_cost_rel_red",
+          "value": 0.203
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_sanctuary_wards_gold_9",
+      "name_key": "aug_aug_hospital_sanctuary_wards_gold_9_name",
+      "desc_key": "aug_aug_hospital_sanctuary_wards_gold_9_desc",
+      "name_ko": "성소 치유 병동 II",
+      "name_en": "Sanctuary Wards II",
+      "domain": "hospital",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_gold.png",
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 7.25
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_combat_medics_gold_10",
+      "name_key": "aug_aug_hospital_combat_medics_gold_10_name",
+      "desc_key": "aug_aug_hospital_combat_medics_gold_10_desc",
+      "name_ko": "군진 의무대 II",
+      "name_en": "Battlefield Medics II",
+      "domain": "hospital",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_gold.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.2175
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_medical_academy_gold_11",
+      "name_key": "aug_aug_hospital_medical_academy_gold_11_name",
+      "desc_key": "aug_aug_hospital_medical_academy_gold_11_desc",
+      "name_ko": "왕립 의학 아카데미 II",
+      "name_en": "Royal Medical Academy II",
+      "domain": "hospital",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_gold.png",
+      "effects": [
+        {
+          "stat": "research_speed_rel_inc",
+          "value": 0.2175
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_rehab_regimen_gold_12",
+      "name_key": "aug_aug_hospital_rehab_regimen_gold_12_name",
+      "desc_key": "aug_aug_hospital_rehab_regimen_gold_12_desc",
+      "name_ko": "재활 단련 프로그램 II",
+      "name_en": "Rehab Conditioning II",
+      "domain": "hospital",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_gold.png",
+      "effects": [
+        {
+          "stat": "combat_def_rel_inc",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_preventive_hygiene_gold_13",
+      "name_key": "aug_aug_hospital_preventive_hygiene_gold_13_name",
+      "desc_key": "aug_aug_hospital_preventive_hygiene_gold_13_desc",
+      "name_ko": "예방 위생 행정 II",
+      "name_en": "Preventive Hygiene II",
+      "domain": "hospital",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_gold.png",
+      "effects": [
+        {
+          "stat": "resource_prod_rel_inc",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_triage_protocol_prismatic_14",
+      "name_key": "aug_aug_hospital_triage_protocol_prismatic_14_name",
+      "desc_key": "aug_aug_hospital_triage_protocol_prismatic_14_desc",
+      "name_ko": "신속 분류 체계 III",
+      "name_en": "Rapid Triage Protocol III",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "heal_time_rel_red",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_herbal_stewardship_prismatic_15",
+      "name_key": "aug_aug_hospital_herbal_stewardship_prismatic_15_name",
+      "desc_key": "aug_aug_hospital_herbal_stewardship_prismatic_15_desc",
+      "name_ko": "약초 보존 관리 III",
+      "name_en": "Herbal Stewardship III",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "med_cost_rel_red",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_sanctuary_wards_prismatic_16",
+      "name_key": "aug_aug_hospital_sanctuary_wards_prismatic_16_name",
+      "desc_key": "aug_aug_hospital_sanctuary_wards_prismatic_16_desc",
+      "name_ko": "성소 치유 병동 III",
+      "name_en": "Sanctuary Wards III",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_combat_medics_prismatic_17",
+      "name_key": "aug_aug_hospital_combat_medics_prismatic_17_name",
+      "desc_key": "aug_aug_hospital_combat_medics_prismatic_17_desc",
+      "name_ko": "군진 의무대 III",
+      "name_en": "Battlefield Medics III",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_medical_academy_prismatic_18",
+      "name_key": "aug_aug_hospital_medical_academy_prismatic_18_name",
+      "desc_key": "aug_aug_hospital_medical_academy_prismatic_18_desc",
+      "name_ko": "왕립 의학 아카데미 III",
+      "name_en": "Royal Medical Academy III",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "research_speed_rel_inc",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_rehab_regimen_prismatic_19",
+      "name_key": "aug_aug_hospital_rehab_regimen_prismatic_19_name",
+      "desc_key": "aug_aug_hospital_rehab_regimen_prismatic_19_desc",
+      "name_ko": "재활 단련 프로그램 III",
+      "name_en": "Rehab Conditioning III",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "combat_def_rel_inc",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_preventive_hygiene_prismatic_20",
+      "name_key": "aug_aug_hospital_preventive_hygiene_prismatic_20_name",
+      "desc_key": "aug_aug_hospital_preventive_hygiene_prismatic_20_desc",
+      "name_ko": "예방 위생 행정 III",
+      "name_en": "Preventive Hygiene III",
+      "domain": "hospital",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_prismatic.png",
+      "effects": [
+        {
+          "stat": "resource_prod_rel_inc",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_triage_protocol_mythic_21",
+      "name_key": "aug_aug_hospital_triage_protocol_mythic_21_name",
+      "desc_key": "aug_aug_hospital_triage_protocol_mythic_21_desc",
+      "name_ko": "신속 분류 체계 IV",
+      "name_en": "Rapid Triage Protocol IV",
+      "domain": "hospital",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_mythic.png",
+      "effects": [
+        {
+          "stat": "heal_time_rel_red",
+          "value": 0.371
+        }
+      ]
+    },
+    {
+      "id": "aug_hospital_herbal_stewardship_mythic_22",
+      "name_key": "aug_aug_hospital_herbal_stewardship_mythic_22_name",
+      "desc_key": "aug_aug_hospital_herbal_stewardship_mythic_22_desc",
+      "name_ko": "약초 보존 관리 IV",
+      "name_en": "Herbal Stewardship IV",
+      "domain": "hospital",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_hospital_mythic.png",
+      "effects": [
+        {
+          "stat": "med_cost_rel_red",
+          "value": 0.371
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_granary_surplus_silver_0",
+      "name_key": "aug_aug_territory_granary_surplus_silver_0_name",
+      "desc_key": "aug_aug_territory_granary_surplus_silver_0_desc",
+      "name_ko": "곡창 비축 체계 I",
+      "name_en": "Granary Surplus I",
+      "domain": "territory",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_silver.png",
+      "effects": [
+        {
+          "stat": "farm_prod_rel_inc",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_masonry_guild_silver_1",
+      "name_key": "aug_aug_territory_masonry_guild_silver_1_name",
+      "desc_key": "aug_aug_territory_masonry_guild_silver_1_desc",
+      "name_ko": "석공 길드 직영 I",
+      "name_en": "Masonry Guild Charter I",
+      "domain": "territory",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_silver.png",
+      "effects": [
+        {
+          "stat": "build_speed_rel_inc",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_deep_shaft_mining_silver_2",
+      "name_key": "aug_aug_territory_deep_shaft_mining_silver_2_name",
+      "desc_key": "aug_aug_territory_deep_shaft_mining_silver_2_desc",
+      "name_ko": "심부 갱도 채굴 I",
+      "name_en": "Deep-Shaft Mining I",
+      "domain": "territory",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_silver.png",
+      "effects": [
+        {
+          "stat": "resource_prod_rel_inc",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_civic_festivals_silver_3",
+      "name_key": "aug_aug_territory_civic_festivals_silver_3_name",
+      "desc_key": "aug_aug_territory_civic_festivals_silver_3_desc",
+      "name_ko": "정기 마을 축제 I",
+      "name_en": "Civic Festivals I",
+      "domain": "territory",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_silver.png",
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 6.0
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_watchtower_network_silver_4",
+      "name_key": "aug_aug_territory_watchtower_network_silver_4_name",
+      "desc_key": "aug_aug_territory_watchtower_network_silver_4_desc",
+      "name_ko": "망루 감시망 I",
+      "name_en": "Watchtower Network I",
+      "domain": "territory",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_silver.png",
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_artisan_quarters_silver_5",
+      "name_key": "aug_aug_territory_artisan_quarters_silver_5_name",
+      "desc_key": "aug_aug_territory_artisan_quarters_silver_5_desc",
+      "name_ko": "장인 공방 지구 I",
+      "name_en": "Artisan Quarters I",
+      "domain": "territory",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_silver.png",
+      "effects": [
+        {
+          "stat": "craft_time_rel_red",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_night_shift_guilds_silver_6",
+      "name_key": "aug_aug_territory_night_shift_guilds_silver_6_name",
+      "desc_key": "aug_aug_territory_night_shift_guilds_silver_6_desc",
+      "name_ko": "야간 교대 길드 I",
+      "name_en": "Night-Shift Guilds I",
+      "domain": "territory",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_silver.png",
+      "effects": [
+        {
+          "stat": "offline_reward_rel_inc",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_granary_surplus_gold_7",
+      "name_key": "aug_aug_territory_granary_surplus_gold_7_name",
+      "desc_key": "aug_aug_territory_granary_surplus_gold_7_desc",
+      "name_ko": "곡창 비축 체계 II",
+      "name_en": "Granary Surplus II",
+      "domain": "territory",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_gold.png",
+      "effects": [
+        {
+          "stat": "farm_prod_rel_inc",
+          "value": 0.261
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_masonry_guild_gold_8",
+      "name_key": "aug_aug_territory_masonry_guild_gold_8_name",
+      "desc_key": "aug_aug_territory_masonry_guild_gold_8_desc",
+      "name_ko": "석공 길드 직영 II",
+      "name_en": "Masonry Guild Charter II",
+      "domain": "territory",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_gold.png",
+      "effects": [
+        {
+          "stat": "build_speed_rel_inc",
+          "value": 0.261
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_deep_shaft_mining_gold_9",
+      "name_key": "aug_aug_territory_deep_shaft_mining_gold_9_name",
+      "desc_key": "aug_aug_territory_deep_shaft_mining_gold_9_desc",
+      "name_ko": "심부 갱도 채굴 II",
+      "name_en": "Deep-Shaft Mining II",
+      "domain": "territory",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_gold.png",
+      "effects": [
+        {
+          "stat": "resource_prod_rel_inc",
+          "value": 0.261
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_civic_festivals_gold_10",
+      "name_key": "aug_aug_territory_civic_festivals_gold_10_name",
+      "desc_key": "aug_aug_territory_civic_festivals_gold_10_desc",
+      "name_ko": "정기 마을 축제 II",
+      "name_en": "Civic Festivals II",
+      "domain": "territory",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_gold.png",
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 8.7
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_watchtower_network_gold_11",
+      "name_key": "aug_aug_territory_watchtower_network_gold_11_name",
+      "desc_key": "aug_aug_territory_watchtower_network_gold_11_desc",
+      "name_ko": "망루 감시망 II",
+      "name_en": "Watchtower Network II",
+      "domain": "territory",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_gold.png",
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.2175
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_artisan_quarters_gold_12",
+      "name_key": "aug_aug_territory_artisan_quarters_gold_12_name",
+      "desc_key": "aug_aug_territory_artisan_quarters_gold_12_desc",
+      "name_ko": "장인 공방 지구 II",
+      "name_en": "Artisan Quarters II",
+      "domain": "territory",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_gold.png",
+      "effects": [
+        {
+          "stat": "craft_time_rel_red",
+          "value": 0.174
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_night_shift_guilds_gold_13",
+      "name_key": "aug_aug_territory_night_shift_guilds_gold_13_name",
+      "desc_key": "aug_aug_territory_night_shift_guilds_gold_13_desc",
+      "name_ko": "야간 교대 길드 II",
+      "name_en": "Night-Shift Guilds II",
+      "domain": "territory",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_gold.png",
+      "effects": [
+        {
+          "stat": "offline_reward_rel_inc",
+          "value": 0.2175
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_granary_surplus_prismatic_14",
+      "name_key": "aug_aug_territory_granary_surplus_prismatic_14_name",
+      "desc_key": "aug_aug_territory_granary_surplus_prismatic_14_desc",
+      "name_ko": "곡창 비축 체계 III",
+      "name_en": "Granary Surplus III",
+      "domain": "territory",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_prismatic.png",
+      "effects": [
+        {
+          "stat": "farm_prod_rel_inc",
+          "value": 0.36
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_masonry_guild_prismatic_15",
+      "name_key": "aug_aug_territory_masonry_guild_prismatic_15_name",
+      "desc_key": "aug_aug_territory_masonry_guild_prismatic_15_desc",
+      "name_ko": "석공 길드 직영 III",
+      "name_en": "Masonry Guild Charter III",
+      "domain": "territory",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_prismatic.png",
+      "effects": [
+        {
+          "stat": "build_speed_rel_inc",
+          "value": 0.36
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_deep_shaft_mining_prismatic_16",
+      "name_key": "aug_aug_territory_deep_shaft_mining_prismatic_16_name",
+      "desc_key": "aug_aug_territory_deep_shaft_mining_prismatic_16_desc",
+      "name_ko": "심부 갱도 채굴 III",
+      "name_en": "Deep-Shaft Mining III",
+      "domain": "territory",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_prismatic.png",
+      "effects": [
+        {
+          "stat": "resource_prod_rel_inc",
+          "value": 0.36
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_civic_festivals_prismatic_17",
+      "name_key": "aug_aug_territory_civic_festivals_prismatic_17_name",
+      "desc_key": "aug_aug_territory_civic_festivals_prismatic_17_desc",
+      "name_ko": "정기 마을 축제 III",
+      "name_en": "Civic Festivals III",
+      "domain": "territory",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_prismatic.png",
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 12.0
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_watchtower_network_prismatic_18",
+      "name_key": "aug_aug_territory_watchtower_network_prismatic_18_name",
+      "desc_key": "aug_aug_territory_watchtower_network_prismatic_18_desc",
+      "name_ko": "망루 감시망 III",
+      "name_en": "Watchtower Network III",
+      "domain": "territory",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_prismatic.png",
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_artisan_quarters_prismatic_19",
+      "name_key": "aug_aug_territory_artisan_quarters_prismatic_19_name",
+      "desc_key": "aug_aug_territory_artisan_quarters_prismatic_19_desc",
+      "name_ko": "장인 공방 지구 III",
+      "name_en": "Artisan Quarters III",
+      "domain": "territory",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_prismatic.png",
+      "effects": [
+        {
+          "stat": "craft_time_rel_red",
+          "value": 0.24
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_night_shift_guilds_prismatic_20",
+      "name_key": "aug_aug_territory_night_shift_guilds_prismatic_20_name",
+      "desc_key": "aug_aug_territory_night_shift_guilds_prismatic_20_desc",
+      "name_ko": "야간 교대 길드 III",
+      "name_en": "Night-Shift Guilds III",
+      "domain": "territory",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_prismatic.png",
+      "effects": [
+        {
+          "stat": "offline_reward_rel_inc",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_granary_surplus_mythic_21",
+      "name_key": "aug_aug_territory_granary_surplus_mythic_21_name",
+      "desc_key": "aug_aug_territory_granary_surplus_mythic_21_desc",
+      "name_ko": "곡창 비축 체계 IV",
+      "name_en": "Granary Surplus IV",
+      "domain": "territory",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_mythic.png",
+      "effects": [
+        {
+          "stat": "farm_prod_rel_inc",
+          "value": 0.477
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_masonry_guild_mythic_22",
+      "name_key": "aug_aug_territory_masonry_guild_mythic_22_name",
+      "desc_key": "aug_aug_territory_masonry_guild_mythic_22_desc",
+      "name_ko": "석공 길드 직영 IV",
+      "name_en": "Masonry Guild Charter IV",
+      "domain": "territory",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_mythic.png",
+      "effects": [
+        {
+          "stat": "build_speed_rel_inc",
+          "value": 0.477
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_deep_shaft_mining_mythic_23",
+      "name_key": "aug_aug_territory_deep_shaft_mining_mythic_23_name",
+      "desc_key": "aug_aug_territory_deep_shaft_mining_mythic_23_desc",
+      "name_ko": "심부 갱도 채굴 IV",
+      "name_en": "Deep-Shaft Mining IV",
+      "domain": "territory",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_mythic.png",
+      "effects": [
+        {
+          "stat": "resource_prod_rel_inc",
+          "value": 0.477
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_civic_festivals_mythic_24",
+      "name_key": "aug_aug_territory_civic_festivals_mythic_24_name",
+      "desc_key": "aug_aug_territory_civic_festivals_mythic_24_desc",
+      "name_ko": "정기 마을 축제 IV",
+      "name_en": "Civic Festivals IV",
+      "domain": "territory",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_mythic.png",
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 15.9
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_watchtower_network_mythic_25",
+      "name_key": "aug_aug_territory_watchtower_network_mythic_25_name",
+      "desc_key": "aug_aug_territory_watchtower_network_mythic_25_desc",
+      "name_ko": "망루 감시망 IV",
+      "name_en": "Watchtower Network IV",
+      "domain": "territory",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_mythic.png",
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.3975
+        }
+      ]
+    },
+    {
+      "id": "aug_territory_artisan_quarters_mythic_26",
+      "name_key": "aug_aug_territory_artisan_quarters_mythic_26_name",
+      "desc_key": "aug_aug_territory_artisan_quarters_mythic_26_desc",
+      "name_ko": "장인 공방 지구 IV",
+      "name_en": "Artisan Quarters IV",
+      "domain": "territory",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_territory_mythic.png",
+      "effects": [
+        {
+          "stat": "craft_time_rel_red",
+          "value": 0.318
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_iron_legions_silver_0",
+      "name_key": "aug_aug_kingdom_iron_legions_silver_0_name",
+      "desc_key": "aug_aug_kingdom_iron_legions_silver_0_desc",
+      "name_ko": "강철 왕국 군단 I",
+      "name_en": "Steel Kingdom Legions I",
+      "domain": "kingdom",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_silver.png",
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.22
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_royal_academy_silver_1",
+      "name_key": "aug_aug_kingdom_royal_academy_silver_1_name",
+      "desc_key": "aug_aug_kingdom_royal_academy_silver_1_desc",
+      "name_ko": "왕립 학술원 I",
+      "name_en": "Royal Academy I",
+      "domain": "kingdom",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_silver.png",
+      "effects": [
+        {
+          "stat": "research_speed_rel_inc",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_imperial_roads_silver_2",
+      "name_key": "aug_aug_kingdom_imperial_roads_silver_2_name",
+      "desc_key": "aug_aug_kingdom_imperial_roads_silver_2_desc",
+      "name_ko": "제국 포장 간선도로 I",
+      "name_en": "Imperial Paved Roads I",
+      "domain": "kingdom",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_silver.png",
+      "effects": [
+        {
+          "stat": "caravan_time_rel_red",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_crown_treasury_silver_3",
+      "name_key": "aug_aug_kingdom_crown_treasury_silver_3_name",
+      "desc_key": "aug_aug_kingdom_crown_treasury_silver_3_desc",
+      "name_ko": "왕실 중앙 국고 I",
+      "name_en": "Crown Central Treasury I",
+      "domain": "kingdom",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_silver.png",
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.14
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_national_relic_vault_silver_4",
+      "name_key": "aug_aug_kingdom_national_relic_vault_silver_4_name",
+      "desc_key": "aug_aug_kingdom_national_relic_vault_silver_4_desc",
+      "name_ko": "국보 보관 전당 I",
+      "name_en": "National Treasure Vault I",
+      "domain": "kingdom",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_silver.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.02
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_continental_pact_silver_5",
+      "name_key": "aug_aug_kingdom_continental_pact_silver_5_name",
+      "desc_key": "aug_aug_kingdom_continental_pact_silver_5_desc",
+      "name_ko": "대륙 번영 동맹 I",
+      "name_en": "Continental Prosperity Pact I",
+      "domain": "kingdom",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_silver.png",
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_eternal_dynasty_silver_6",
+      "name_key": "aug_aug_kingdom_eternal_dynasty_silver_6_name",
+      "desc_key": "aug_aug_kingdom_eternal_dynasty_silver_6_desc",
+      "name_ko": "영원한 왕조 행정 I",
+      "name_en": "Eternal Dynasty Bureau I",
+      "domain": "kingdom",
+      "tier": "silver",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_silver.png",
+      "effects": [
+        {
+          "stat": "offline_max_hours_flat",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_iron_legions_gold_7",
+      "name_key": "aug_aug_kingdom_iron_legions_gold_7_name",
+      "desc_key": "aug_aug_kingdom_iron_legions_gold_7_desc",
+      "name_ko": "강철 왕국 군단 II",
+      "name_en": "Steel Kingdom Legions II",
+      "domain": "kingdom",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_gold.png",
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.319
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_royal_academy_gold_8",
+      "name_key": "aug_aug_kingdom_royal_academy_gold_8_name",
+      "desc_key": "aug_aug_kingdom_royal_academy_gold_8_desc",
+      "name_ko": "왕립 학술원 II",
+      "name_en": "Royal Academy II",
+      "domain": "kingdom",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_gold.png",
+      "effects": [
+        {
+          "stat": "research_speed_rel_inc",
+          "value": 0.29
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_imperial_roads_gold_9",
+      "name_key": "aug_aug_kingdom_imperial_roads_gold_9_name",
+      "desc_key": "aug_aug_kingdom_imperial_roads_gold_9_desc",
+      "name_ko": "제국 포장 간선도로 II",
+      "name_en": "Imperial Paved Roads II",
+      "domain": "kingdom",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_gold.png",
+      "effects": [
+        {
+          "stat": "caravan_time_rel_red",
+          "value": 0.203
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_crown_treasury_gold_10",
+      "name_key": "aug_aug_kingdom_crown_treasury_gold_10_name",
+      "desc_key": "aug_aug_kingdom_crown_treasury_gold_10_desc",
+      "name_ko": "왕실 중앙 국고 II",
+      "name_en": "Crown Central Treasury II",
+      "domain": "kingdom",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_gold.png",
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.203
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_national_relic_vault_gold_11",
+      "name_key": "aug_aug_kingdom_national_relic_vault_gold_11_name",
+      "desc_key": "aug_aug_kingdom_national_relic_vault_gold_11_desc",
+      "name_ko": "국보 보관 전당 II",
+      "name_en": "National Treasure Vault II",
+      "domain": "kingdom",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_gold.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.029
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_continental_pact_gold_12",
+      "name_key": "aug_aug_kingdom_continental_pact_gold_12_name",
+      "desc_key": "aug_aug_kingdom_continental_pact_gold_12_desc",
+      "name_ko": "대륙 번영 동맹 II",
+      "name_en": "Continental Prosperity Pact II",
+      "domain": "kingdom",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_gold.png",
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.29
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_eternal_dynasty_gold_13",
+      "name_key": "aug_aug_kingdom_eternal_dynasty_gold_13_name",
+      "desc_key": "aug_aug_kingdom_eternal_dynasty_gold_13_desc",
+      "name_ko": "영원한 왕조 행정 II",
+      "name_en": "Eternal Dynasty Bureau II",
+      "domain": "kingdom",
+      "tier": "gold",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_gold.png",
+      "effects": [
+        {
+          "stat": "offline_max_hours_flat",
+          "value": 5.8
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_iron_legions_prismatic_14",
+      "name_key": "aug_aug_kingdom_iron_legions_prismatic_14_name",
+      "desc_key": "aug_aug_kingdom_iron_legions_prismatic_14_desc",
+      "name_ko": "강철 왕국 군단 III",
+      "name_en": "Steel Kingdom Legions III",
+      "domain": "kingdom",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_prismatic.png",
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.44
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_royal_academy_prismatic_15",
+      "name_key": "aug_aug_kingdom_royal_academy_prismatic_15_name",
+      "desc_key": "aug_aug_kingdom_royal_academy_prismatic_15_desc",
+      "name_ko": "왕립 학술원 III",
+      "name_en": "Royal Academy III",
+      "domain": "kingdom",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_prismatic.png",
+      "effects": [
+        {
+          "stat": "research_speed_rel_inc",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_imperial_roads_prismatic_16",
+      "name_key": "aug_aug_kingdom_imperial_roads_prismatic_16_name",
+      "desc_key": "aug_aug_kingdom_imperial_roads_prismatic_16_desc",
+      "name_ko": "제국 포장 간선도로 III",
+      "name_en": "Imperial Paved Roads III",
+      "domain": "kingdom",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_prismatic.png",
+      "effects": [
+        {
+          "stat": "caravan_time_rel_red",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_crown_treasury_prismatic_17",
+      "name_key": "aug_aug_kingdom_crown_treasury_prismatic_17_name",
+      "desc_key": "aug_aug_kingdom_crown_treasury_prismatic_17_desc",
+      "name_ko": "왕실 중앙 국고 III",
+      "name_en": "Crown Central Treasury III",
+      "domain": "kingdom",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_prismatic.png",
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_national_relic_vault_prismatic_18",
+      "name_key": "aug_aug_kingdom_national_relic_vault_prismatic_18_name",
+      "desc_key": "aug_aug_kingdom_national_relic_vault_prismatic_18_desc",
+      "name_ko": "국보 보관 전당 III",
+      "name_en": "National Treasure Vault III",
+      "domain": "kingdom",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_prismatic.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_continental_pact_prismatic_19",
+      "name_key": "aug_aug_kingdom_continental_pact_prismatic_19_name",
+      "desc_key": "aug_aug_kingdom_continental_pact_prismatic_19_desc",
+      "name_ko": "대륙 번영 동맹 III",
+      "name_en": "Continental Prosperity Pact III",
+      "domain": "kingdom",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_prismatic.png",
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_eternal_dynasty_prismatic_20",
+      "name_key": "aug_aug_kingdom_eternal_dynasty_prismatic_20_name",
+      "desc_key": "aug_aug_kingdom_eternal_dynasty_prismatic_20_desc",
+      "name_ko": "영원한 왕조 행정 III",
+      "name_en": "Eternal Dynasty Bureau III",
+      "domain": "kingdom",
+      "tier": "prismatic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_prismatic.png",
+      "effects": [
+        {
+          "stat": "offline_max_hours_flat",
+          "value": 8.0
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_iron_legions_mythic_21",
+      "name_key": "aug_aug_kingdom_iron_legions_mythic_21_name",
+      "desc_key": "aug_aug_kingdom_iron_legions_mythic_21_desc",
+      "name_ko": "강철 왕국 군단 IV",
+      "name_en": "Steel Kingdom Legions IV",
+      "domain": "kingdom",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_mythic.png",
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.583
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_royal_academy_mythic_22",
+      "name_key": "aug_aug_kingdom_royal_academy_mythic_22_name",
+      "desc_key": "aug_aug_kingdom_royal_academy_mythic_22_desc",
+      "name_ko": "왕립 학술원 IV",
+      "name_en": "Royal Academy IV",
+      "domain": "kingdom",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_mythic.png",
+      "effects": [
+        {
+          "stat": "research_speed_rel_inc",
+          "value": 0.53
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_imperial_roads_mythic_23",
+      "name_key": "aug_aug_kingdom_imperial_roads_mythic_23_name",
+      "desc_key": "aug_aug_kingdom_imperial_roads_mythic_23_desc",
+      "name_ko": "제국 포장 간선도로 IV",
+      "name_en": "Imperial Paved Roads IV",
+      "domain": "kingdom",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_mythic.png",
+      "effects": [
+        {
+          "stat": "caravan_time_rel_red",
+          "value": 0.371
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_crown_treasury_mythic_24",
+      "name_key": "aug_aug_kingdom_crown_treasury_mythic_24_name",
+      "desc_key": "aug_aug_kingdom_crown_treasury_mythic_24_desc",
+      "name_ko": "왕실 중앙 국고 IV",
+      "name_en": "Crown Central Treasury IV",
+      "domain": "kingdom",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_mythic.png",
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.371
+        }
+      ]
+    },
+    {
+      "id": "aug_kingdom_national_relic_vault_mythic_25",
+      "name_key": "aug_aug_kingdom_national_relic_vault_mythic_25_name",
+      "desc_key": "aug_aug_kingdom_national_relic_vault_mythic_25_desc",
+      "name_ko": "국보 보관 전당 IV",
+      "name_en": "National Treasure Vault IV",
+      "domain": "kingdom",
+      "tier": "mythic",
+      "rule_changing": false,
+      "stackable": false,
+      "icon_path": "res://assets/art/icons/augments/aug_kingdom_mythic.png",
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.053
+        }
+      ]
+    }
+  ],
+  "synergies": [
+    {
+      "id": "syn_divine_forge",
+      "name_key": "syn_syn_divine_forge_name",
+      "name_ko": "신화의 대장간",
+      "name_en": "Divine Forge",
+      "requires_augments": [
+        "aug_artisan_tenacity",
+        "aug_gods_anvil"
+      ],
+      "requires_owned_items": [
+        "immortal_hammer"
+      ],
+      "effects": [
+        {
+          "stat": "enhance_success_pp",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": "syn_midas_empire",
+      "name_key": "syn_syn_midas_empire_name",
+      "name_ko": "황금 제련소",
+      "name_en": "Golden Foundry",
+      "requires_augments": [
+        "aug_golden_anvil",
+        "aug_midas_hammer"
+      ],
+      "requires_owned_items": [
+        "starlight_anvil"
+      ],
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "syn_endless_arsenal",
+      "name_key": "syn_syn_endless_arsenal_name",
+      "name_ko": "무한 병기창",
+      "name_en": "Endless Arsenal",
+      "requires_augments": [
+        "aug_mass_production",
+        "aug_artisan_legacy"
+      ],
+      "requires_owned_items": [
+        "eternal_flame"
+      ],
+      "effects": [
+        {
+          "stat": "extra_craft_output_pp",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "syn_bonded_vanguard",
+      "name_key": "syn_syn_bonded_vanguard_name",
+      "name_ko": "불멸의 형제단",
+      "name_en": "Immortal Brotherhood",
+      "requires_augments": [
+        "aug_we_are_family",
+        "aug_unyielding_expedition"
+      ],
+      "requires_owned_items": [
+        "first_heros_sword"
+      ],
+      "effects": [
+        {
+          "stat": "combat_atk_rel_inc",
+          "value": 0.22
+        }
+      ]
+    },
+    {
+      "id": "syn_solo_legend",
+      "name_key": "syn_syn_solo_legend_name",
+      "name_ko": "고독한 전설",
+      "name_en": "Solitary Legend",
+      "requires_augments": [
+        "aug_lone_wolf",
+        "aug_greedy_expedition"
+      ],
+      "requires_owned_items": [
+        "lucky_ring"
+      ],
+      "effects": [
+        {
+          "stat": "loot_yield_rel_inc",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "syn_saint_sanctuary",
+      "name_key": "syn_syn_saint_sanctuary_name",
+      "name_ko": "성녀의 대성당 병원",
+      "name_en": "Saint's Cathedral Hospital",
+      "requires_augments": [
+        "aug_miracle_touch",
+        "aug_free_clinic"
+      ],
+      "requires_owned_items": [
+        "necklace_of_life"
+      ],
+      "effects": [
+        {
+          "stat": "citizen_satisfaction_flat",
+          "value": 12.0
+        }
+      ]
+    },
+    {
+      "id": "syn_alchemical_rebirth",
+      "name_key": "syn_syn_alchemical_rebirth_name",
+      "name_ko": "연금술의 기적",
+      "name_en": "Alchemical Rebirth",
+      "requires_augments": [
+        "aug_blessing_in_disguise",
+        "aug_alchemy_lab"
+      ],
+      "requires_owned_items": [
+        "apothecaries_mortar"
+      ],
+      "effects": [
+        {
+          "stat": "heal_time_rel_red",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "syn_golden_silk_fleet",
+      "name_key": "syn_syn_golden_silk_fleet_name",
+      "name_ko": "황금 비단 대선단",
+      "name_en": "Golden Silk Armada",
+      "requires_augments": [
+        "aug_silk_monopoly",
+        "aug_midas_hammer"
+      ],
+      "requires_owned_items": [
+        "pioneers_compass"
+      ],
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "syn_iron_sovereignty",
+      "name_key": "syn_syn_iron_sovereignty_name",
+      "name_ko": "강철의 주권",
+      "name_en": "Sovereignty of Steel",
+      "requires_augments": [
+        "aug_royal_charter",
+        "aug_artisan_legacy"
+      ],
+      "requires_owned_items": [
+        "founders_crown"
+      ],
+      "effects": [
+        {
+          "stat": "all_business_eff_rel_inc",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "syn_forge_vanguard",
+      "name_key": "syn_syn_forge_vanguard_name",
+      "name_ko": "무장 원정단",
+      "name_en": "Armored Expedition",
+      "requires_augments": [
+        "aug_mass_production",
+        "aug_unyielding_expedition"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "combat_def_rel_inc",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "syn_war_economy",
+      "name_key": "syn_syn_war_economy_name",
+      "name_ko": "전시 호황 경제",
+      "name_en": "Wartime Prosperity",
+      "requires_augments": [
+        "aug_greedy_expedition",
+        "aug_silk_monopoly"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "trade_profit_rel_inc",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "syn_field_hospital_corps",
+      "name_key": "syn_syn_field_hospital_corps_name",
+      "name_ko": "원정 의무 군단",
+      "name_en": "Expedition Medical Corps",
+      "requires_augments": [
+        "aug_unyielding_expedition",
+        "aug_miracle_touch"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "adv_injury_rel_red",
+          "value": 0.22
+        }
+      ]
+    },
+    {
+      "id": "syn_philosopher_forge",
+      "name_key": "syn_syn_philosopher_forge_name",
+      "name_ko": "현자의 연금 화로",
+      "name_en": "Philosopher's Forge",
+      "requires_augments": [
+        "aug_gods_anvil",
+        "aug_alchemy_lab"
+      ],
+      "requires_owned_items": [
+        "sages_staff"
+      ],
+      "effects": [
+        {
+          "stat": "research_speed_rel_inc",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "syn_bountiful_realm",
+      "name_key": "syn_syn_bountiful_realm_name",
+      "name_ko": "풍요로운 강철 왕국",
+      "name_en": "Bountiful Steel Realm",
+      "requires_augments": [
+        "aug_royal_charter",
+        "aug_free_clinic"
+      ],
+      "requires_owned_items": [
+        "scythe_of_plenty"
+      ],
+      "effects": [
+        {
+          "stat": "resource_prod_rel_inc",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "syn_tenacious_healer",
+      "name_key": "syn_syn_tenacious_healer_name",
+      "name_ko": "불굴의 치유사",
+      "name_en": "Unyielding Healer",
+      "requires_augments": [
+        "aug_artisan_tenacity",
+        "aug_blessing_in_disguise"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "enhance_fail_recover_pp",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "syn_golden_caravan",
+      "name_key": "syn_syn_golden_caravan_name",
+      "name_ko": "황금 모루 상단",
+      "name_en": "Golden Anvil Caravan",
+      "requires_augments": [
+        "aug_golden_anvil",
+        "aug_silk_monopoly"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "caravan_capacity_rel_inc",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "syn_lone_artisan",
+      "name_key": "syn_syn_lone_artisan_name",
+      "name_ko": "고독한 대장장이",
+      "name_en": "Solitary Master Smith",
+      "requires_augments": [
+        "aug_lone_wolf",
+        "aug_artisan_tenacity"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "craft_quality_inc",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "syn_family_sanctuary",
+      "name_key": "syn_syn_family_sanctuary_name",
+      "name_ko": "동료애의 안식처",
+      "name_en": "Sanctuary of Kinship",
+      "requires_augments": [
+        "aug_we_are_family",
+        "aug_blessing_in_disguise"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "adv_xp_rel_inc",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "syn_imperial_mint",
+      "name_key": "syn_syn_imperial_mint_name",
+      "name_ko": "제국 조폐국",
+      "name_en": "Imperial Mint",
+      "requires_augments": [
+        "aug_midas_hammer",
+        "aug_royal_charter"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "sell_price_rel_inc",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "syn_mythic_foundry",
+      "name_key": "syn_syn_mythic_foundry_name",
+      "name_ko": "초월 신화 제련단",
+      "name_en": "Transcendent Mythic Foundry",
+      "requires_augments": [
+        "aug_gods_anvil",
+        "aug_golden_anvil"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "enhance_destroy_rel_red",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "syn_royal_expedition",
+      "name_key": "syn_syn_royal_expedition_name",
+      "name_ko": "왕실 칙명 원정대",
+      "name_en": "Royal Charter Expedition",
+      "requires_augments": [
+        "aug_royal_charter",
+        "aug_we_are_family"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "military_power_rel_inc",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "syn_alchemist_caravan",
+      "name_key": "syn_syn_alchemist_caravan_name",
+      "name_ko": "연금 무역 상단",
+      "name_en": "Alchemist Caravan",
+      "requires_augments": [
+        "aug_alchemy_lab",
+        "aug_silk_monopoly"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "med_cost_rel_red",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "syn_greedy_smith",
+      "name_key": "syn_syn_greedy_smith_name",
+      "name_ko": "탐욕의 대장간",
+      "name_en": "Forge of Greed",
+      "requires_augments": [
+        "aug_greedy_expedition",
+        "aug_mass_production"
+      ],
+      "requires_owned_items": [],
+      "effects": [
+        {
+          "stat": "extra_craft_output_pp",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "syn_chrono_kingdom",
+      "name_key": "syn_syn_chrono_kingdom_name",
+      "name_ko": "영원한 왕국의 축복",
+      "name_en": "Blessing of the Eternal Realm",
+      "requires_augments": [
+        "aug_royal_charter",
+        "aug_miracle_touch"
+      ],
+      "requires_owned_items": [
+        "chronos_hourglass"
+      ],
+      "effects": [
+        {
+          "stat": "offline_reward_rel_inc",
+          "value": 0.3
+        }
+      ]
+    }
+  ]
+}

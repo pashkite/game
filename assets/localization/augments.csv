@@ -1,0 +1,349 @@
+keys,ko,en,_notes
+aug_aug_adventurer_expedition_rations_gold_13_desc,[골드] 원정 비상식량 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Expedition Rations.,adventurer
+aug_aug_adventurer_expedition_rations_gold_13_name,원정 비상식량 II,Expedition Rations II,adventurer
+aug_aug_adventurer_expedition_rations_prismatic_20_desc,[프리즘] 원정 비상식량 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Expedition Rations.,adventurer
+aug_aug_adventurer_expedition_rations_prismatic_20_name,원정 비상식량 III,Expedition Rations III,adventurer
+aug_aug_adventurer_expedition_rations_silver_6_desc,[실버] 원정 비상식량 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Expedition Rations.,adventurer
+aug_aug_adventurer_expedition_rations_silver_6_name,원정 비상식량 I,Expedition Rations I,adventurer
+aug_aug_adventurer_field_first_aid_gold_11_desc,[골드] 야전 응급처치 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Field First Aid.,adventurer
+aug_aug_adventurer_field_first_aid_gold_11_name,야전 응급처치 II,Field First Aid II,adventurer
+aug_aug_adventurer_field_first_aid_prismatic_18_desc,[프리즘] 야전 응급처치 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Field First Aid.,adventurer
+aug_aug_adventurer_field_first_aid_prismatic_18_name,야전 응급처치 III,Field First Aid III,adventurer
+aug_aug_adventurer_field_first_aid_silver_4_desc,[실버] 야전 응급처치 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Field First Aid.,adventurer
+aug_aug_adventurer_field_first_aid_silver_4_name,야전 응급처치 I,Field First Aid I,adventurer
+aug_aug_adventurer_relic_hunter_eye_gold_12_desc,[골드] 유물 사냥꾼의 눈 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Relic Hunter's Eye.,adventurer
+aug_aug_adventurer_relic_hunter_eye_gold_12_name,유물 사냥꾼의 눈 II,Relic Hunter's Eye II,adventurer
+aug_aug_adventurer_relic_hunter_eye_prismatic_19_desc,[프리즘] 유물 사냥꾼의 눈 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Relic Hunter's Eye.,adventurer
+aug_aug_adventurer_relic_hunter_eye_prismatic_19_name,유물 사냥꾼의 눈 III,Relic Hunter's Eye III,adventurer
+aug_aug_adventurer_relic_hunter_eye_silver_5_desc,[실버] 유물 사냥꾼의 눈 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Relic Hunter's Eye.,adventurer
+aug_aug_adventurer_relic_hunter_eye_silver_5_name,유물 사냥꾼의 눈 I,Relic Hunter's Eye I,adventurer
+aug_aug_adventurer_shield_wall_oath_gold_8_desc,[골드] 방패벽 서약 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Shieldwall Oath.,adventurer
+aug_aug_adventurer_shield_wall_oath_gold_8_name,방패벽 서약 II,Shieldwall Oath II,adventurer
+aug_aug_adventurer_shield_wall_oath_mythic_22_desc,[신화] 방패벽 서약 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Shieldwall Oath.,adventurer
+aug_aug_adventurer_shield_wall_oath_mythic_22_name,방패벽 서약 IV,Shieldwall Oath IV,adventurer
+aug_aug_adventurer_shield_wall_oath_prismatic_15_desc,[프리즘] 방패벽 서약 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Shieldwall Oath.,adventurer
+aug_aug_adventurer_shield_wall_oath_prismatic_15_name,방패벽 서약 III,Shieldwall Oath III,adventurer
+aug_aug_adventurer_shield_wall_oath_silver_1_desc,[실버] 방패벽 서약 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Shieldwall Oath.,adventurer
+aug_aug_adventurer_shield_wall_oath_silver_1_name,방패벽 서약 I,Shieldwall Oath I,adventurer
+aug_aug_adventurer_treasure_instinct_gold_10_desc,[골드] 보물 탐지 감각 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Treasure Sense.,adventurer
+aug_aug_adventurer_treasure_instinct_gold_10_name,보물 탐지 감각 II,Treasure Sense II,adventurer
+aug_aug_adventurer_treasure_instinct_prismatic_17_desc,[프리즘] 보물 탐지 감각 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Treasure Sense.,adventurer
+aug_aug_adventurer_treasure_instinct_prismatic_17_name,보물 탐지 감각 III,Treasure Sense III,adventurer
+aug_aug_adventurer_treasure_instinct_silver_3_desc,[실버] 보물 탐지 감각 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Treasure Sense.,adventurer
+aug_aug_adventurer_treasure_instinct_silver_3_name,보물 탐지 감각 I,Treasure Sense I,adventurer
+aug_aug_adventurer_vanguard_drill_gold_7_desc,[골드] 선봉대 전술 훈련 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Vanguard Tactics.,adventurer
+aug_aug_adventurer_vanguard_drill_gold_7_name,선봉대 전술 훈련 II,Vanguard Tactics II,adventurer
+aug_aug_adventurer_vanguard_drill_mythic_21_desc,[신화] 선봉대 전술 훈련 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Vanguard Tactics.,adventurer
+aug_aug_adventurer_vanguard_drill_mythic_21_name,선봉대 전술 훈련 IV,Vanguard Tactics IV,adventurer
+aug_aug_adventurer_vanguard_drill_prismatic_14_desc,[프리즘] 선봉대 전술 훈련 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Vanguard Tactics.,adventurer
+aug_aug_adventurer_vanguard_drill_prismatic_14_name,선봉대 전술 훈련 III,Vanguard Tactics III,adventurer
+aug_aug_adventurer_vanguard_drill_silver_0_desc,[실버] 선봉대 전술 훈련 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Vanguard Tactics.,adventurer
+aug_aug_adventurer_vanguard_drill_silver_0_name,선봉대 전술 훈련 I,Vanguard Tactics I,adventurer
+aug_aug_adventurer_veteran_mentorship_gold_9_desc,[골드] 베테랑 사사 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Veteran Mentorship.,adventurer
+aug_aug_adventurer_veteran_mentorship_gold_9_name,베테랑 사사 II,Veteran Mentorship II,adventurer
+aug_aug_adventurer_veteran_mentorship_prismatic_16_desc,[프리즘] 베테랑 사사 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Veteran Mentorship.,adventurer
+aug_aug_adventurer_veteran_mentorship_prismatic_16_name,베테랑 사사 III,Veteran Mentorship III,adventurer
+aug_aug_adventurer_veteran_mentorship_silver_2_desc,[실버] 베테랑 사사 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Veteran Mentorship.,adventurer
+aug_aug_adventurer_veteran_mentorship_silver_2_name,베테랑 사사 I,Veteran Mentorship I,adventurer
+aug_aug_alchemy_lab_desc,치료제 제작 시 추가 연금술 시약이 함께 완성됩니다.,Medicine crafting produces bonus alchemical remedies.,hospital
+aug_aug_alchemy_lab_name,연금술 연구소,Alchemy Laboratory,hospital
+aug_aug_artisan_legacy_desc,제작하는 모든 장비에 걸작 품질과 고유 역사가 새겨집니다.,All crafted gear gains masterwork quality and recorded provenance.,blacksmith
+aug_aug_artisan_legacy_name,장인의 유산,Artisan's Legacy,blacksmith
+aug_aug_artisan_tenacity_desc,연속 강화 실패 시 성공률 보정이 대폭 강화됩니다.,Consecutive enhancement failures grant greatly amplified pity bonus.,blacksmith
+aug_aug_artisan_tenacity_name,장인의 집념,Artisan's Tenacity,blacksmith
+aug_aug_blacksmith_ember_quench_gold_8_desc,[골드] 불씨 담금질 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Ember Quenching.,blacksmith
+aug_aug_blacksmith_ember_quench_gold_8_name,불씨 담금질 II,Ember Quenching II,blacksmith
+aug_aug_blacksmith_ember_quench_prismatic_16_desc,[프리즘] 불씨 담금질 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Ember Quenching.,blacksmith
+aug_aug_blacksmith_ember_quench_prismatic_16_name,불씨 담금질 III,Ember Quenching III,blacksmith
+aug_aug_blacksmith_ember_quench_silver_0_desc,[실버] 불씨 담금질 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Ember Quenching.,blacksmith
+aug_aug_blacksmith_ember_quench_silver_0_name,불씨 담금질 I,Ember Quenching I,blacksmith
+aug_aug_blacksmith_forge_rhythm_gold_10_desc,[골드] 모루 박자 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Anvil Rhythm.,blacksmith
+aug_aug_blacksmith_forge_rhythm_gold_10_name,모루 박자 II,Anvil Rhythm II,blacksmith
+aug_aug_blacksmith_forge_rhythm_prismatic_18_desc,[프리즘] 모루 박자 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Anvil Rhythm.,blacksmith
+aug_aug_blacksmith_forge_rhythm_prismatic_18_name,모루 박자 III,Anvil Rhythm III,blacksmith
+aug_aug_blacksmith_forge_rhythm_silver_2_desc,[실버] 모루 박자 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Anvil Rhythm.,blacksmith
+aug_aug_blacksmith_forge_rhythm_silver_2_name,모루 박자 I,Anvil Rhythm I,blacksmith
+aug_aug_blacksmith_iron_conservation_gold_9_desc,[골드] 철광 절약술 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Ore Conservation.,blacksmith
+aug_aug_blacksmith_iron_conservation_gold_9_name,철광 절약술 II,Ore Conservation II,blacksmith
+aug_aug_blacksmith_iron_conservation_prismatic_17_desc,[프리즘] 철광 절약술 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Ore Conservation.,blacksmith
+aug_aug_blacksmith_iron_conservation_prismatic_17_name,철광 절약술 III,Ore Conservation III,blacksmith
+aug_aug_blacksmith_iron_conservation_silver_1_desc,[실버] 철광 절약술 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Ore Conservation.,blacksmith
+aug_aug_blacksmith_iron_conservation_silver_1_name,철광 절약술 I,Ore Conservation I,blacksmith
+aug_aug_blacksmith_masterwork_polish_gold_13_desc,[골드] 명장 연마 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Masterwork Polish.,blacksmith
+aug_aug_blacksmith_masterwork_polish_gold_13_name,명장 연마 II,Masterwork Polish II,blacksmith
+aug_aug_blacksmith_masterwork_polish_silver_5_desc,[실버] 명장 연마 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Masterwork Polish.,blacksmith
+aug_aug_blacksmith_masterwork_polish_silver_5_name,명장 연마 I,Masterwork Polish I,blacksmith
+aug_aug_blacksmith_phoenix_salvage_gold_14_desc,[골드] 불사조 복구술 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Phoenix Recovery.,blacksmith
+aug_aug_blacksmith_phoenix_salvage_gold_14_name,불사조 복구술 II,Phoenix Recovery II,blacksmith
+aug_aug_blacksmith_phoenix_salvage_silver_6_desc,[실버] 불사조 복구술 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Phoenix Recovery.,blacksmith
+aug_aug_blacksmith_phoenix_salvage_silver_6_name,불사조 복구술 I,Phoenix Recovery I,blacksmith
+aug_aug_blacksmith_royal_appraisal_gold_15_desc,[골드] 왕실 감정안 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Royal Appraisal.,blacksmith
+aug_aug_blacksmith_royal_appraisal_gold_15_name,왕실 감정안 II,Royal Appraisal II,blacksmith
+aug_aug_blacksmith_royal_appraisal_silver_7_desc,[실버] 왕실 감정안 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Royal Appraisal.,blacksmith
+aug_aug_blacksmith_royal_appraisal_silver_7_name,왕실 감정안 I,Royal Appraisal I,blacksmith
+aug_aug_blacksmith_safety_temper_gold_11_desc,[골드] 안정 화입 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Stable Tempering.,blacksmith
+aug_aug_blacksmith_safety_temper_gold_11_name,안정 화입 II,Stable Tempering II,blacksmith
+aug_aug_blacksmith_safety_temper_prismatic_19_desc,[프리즘] 안정 화입 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Stable Tempering.,blacksmith
+aug_aug_blacksmith_safety_temper_prismatic_19_name,안정 화입 III,Stable Tempering III,blacksmith
+aug_aug_blacksmith_safety_temper_silver_3_desc,[실버] 안정 화입 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Stable Tempering.,blacksmith
+aug_aug_blacksmith_safety_temper_silver_3_name,안정 화입 I,Stable Tempering I,blacksmith
+aug_aug_blacksmith_warded_crucible_gold_12_desc,[골드] 수호 도가니 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Warded Crucible.,blacksmith
+aug_aug_blacksmith_warded_crucible_gold_12_name,수호 도가니 II,Warded Crucible II,blacksmith
+aug_aug_blacksmith_warded_crucible_prismatic_20_desc,[프리즘] 수호 도가니 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Warded Crucible.,blacksmith
+aug_aug_blacksmith_warded_crucible_prismatic_20_name,수호 도가니 III,Warded Crucible III,blacksmith
+aug_aug_blacksmith_warded_crucible_silver_4_desc,[실버] 수호 도가니 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Warded Crucible.,blacksmith
+aug_aug_blacksmith_warded_crucible_silver_4_name,수호 도가니 I,Warded Crucible I,blacksmith
+aug_aug_blessing_in_disguise_desc,병원 치료를 마친 모험가의 영구 체력과 공격력이 상승합니다.,Adventurers cured at the hospital gain permanent HP and ATK.,hospital
+aug_aug_blessing_in_disguise_name,전화위복,Blessing in Disguise,hospital
+aug_aug_caravan_caravan_escorts_gold_12_desc,[골드] 정예 호위 계약 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Elite Escort Pact.,caravan
+aug_aug_caravan_caravan_escorts_gold_12_name,정예 호위 계약 II,Elite Escort Pact II,caravan
+aug_aug_caravan_caravan_escorts_prismatic_19_desc,[프리즘] 정예 호위 계약 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Elite Escort Pact.,caravan
+aug_aug_caravan_caravan_escorts_prismatic_19_name,정예 호위 계약 III,Elite Escort Pact III,caravan
+aug_aug_caravan_caravan_escorts_silver_5_desc,[실버] 정예 호위 계약 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Elite Escort Pact.,caravan
+aug_aug_caravan_caravan_escorts_silver_5_name,정예 호위 계약 I,Elite Escort Pact I,caravan
+aug_aug_caravan_continental_ledger_gold_13_desc,[골드] 대륙 통합 장부 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Continental Ledger.,caravan
+aug_aug_caravan_continental_ledger_gold_13_name,대륙 통합 장부 II,Continental Ledger II,caravan
+aug_aug_caravan_continental_ledger_prismatic_20_desc,[프리즘] 대륙 통합 장부 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Continental Ledger.,caravan
+aug_aug_caravan_continental_ledger_prismatic_20_name,대륙 통합 장부 III,Continental Ledger III,caravan
+aug_aug_caravan_continental_ledger_silver_6_desc,[실버] 대륙 통합 장부 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Continental Ledger.,caravan
+aug_aug_caravan_continental_ledger_silver_6_name,대륙 통합 장부 I,Continental Ledger I,caravan
+aug_aug_caravan_customs_exemption_gold_10_desc,[골드] 관세 면제 특약 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Tariff Exemption.,caravan
+aug_aug_caravan_customs_exemption_gold_10_name,관세 면제 특약 II,Tariff Exemption II,caravan
+aug_aug_caravan_customs_exemption_mythic_24_desc,[신화] 관세 면제 특약 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Tariff Exemption.,caravan
+aug_aug_caravan_customs_exemption_mythic_24_name,관세 면제 특약 IV,Tariff Exemption IV,caravan
+aug_aug_caravan_customs_exemption_prismatic_17_desc,[프리즘] 관세 면제 특약 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Tariff Exemption.,caravan
+aug_aug_caravan_customs_exemption_prismatic_17_name,관세 면제 특약 III,Tariff Exemption III,caravan
+aug_aug_caravan_customs_exemption_silver_3_desc,[실버] 관세 면제 특약 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Tariff Exemption.,caravan
+aug_aug_caravan_customs_exemption_silver_3_name,관세 면제 특약 I,Tariff Exemption I,caravan
+aug_aug_caravan_expanded_wagons_gold_8_desc,[골드] 확장 마차 적재함 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Expanded Cargo Holds.,caravan
+aug_aug_caravan_expanded_wagons_gold_8_name,확장 마차 적재함 II,Expanded Cargo Holds II,caravan
+aug_aug_caravan_expanded_wagons_mythic_22_desc,[신화] 확장 마차 적재함 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Expanded Cargo Holds.,caravan
+aug_aug_caravan_expanded_wagons_mythic_22_name,확장 마차 적재함 IV,Expanded Cargo Holds IV,caravan
+aug_aug_caravan_expanded_wagons_prismatic_15_desc,[프리즘] 확장 마차 적재함 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Expanded Cargo Holds.,caravan
+aug_aug_caravan_expanded_wagons_prismatic_15_name,확장 마차 적재함 III,Expanded Cargo Holds III,caravan
+aug_aug_caravan_expanded_wagons_silver_1_desc,[실버] 확장 마차 적재함 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Expanded Cargo Holds.,caravan
+aug_aug_caravan_expanded_wagons_silver_1_name,확장 마차 적재함 I,Expanded Cargo Holds I,caravan
+aug_aug_caravan_port_warehouses_gold_11_desc,[골드] 항구 물류 창고 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Harbor Warehouses.,caravan
+aug_aug_caravan_port_warehouses_gold_11_name,항구 물류 창고 II,Harbor Warehouses II,caravan
+aug_aug_caravan_port_warehouses_mythic_25_desc,[신화] 항구 물류 창고 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Harbor Warehouses.,caravan
+aug_aug_caravan_port_warehouses_mythic_25_name,항구 물류 창고 IV,Harbor Warehouses IV,caravan
+aug_aug_caravan_port_warehouses_prismatic_18_desc,[프리즘] 항구 물류 창고 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Harbor Warehouses.,caravan
+aug_aug_caravan_port_warehouses_prismatic_18_name,항구 물류 창고 III,Harbor Warehouses III,caravan
+aug_aug_caravan_port_warehouses_silver_4_desc,[실버] 항구 물류 창고 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Harbor Warehouses.,caravan
+aug_aug_caravan_port_warehouses_silver_4_name,항구 물류 창고 I,Harbor Warehouses I,caravan
+aug_aug_caravan_silver_tongue_gold_9_desc,[골드] 은빛 협상술 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Silver Tongue.,caravan
+aug_aug_caravan_silver_tongue_gold_9_name,은빛 협상술 II,Silver Tongue II,caravan
+aug_aug_caravan_silver_tongue_mythic_23_desc,[신화] 은빛 협상술 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Silver Tongue.,caravan
+aug_aug_caravan_silver_tongue_mythic_23_name,은빛 협상술 IV,Silver Tongue IV,caravan
+aug_aug_caravan_silver_tongue_prismatic_16_desc,[프리즘] 은빛 협상술 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Silver Tongue.,caravan
+aug_aug_caravan_silver_tongue_prismatic_16_name,은빛 협상술 III,Silver Tongue III,caravan
+aug_aug_caravan_silver_tongue_silver_2_desc,[실버] 은빛 협상술 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Silver Tongue.,caravan
+aug_aug_caravan_silver_tongue_silver_2_name,은빛 협상술 I,Silver Tongue I,caravan
+aug_aug_caravan_swift_axles_gold_7_desc,[골드] 경량 강철 차축 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Lightweight Axles.,caravan
+aug_aug_caravan_swift_axles_gold_7_name,경량 강철 차축 II,Lightweight Axles II,caravan
+aug_aug_caravan_swift_axles_mythic_21_desc,[신화] 경량 강철 차축 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Lightweight Axles.,caravan
+aug_aug_caravan_swift_axles_mythic_21_name,경량 강철 차축 IV,Lightweight Axles IV,caravan
+aug_aug_caravan_swift_axles_prismatic_14_desc,[프리즘] 경량 강철 차축 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Lightweight Axles.,caravan
+aug_aug_caravan_swift_axles_prismatic_14_name,경량 강철 차축 III,Lightweight Axles III,caravan
+aug_aug_caravan_swift_axles_silver_0_desc,[실버] 경량 강철 차축 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Lightweight Axles.,caravan
+aug_aug_caravan_swift_axles_silver_0_name,경량 강철 차축 I,Lightweight Axles I,caravan
+aug_aug_free_clinic_desc,외부 진료 수익 대신 주민 만족도가 대폭 상승합니다.,Waives external clinic fees to greatly increase citizen satisfaction.,hospital
+aug_aug_free_clinic_name,무료 진료소,Free Clinic,hospital
+aug_aug_gods_anvil_desc,강화 실패 확률의 15%를 성공 확률로 직접 전환합니다.,Converts 15% of failure probability directly into enhancement success.,blacksmith
+aug_aug_gods_anvil_name,신의 모루,God's Anvil,blacksmith
+aug_aug_golden_anvil_desc,강화 성공 시 12% 확률로 강화된 장비를 복제합니다.,12% chance on enhancement success to duplicate the enhanced gear.,blacksmith
+aug_aug_golden_anvil_name,황금의 모루,Golden Anvil,blacksmith
+aug_aug_greedy_expedition_desc,전리품 획득량이 35% 증가하는 대신 전투 위험이 상승합니다.,+35% expedition loot yield in exchange for heightened enemy lethality.,adventurer
+aug_aug_greedy_expedition_name,탐욕의 원정대,Greedy Expedition,adventurer
+aug_aug_hospital_combat_medics_gold_10_desc,[골드] 군진 의무대 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Battlefield Medics.,hospital
+aug_aug_hospital_combat_medics_gold_10_name,군진 의무대 II,Battlefield Medics II,hospital
+aug_aug_hospital_combat_medics_prismatic_17_desc,[프리즘] 군진 의무대 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Battlefield Medics.,hospital
+aug_aug_hospital_combat_medics_prismatic_17_name,군진 의무대 III,Battlefield Medics III,hospital
+aug_aug_hospital_combat_medics_silver_3_desc,[실버] 군진 의무대 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Battlefield Medics.,hospital
+aug_aug_hospital_combat_medics_silver_3_name,군진 의무대 I,Battlefield Medics I,hospital
+aug_aug_hospital_herbal_stewardship_gold_8_desc,[골드] 약초 보존 관리 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Herbal Stewardship.,hospital
+aug_aug_hospital_herbal_stewardship_gold_8_name,약초 보존 관리 II,Herbal Stewardship II,hospital
+aug_aug_hospital_herbal_stewardship_mythic_22_desc,[신화] 약초 보존 관리 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Herbal Stewardship.,hospital
+aug_aug_hospital_herbal_stewardship_mythic_22_name,약초 보존 관리 IV,Herbal Stewardship IV,hospital
+aug_aug_hospital_herbal_stewardship_prismatic_15_desc,[프리즘] 약초 보존 관리 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Herbal Stewardship.,hospital
+aug_aug_hospital_herbal_stewardship_prismatic_15_name,약초 보존 관리 III,Herbal Stewardship III,hospital
+aug_aug_hospital_herbal_stewardship_silver_1_desc,[실버] 약초 보존 관리 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Herbal Stewardship.,hospital
+aug_aug_hospital_herbal_stewardship_silver_1_name,약초 보존 관리 I,Herbal Stewardship I,hospital
+aug_aug_hospital_medical_academy_gold_11_desc,[골드] 왕립 의학 아카데미 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Royal Medical Academy.,hospital
+aug_aug_hospital_medical_academy_gold_11_name,왕립 의학 아카데미 II,Royal Medical Academy II,hospital
+aug_aug_hospital_medical_academy_prismatic_18_desc,[프리즘] 왕립 의학 아카데미 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Royal Medical Academy.,hospital
+aug_aug_hospital_medical_academy_prismatic_18_name,왕립 의학 아카데미 III,Royal Medical Academy III,hospital
+aug_aug_hospital_medical_academy_silver_4_desc,[실버] 왕립 의학 아카데미 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Royal Medical Academy.,hospital
+aug_aug_hospital_medical_academy_silver_4_name,왕립 의학 아카데미 I,Royal Medical Academy I,hospital
+aug_aug_hospital_preventive_hygiene_gold_13_desc,[골드] 예방 위생 행정 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Preventive Hygiene.,hospital
+aug_aug_hospital_preventive_hygiene_gold_13_name,예방 위생 행정 II,Preventive Hygiene II,hospital
+aug_aug_hospital_preventive_hygiene_prismatic_20_desc,[프리즘] 예방 위생 행정 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Preventive Hygiene.,hospital
+aug_aug_hospital_preventive_hygiene_prismatic_20_name,예방 위생 행정 III,Preventive Hygiene III,hospital
+aug_aug_hospital_preventive_hygiene_silver_6_desc,[실버] 예방 위생 행정 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Preventive Hygiene.,hospital
+aug_aug_hospital_preventive_hygiene_silver_6_name,예방 위생 행정 I,Preventive Hygiene I,hospital
+aug_aug_hospital_rehab_regimen_gold_12_desc,[골드] 재활 단련 프로그램 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Rehab Conditioning.,hospital
+aug_aug_hospital_rehab_regimen_gold_12_name,재활 단련 프로그램 II,Rehab Conditioning II,hospital
+aug_aug_hospital_rehab_regimen_prismatic_19_desc,[프리즘] 재활 단련 프로그램 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Rehab Conditioning.,hospital
+aug_aug_hospital_rehab_regimen_prismatic_19_name,재활 단련 프로그램 III,Rehab Conditioning III,hospital
+aug_aug_hospital_rehab_regimen_silver_5_desc,[실버] 재활 단련 프로그램 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Rehab Conditioning.,hospital
+aug_aug_hospital_rehab_regimen_silver_5_name,재활 단련 프로그램 I,Rehab Conditioning I,hospital
+aug_aug_hospital_sanctuary_wards_gold_9_desc,[골드] 성소 치유 병동 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Sanctuary Wards.,hospital
+aug_aug_hospital_sanctuary_wards_gold_9_name,성소 치유 병동 II,Sanctuary Wards II,hospital
+aug_aug_hospital_sanctuary_wards_prismatic_16_desc,[프리즘] 성소 치유 병동 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Sanctuary Wards.,hospital
+aug_aug_hospital_sanctuary_wards_prismatic_16_name,성소 치유 병동 III,Sanctuary Wards III,hospital
+aug_aug_hospital_sanctuary_wards_silver_2_desc,[실버] 성소 치유 병동 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Sanctuary Wards.,hospital
+aug_aug_hospital_sanctuary_wards_silver_2_name,성소 치유 병동 I,Sanctuary Wards I,hospital
+aug_aug_hospital_triage_protocol_gold_7_desc,[골드] 신속 분류 체계 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Rapid Triage Protocol.,hospital
+aug_aug_hospital_triage_protocol_gold_7_name,신속 분류 체계 II,Rapid Triage Protocol II,hospital
+aug_aug_hospital_triage_protocol_mythic_21_desc,[신화] 신속 분류 체계 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Rapid Triage Protocol.,hospital
+aug_aug_hospital_triage_protocol_mythic_21_name,신속 분류 체계 IV,Rapid Triage Protocol IV,hospital
+aug_aug_hospital_triage_protocol_prismatic_14_desc,[프리즘] 신속 분류 체계 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Rapid Triage Protocol.,hospital
+aug_aug_hospital_triage_protocol_prismatic_14_name,신속 분류 체계 III,Rapid Triage Protocol III,hospital
+aug_aug_hospital_triage_protocol_silver_0_desc,[실버] 신속 분류 체계 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Rapid Triage Protocol.,hospital
+aug_aug_hospital_triage_protocol_silver_0_name,신속 분류 체계 I,Rapid Triage Protocol I,hospital
+aug_aug_kingdom_continental_pact_gold_12_desc,[골드] 대륙 번영 동맹 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Continental Prosperity Pact.,kingdom
+aug_aug_kingdom_continental_pact_gold_12_name,대륙 번영 동맹 II,Continental Prosperity Pact II,kingdom
+aug_aug_kingdom_continental_pact_prismatic_19_desc,[프리즘] 대륙 번영 동맹 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Continental Prosperity Pact.,kingdom
+aug_aug_kingdom_continental_pact_prismatic_19_name,대륙 번영 동맹 III,Continental Prosperity Pact III,kingdom
+aug_aug_kingdom_continental_pact_silver_5_desc,[실버] 대륙 번영 동맹 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Continental Prosperity Pact.,kingdom
+aug_aug_kingdom_continental_pact_silver_5_name,대륙 번영 동맹 I,Continental Prosperity Pact I,kingdom
+aug_aug_kingdom_crown_treasury_gold_10_desc,[골드] 왕실 중앙 국고 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Crown Central Treasury.,kingdom
+aug_aug_kingdom_crown_treasury_gold_10_name,왕실 중앙 국고 II,Crown Central Treasury II,kingdom
+aug_aug_kingdom_crown_treasury_mythic_24_desc,[신화] 왕실 중앙 국고 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Crown Central Treasury.,kingdom
+aug_aug_kingdom_crown_treasury_mythic_24_name,왕실 중앙 국고 IV,Crown Central Treasury IV,kingdom
+aug_aug_kingdom_crown_treasury_prismatic_17_desc,[프리즘] 왕실 중앙 국고 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Crown Central Treasury.,kingdom
+aug_aug_kingdom_crown_treasury_prismatic_17_name,왕실 중앙 국고 III,Crown Central Treasury III,kingdom
+aug_aug_kingdom_crown_treasury_silver_3_desc,[실버] 왕실 중앙 국고 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Crown Central Treasury.,kingdom
+aug_aug_kingdom_crown_treasury_silver_3_name,왕실 중앙 국고 I,Crown Central Treasury I,kingdom
+aug_aug_kingdom_eternal_dynasty_gold_13_desc,[골드] 영원한 왕조 행정 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Eternal Dynasty Bureau.,kingdom
+aug_aug_kingdom_eternal_dynasty_gold_13_name,영원한 왕조 행정 II,Eternal Dynasty Bureau II,kingdom
+aug_aug_kingdom_eternal_dynasty_prismatic_20_desc,[프리즘] 영원한 왕조 행정 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Eternal Dynasty Bureau.,kingdom
+aug_aug_kingdom_eternal_dynasty_prismatic_20_name,영원한 왕조 행정 III,Eternal Dynasty Bureau III,kingdom
+aug_aug_kingdom_eternal_dynasty_silver_6_desc,[실버] 영원한 왕조 행정 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Eternal Dynasty Bureau.,kingdom
+aug_aug_kingdom_eternal_dynasty_silver_6_name,영원한 왕조 행정 I,Eternal Dynasty Bureau I,kingdom
+aug_aug_kingdom_imperial_roads_gold_9_desc,[골드] 제국 포장 간선도로 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Imperial Paved Roads.,kingdom
+aug_aug_kingdom_imperial_roads_gold_9_name,제국 포장 간선도로 II,Imperial Paved Roads II,kingdom
+aug_aug_kingdom_imperial_roads_mythic_23_desc,[신화] 제국 포장 간선도로 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Imperial Paved Roads.,kingdom
+aug_aug_kingdom_imperial_roads_mythic_23_name,제국 포장 간선도로 IV,Imperial Paved Roads IV,kingdom
+aug_aug_kingdom_imperial_roads_prismatic_16_desc,[프리즘] 제국 포장 간선도로 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Imperial Paved Roads.,kingdom
+aug_aug_kingdom_imperial_roads_prismatic_16_name,제국 포장 간선도로 III,Imperial Paved Roads III,kingdom
+aug_aug_kingdom_imperial_roads_silver_2_desc,[실버] 제국 포장 간선도로 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Imperial Paved Roads.,kingdom
+aug_aug_kingdom_imperial_roads_silver_2_name,제국 포장 간선도로 I,Imperial Paved Roads I,kingdom
+aug_aug_kingdom_iron_legions_gold_7_desc,[골드] 강철 왕국 군단 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Steel Kingdom Legions.,kingdom
+aug_aug_kingdom_iron_legions_gold_7_name,강철 왕국 군단 II,Steel Kingdom Legions II,kingdom
+aug_aug_kingdom_iron_legions_mythic_21_desc,[신화] 강철 왕국 군단 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Steel Kingdom Legions.,kingdom
+aug_aug_kingdom_iron_legions_mythic_21_name,강철 왕국 군단 IV,Steel Kingdom Legions IV,kingdom
+aug_aug_kingdom_iron_legions_prismatic_14_desc,[프리즘] 강철 왕국 군단 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Steel Kingdom Legions.,kingdom
+aug_aug_kingdom_iron_legions_prismatic_14_name,강철 왕국 군단 III,Steel Kingdom Legions III,kingdom
+aug_aug_kingdom_iron_legions_silver_0_desc,[실버] 강철 왕국 군단 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Steel Kingdom Legions.,kingdom
+aug_aug_kingdom_iron_legions_silver_0_name,강철 왕국 군단 I,Steel Kingdom Legions I,kingdom
+aug_aug_kingdom_national_relic_vault_gold_11_desc,[골드] 국보 보관 전당 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via National Treasure Vault.,kingdom
+aug_aug_kingdom_national_relic_vault_gold_11_name,국보 보관 전당 II,National Treasure Vault II,kingdom
+aug_aug_kingdom_national_relic_vault_mythic_25_desc,[신화] 국보 보관 전당 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via National Treasure Vault.,kingdom
+aug_aug_kingdom_national_relic_vault_mythic_25_name,국보 보관 전당 IV,National Treasure Vault IV,kingdom
+aug_aug_kingdom_national_relic_vault_prismatic_18_desc,[프리즘] 국보 보관 전당 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via National Treasure Vault.,kingdom
+aug_aug_kingdom_national_relic_vault_prismatic_18_name,국보 보관 전당 III,National Treasure Vault III,kingdom
+aug_aug_kingdom_national_relic_vault_silver_4_desc,[실버] 국보 보관 전당 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via National Treasure Vault.,kingdom
+aug_aug_kingdom_national_relic_vault_silver_4_name,국보 보관 전당 I,National Treasure Vault I,kingdom
+aug_aug_kingdom_royal_academy_gold_8_desc,[골드] 왕립 학술원 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Royal Academy.,kingdom
+aug_aug_kingdom_royal_academy_gold_8_name,왕립 학술원 II,Royal Academy II,kingdom
+aug_aug_kingdom_royal_academy_mythic_22_desc,[신화] 왕립 학술원 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Royal Academy.,kingdom
+aug_aug_kingdom_royal_academy_mythic_22_name,왕립 학술원 IV,Royal Academy IV,kingdom
+aug_aug_kingdom_royal_academy_prismatic_15_desc,[프리즘] 왕립 학술원 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Royal Academy.,kingdom
+aug_aug_kingdom_royal_academy_prismatic_15_name,왕립 학술원 III,Royal Academy III,kingdom
+aug_aug_kingdom_royal_academy_silver_1_desc,[실버] 왕립 학술원 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Royal Academy.,kingdom
+aug_aug_kingdom_royal_academy_silver_1_name,왕립 학술원 I,Royal Academy I,kingdom
+aug_aug_lone_wolf_desc,단독 탐험 시 모험가의 모든 전투 능력이 55% 증폭됩니다.,Solo expeditions boost the adventurer's combat power by +55%.,adventurer
+aug_aug_lone_wolf_name,외로운 늑대,Lone Wolf,adventurer
+aug_aug_mass_production_desc,장비 제작 시 25% 추가 생산 확률이 발동합니다.,+25% chance to produce extra equipment on every craft.,blacksmith
+aug_aug_mass_production_name,대량 생산,Mass Production,blacksmith
+aug_aug_midas_hammer_desc,강화된 장비의 판매 가격이 35% 추가 상승합니다.,Enhanced equipment sells for +35% bonus gold.,blacksmith
+aug_aug_midas_hammer_name,미다스의 망치,Midas Hammer,blacksmith
+aug_aug_miracle_touch_desc,진료 중인 환자가 일정 확률로 즉시 완치됩니다.,Hospitalized patients have a chance to recover instantaneously.,hospital
+aug_aug_miracle_touch_name,기적의 손길,Miracle Touch,hospital
+aug_aug_royal_charter_desc,모든 산업 효율과 국가 위신이 함께 도약합니다.,Elevates all realm industries and national prestige simultaneously.,kingdom
+aug_aug_royal_charter_name,강철 왕실 칙허장,Steel Royal Charter,kingdom
+aug_aug_silk_monopoly_desc,대륙 무역로의 마진과 해외 지점 수익이 크게 증가합니다.,Significantly boosts continental trade margins and overseas branches.,caravan
+aug_aug_silk_monopoly_name,비단길 독점권,Silk Road Monopoly,caravan
+aug_aug_territory_artisan_quarters_gold_12_desc,[골드] 장인 공방 지구 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Artisan Quarters.,territory
+aug_aug_territory_artisan_quarters_gold_12_name,장인 공방 지구 II,Artisan Quarters II,territory
+aug_aug_territory_artisan_quarters_mythic_26_desc,[신화] 장인 공방 지구 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Artisan Quarters.,territory
+aug_aug_territory_artisan_quarters_mythic_26_name,장인 공방 지구 IV,Artisan Quarters IV,territory
+aug_aug_territory_artisan_quarters_prismatic_19_desc,[프리즘] 장인 공방 지구 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Artisan Quarters.,territory
+aug_aug_territory_artisan_quarters_prismatic_19_name,장인 공방 지구 III,Artisan Quarters III,territory
+aug_aug_territory_artisan_quarters_silver_5_desc,[실버] 장인 공방 지구 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Artisan Quarters.,territory
+aug_aug_territory_artisan_quarters_silver_5_name,장인 공방 지구 I,Artisan Quarters I,territory
+aug_aug_territory_civic_festivals_gold_10_desc,[골드] 정기 마을 축제 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Civic Festivals.,territory
+aug_aug_territory_civic_festivals_gold_10_name,정기 마을 축제 II,Civic Festivals II,territory
+aug_aug_territory_civic_festivals_mythic_24_desc,[신화] 정기 마을 축제 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Civic Festivals.,territory
+aug_aug_territory_civic_festivals_mythic_24_name,정기 마을 축제 IV,Civic Festivals IV,territory
+aug_aug_territory_civic_festivals_prismatic_17_desc,[프리즘] 정기 마을 축제 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Civic Festivals.,territory
+aug_aug_territory_civic_festivals_prismatic_17_name,정기 마을 축제 III,Civic Festivals III,territory
+aug_aug_territory_civic_festivals_silver_3_desc,[실버] 정기 마을 축제 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Civic Festivals.,territory
+aug_aug_territory_civic_festivals_silver_3_name,정기 마을 축제 I,Civic Festivals I,territory
+aug_aug_territory_deep_shaft_mining_gold_9_desc,[골드] 심부 갱도 채굴 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Deep-Shaft Mining.,territory
+aug_aug_territory_deep_shaft_mining_gold_9_name,심부 갱도 채굴 II,Deep-Shaft Mining II,territory
+aug_aug_territory_deep_shaft_mining_mythic_23_desc,[신화] 심부 갱도 채굴 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Deep-Shaft Mining.,territory
+aug_aug_territory_deep_shaft_mining_mythic_23_name,심부 갱도 채굴 IV,Deep-Shaft Mining IV,territory
+aug_aug_territory_deep_shaft_mining_prismatic_16_desc,[프리즘] 심부 갱도 채굴 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Deep-Shaft Mining.,territory
+aug_aug_territory_deep_shaft_mining_prismatic_16_name,심부 갱도 채굴 III,Deep-Shaft Mining III,territory
+aug_aug_territory_deep_shaft_mining_silver_2_desc,[실버] 심부 갱도 채굴 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Deep-Shaft Mining.,territory
+aug_aug_territory_deep_shaft_mining_silver_2_name,심부 갱도 채굴 I,Deep-Shaft Mining I,territory
+aug_aug_territory_granary_surplus_gold_7_desc,[골드] 곡창 비축 체계 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Granary Surplus.,territory
+aug_aug_territory_granary_surplus_gold_7_name,곡창 비축 체계 II,Granary Surplus II,territory
+aug_aug_territory_granary_surplus_mythic_21_desc,[신화] 곡창 비축 체계 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Granary Surplus.,territory
+aug_aug_territory_granary_surplus_mythic_21_name,곡창 비축 체계 IV,Granary Surplus IV,territory
+aug_aug_territory_granary_surplus_prismatic_14_desc,[프리즘] 곡창 비축 체계 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Granary Surplus.,territory
+aug_aug_territory_granary_surplus_prismatic_14_name,곡창 비축 체계 III,Granary Surplus III,territory
+aug_aug_territory_granary_surplus_silver_0_desc,[실버] 곡창 비축 체계 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Granary Surplus.,territory
+aug_aug_territory_granary_surplus_silver_0_name,곡창 비축 체계 I,Granary Surplus I,territory
+aug_aug_territory_masonry_guild_gold_8_desc,[골드] 석공 길드 직영 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Masonry Guild Charter.,territory
+aug_aug_territory_masonry_guild_gold_8_name,석공 길드 직영 II,Masonry Guild Charter II,territory
+aug_aug_territory_masonry_guild_mythic_22_desc,[신화] 석공 길드 직영 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Masonry Guild Charter.,territory
+aug_aug_territory_masonry_guild_mythic_22_name,석공 길드 직영 IV,Masonry Guild Charter IV,territory
+aug_aug_territory_masonry_guild_prismatic_15_desc,[프리즘] 석공 길드 직영 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Masonry Guild Charter.,territory
+aug_aug_territory_masonry_guild_prismatic_15_name,석공 길드 직영 III,Masonry Guild Charter III,territory
+aug_aug_territory_masonry_guild_silver_1_desc,[실버] 석공 길드 직영 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Masonry Guild Charter.,territory
+aug_aug_territory_masonry_guild_silver_1_name,석공 길드 직영 I,Masonry Guild Charter I,territory
+aug_aug_territory_night_shift_guilds_gold_13_desc,[골드] 야간 교대 길드 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Night-Shift Guilds.,territory
+aug_aug_territory_night_shift_guilds_gold_13_name,야간 교대 길드 II,Night-Shift Guilds II,territory
+aug_aug_territory_night_shift_guilds_prismatic_20_desc,[프리즘] 야간 교대 길드 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Night-Shift Guilds.,territory
+aug_aug_territory_night_shift_guilds_prismatic_20_name,야간 교대 길드 III,Night-Shift Guilds III,territory
+aug_aug_territory_night_shift_guilds_silver_6_desc,[실버] 야간 교대 길드 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Night-Shift Guilds.,territory
+aug_aug_territory_night_shift_guilds_silver_6_name,야간 교대 길드 I,Night-Shift Guilds I,territory
+aug_aug_territory_watchtower_network_gold_11_desc,[골드] 망루 감시망 효과로 핵심 분야 효율을 강화합니다.,[Gold] Enhances domain efficiency via Watchtower Network.,territory
+aug_aug_territory_watchtower_network_gold_11_name,망루 감시망 II,Watchtower Network II,territory
+aug_aug_territory_watchtower_network_mythic_25_desc,[신화] 망루 감시망 효과로 핵심 분야 효율을 강화합니다.,[Mythic] Enhances domain efficiency via Watchtower Network.,territory
+aug_aug_territory_watchtower_network_mythic_25_name,망루 감시망 IV,Watchtower Network IV,territory
+aug_aug_territory_watchtower_network_prismatic_18_desc,[프리즘] 망루 감시망 효과로 핵심 분야 효율을 강화합니다.,[Prismatic] Enhances domain efficiency via Watchtower Network.,territory
+aug_aug_territory_watchtower_network_prismatic_18_name,망루 감시망 III,Watchtower Network III,territory
+aug_aug_territory_watchtower_network_silver_4_desc,[실버] 망루 감시망 효과로 핵심 분야 효율을 강화합니다.,[Silver] Enhances domain efficiency via Watchtower Network.,territory
+aug_aug_territory_watchtower_network_silver_4_name,망루 감시망 I,Watchtower Network I,territory
+aug_aug_unyielding_expedition_desc,치명적인 골절·저주를 방지하고 부상 확률을 대폭 낮춥니다.,Prevents severe fractures/curses and slashes injury chance.,adventurer
+aug_aug_unyielding_expedition_name,불굴의 원정대,Unyielding Expedition,adventurer
+aug_aug_we_are_family_desc,오랫동안 함께 탐험한 파티의 유대 전투 보너스가 2.6배 상승합니다.,Long-standing party bond combat bonuses are multiplied by 2.6x.,adventurer
+aug_aug_we_are_family_name,우리는 가족,We Are Family,adventurer
+syn_syn_alchemical_rebirth_name,연금술의 기적,Alchemical Rebirth,synergy
+syn_syn_alchemist_caravan_name,연금 무역 상단,Alchemist Caravan,synergy
+syn_syn_bonded_vanguard_name,불멸의 형제단,Immortal Brotherhood,synergy
+syn_syn_bountiful_realm_name,풍요로운 강철 왕국,Bountiful Steel Realm,synergy
+syn_syn_chrono_kingdom_name,영원한 왕국의 축복,Blessing of the Eternal Realm,synergy
+syn_syn_divine_forge_name,신화의 대장간,Divine Forge,synergy
+syn_syn_endless_arsenal_name,무한 병기창,Endless Arsenal,synergy
+syn_syn_family_sanctuary_name,동료애의 안식처,Sanctuary of Kinship,synergy
+syn_syn_field_hospital_corps_name,원정 의무 군단,Expedition Medical Corps,synergy
+syn_syn_forge_vanguard_name,무장 원정단,Armored Expedition,synergy
+syn_syn_golden_caravan_name,황금 모루 상단,Golden Anvil Caravan,synergy
+syn_syn_golden_silk_fleet_name,황금 비단 대선단,Golden Silk Armada,synergy
+syn_syn_greedy_smith_name,탐욕의 대장간,Forge of Greed,synergy
+syn_syn_imperial_mint_name,제국 조폐국,Imperial Mint,synergy
+syn_syn_iron_sovereignty_name,강철의 주권,Sovereignty of Steel,synergy
+syn_syn_lone_artisan_name,고독한 대장장이,Solitary Master Smith,synergy
+syn_syn_midas_empire_name,황금 제련소,Golden Foundry,synergy
+syn_syn_mythic_foundry_name,초월 신화 제련단,Transcendent Mythic Foundry,synergy
+syn_syn_philosopher_forge_name,현자의 연금 화로,Philosopher's Forge,synergy
+syn_syn_royal_expedition_name,왕실 칙명 원정대,Royal Charter Expedition,synergy
+syn_syn_saint_sanctuary_name,성녀의 대성당 병원,Saint's Cathedral Hospital,synergy
+syn_syn_solo_legend_name,고독한 전설,Solitary Legend,synergy
+syn_syn_tenacious_healer_name,불굴의 치유사,Unyielding Healer,synergy
+syn_syn_war_economy_name,전시 호황 경제,Wartime Prosperity,synergy

@@ -1,0 +1,2582 @@
+[
+  {
+    "id": "res_forge_01",
+    "name_key": "res_res_forge_01_name",
+    "desc_key": "res_res_forge_01_desc",
+    "name_ko": "대장간 야금술 1단계",
+    "name_en": "Forge Metallurgy Tier 1",
+    "branch": "forge",
+    "tier": 1,
+    "prerequisites": [],
+    "cost": {
+      "gold": 180,
+      "research_points": 3
+    },
+    "duration_sec": 15.0,
+    "effects": [
+      {
+        "stat": "craft_quality_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_02",
+    "name_key": "res_res_forge_02_name",
+    "desc_key": "res_res_forge_02_desc",
+    "name_ko": "대장간 야금술 2단계",
+    "name_en": "Forge Metallurgy Tier 2",
+    "branch": "forge",
+    "tier": 2,
+    "prerequisites": [
+      "res_forge_01"
+    ],
+    "cost": {
+      "gold": 261,
+      "research_points": 6
+    },
+    "duration_sec": 20.0,
+    "effects": [
+      {
+        "stat": "enhance_success_pp",
+        "value": 0.008
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_03",
+    "name_key": "res_res_forge_03_name",
+    "desc_key": "res_res_forge_03_desc",
+    "name_ko": "대장간 야금술 3단계",
+    "name_en": "Forge Metallurgy Tier 3",
+    "branch": "forge",
+    "tier": 3,
+    "prerequisites": [
+      "res_forge_02"
+    ],
+    "cost": {
+      "gold": 378,
+      "research_points": 9
+    },
+    "duration_sec": 25.0,
+    "effects": [
+      {
+        "stat": "craft_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_04",
+    "name_key": "res_res_forge_04_name",
+    "desc_key": "res_res_forge_04_desc",
+    "name_ko": "대장간 야금술 4단계",
+    "name_en": "Forge Metallurgy Tier 4",
+    "branch": "forge",
+    "tier": 4,
+    "prerequisites": [
+      "res_forge_03"
+    ],
+    "cost": {
+      "gold": 548,
+      "research_points": 12
+    },
+    "duration_sec": 30.0,
+    "effects": [
+      {
+        "stat": "enhance_mat_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_05",
+    "name_key": "res_res_forge_05_name",
+    "desc_key": "res_res_forge_05_desc",
+    "name_ko": "대장간 야금술 5단계",
+    "name_en": "Forge Metallurgy Tier 5",
+    "branch": "forge",
+    "tier": 5,
+    "prerequisites": [
+      "res_forge_04"
+    ],
+    "cost": {
+      "gold": 795,
+      "research_points": 15
+    },
+    "duration_sec": 35.0,
+    "effects": [
+      {
+        "stat": "craft_quality_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_06",
+    "name_key": "res_res_forge_06_name",
+    "desc_key": "res_res_forge_06_desc",
+    "name_ko": "대장간 야금술 6단계",
+    "name_en": "Forge Metallurgy Tier 6",
+    "branch": "forge",
+    "tier": 6,
+    "prerequisites": [
+      "res_forge_05"
+    ],
+    "cost": {
+      "gold": 1153,
+      "research_points": 18
+    },
+    "duration_sec": 40.0,
+    "effects": [
+      {
+        "stat": "enhance_success_pp",
+        "value": 0.008
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_07",
+    "name_key": "res_res_forge_07_name",
+    "desc_key": "res_res_forge_07_desc",
+    "name_ko": "대장간 야금술 7단계",
+    "name_en": "Forge Metallurgy Tier 7",
+    "branch": "forge",
+    "tier": 7,
+    "prerequisites": [
+      "res_forge_06"
+    ],
+    "cost": {
+      "gold": 1672,
+      "research_points": 21
+    },
+    "duration_sec": 45.0,
+    "effects": [
+      {
+        "stat": "craft_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_08",
+    "name_key": "res_res_forge_08_name",
+    "desc_key": "res_res_forge_08_desc",
+    "name_ko": "대장간 야금술 8단계",
+    "name_en": "Forge Metallurgy Tier 8",
+    "branch": "forge",
+    "tier": 8,
+    "prerequisites": [
+      "res_forge_07"
+    ],
+    "cost": {
+      "gold": 2425,
+      "research_points": 24
+    },
+    "duration_sec": 50.0,
+    "effects": [
+      {
+        "stat": "enhance_mat_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_09",
+    "name_key": "res_res_forge_09_name",
+    "desc_key": "res_res_forge_09_desc",
+    "name_ko": "대장간 야금술 9단계",
+    "name_en": "Forge Metallurgy Tier 9",
+    "branch": "forge",
+    "tier": 9,
+    "prerequisites": [
+      "res_forge_08"
+    ],
+    "cost": {
+      "gold": 3517,
+      "research_points": 27
+    },
+    "duration_sec": 55.0,
+    "effects": [
+      {
+        "stat": "craft_quality_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_10",
+    "name_key": "res_res_forge_10_name",
+    "desc_key": "res_res_forge_10_desc",
+    "name_ko": "대장간 야금술 10단계",
+    "name_en": "Forge Metallurgy Tier 10",
+    "branch": "forge",
+    "tier": 10,
+    "prerequisites": [
+      "res_forge_09"
+    ],
+    "cost": {
+      "gold": 5100,
+      "research_points": 30
+    },
+    "duration_sec": 60.0,
+    "effects": [
+      {
+        "stat": "enhance_success_pp",
+        "value": 0.008
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_11",
+    "name_key": "res_res_forge_11_name",
+    "desc_key": "res_res_forge_11_desc",
+    "name_ko": "대장간 야금술 11단계",
+    "name_en": "Forge Metallurgy Tier 11",
+    "branch": "forge",
+    "tier": 11,
+    "prerequisites": [
+      "res_forge_10"
+    ],
+    "cost": {
+      "gold": 7395,
+      "research_points": 33
+    },
+    "duration_sec": 65.0,
+    "effects": [
+      {
+        "stat": "craft_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_12",
+    "name_key": "res_res_forge_12_name",
+    "desc_key": "res_res_forge_12_desc",
+    "name_ko": "대장간 야금술 12단계",
+    "name_en": "Forge Metallurgy Tier 12",
+    "branch": "forge",
+    "tier": 12,
+    "prerequisites": [
+      "res_forge_11"
+    ],
+    "cost": {
+      "gold": 10723,
+      "research_points": 36
+    },
+    "duration_sec": 70.0,
+    "effects": [
+      {
+        "stat": "enhance_mat_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_13",
+    "name_key": "res_res_forge_13_name",
+    "desc_key": "res_res_forge_13_desc",
+    "name_ko": "대장간 야금술 13단계",
+    "name_en": "Forge Metallurgy Tier 13",
+    "branch": "forge",
+    "tier": 13,
+    "prerequisites": [
+      "res_forge_12"
+    ],
+    "cost": {
+      "gold": 15548,
+      "research_points": 39
+    },
+    "duration_sec": 75.0,
+    "effects": [
+      {
+        "stat": "craft_quality_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_14",
+    "name_key": "res_res_forge_14_name",
+    "desc_key": "res_res_forge_14_desc",
+    "name_ko": "대장간 야금술 14단계",
+    "name_en": "Forge Metallurgy Tier 14",
+    "branch": "forge",
+    "tier": 14,
+    "prerequisites": [
+      "res_forge_13"
+    ],
+    "cost": {
+      "gold": 22545,
+      "research_points": 42
+    },
+    "duration_sec": 80.0,
+    "effects": [
+      {
+        "stat": "enhance_success_pp",
+        "value": 0.008
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_15",
+    "name_key": "res_res_forge_15_name",
+    "desc_key": "res_res_forge_15_desc",
+    "name_ko": "대장간 야금술 15단계",
+    "name_en": "Forge Metallurgy Tier 15",
+    "branch": "forge",
+    "tier": 15,
+    "prerequisites": [
+      "res_forge_14"
+    ],
+    "cost": {
+      "gold": 32690,
+      "research_points": 45
+    },
+    "duration_sec": 85.0,
+    "effects": [
+      {
+        "stat": "craft_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_16",
+    "name_key": "res_res_forge_16_name",
+    "desc_key": "res_res_forge_16_desc",
+    "name_ko": "대장간 야금술 16단계",
+    "name_en": "Forge Metallurgy Tier 16",
+    "branch": "forge",
+    "tier": 16,
+    "prerequisites": [
+      "res_forge_15"
+    ],
+    "cost": {
+      "gold": 47401,
+      "research_points": 48
+    },
+    "duration_sec": 90.0,
+    "effects": [
+      {
+        "stat": "enhance_mat_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_17",
+    "name_key": "res_res_forge_17_name",
+    "desc_key": "res_res_forge_17_desc",
+    "name_ko": "대장간 야금술 17단계",
+    "name_en": "Forge Metallurgy Tier 17",
+    "branch": "forge",
+    "tier": 17,
+    "prerequisites": [
+      "res_forge_16"
+    ],
+    "cost": {
+      "gold": 68732,
+      "research_points": 51
+    },
+    "duration_sec": 95.0,
+    "effects": [
+      {
+        "stat": "craft_quality_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_forge_18",
+    "name_key": "res_res_forge_18_name",
+    "desc_key": "res_res_forge_18_desc",
+    "name_ko": "대장간 야금술 18단계",
+    "name_en": "Forge Metallurgy Tier 18",
+    "branch": "forge",
+    "tier": 18,
+    "prerequisites": [
+      "res_forge_17"
+    ],
+    "cost": {
+      "gold": 99661,
+      "research_points": 54
+    },
+    "duration_sec": 100.0,
+    "effects": [
+      {
+        "stat": "enhance_success_pp",
+        "value": 0.008
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_forge.png"
+  },
+  {
+    "id": "res_guild_01",
+    "name_key": "res_res_guild_01_name",
+    "desc_key": "res_res_guild_01_desc",
+    "name_ko": "모험가 전술학 1단계",
+    "name_en": "Guild Tactics Tier 1",
+    "branch": "guild",
+    "tier": 1,
+    "prerequisites": [],
+    "cost": {
+      "gold": 180,
+      "research_points": 3
+    },
+    "duration_sec": 15.0,
+    "effects": [
+      {
+        "stat": "combat_atk_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_02",
+    "name_key": "res_res_guild_02_name",
+    "desc_key": "res_res_guild_02_desc",
+    "name_ko": "모험가 전술학 2단계",
+    "name_en": "Guild Tactics Tier 2",
+    "branch": "guild",
+    "tier": 2,
+    "prerequisites": [
+      "res_guild_01"
+    ],
+    "cost": {
+      "gold": 261,
+      "research_points": 6
+    },
+    "duration_sec": 20.0,
+    "effects": [
+      {
+        "stat": "combat_def_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_03",
+    "name_key": "res_res_guild_03_name",
+    "desc_key": "res_res_guild_03_desc",
+    "name_ko": "모험가 전술학 3단계",
+    "name_en": "Guild Tactics Tier 3",
+    "branch": "guild",
+    "tier": 3,
+    "prerequisites": [
+      "res_guild_02"
+    ],
+    "cost": {
+      "gold": 378,
+      "research_points": 9
+    },
+    "duration_sec": 25.0,
+    "effects": [
+      {
+        "stat": "adv_xp_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_04",
+    "name_key": "res_res_guild_04_name",
+    "desc_key": "res_res_guild_04_desc",
+    "name_ko": "모험가 전술학 4단계",
+    "name_en": "Guild Tactics Tier 4",
+    "branch": "guild",
+    "tier": 4,
+    "prerequisites": [
+      "res_guild_03"
+    ],
+    "cost": {
+      "gold": 548,
+      "research_points": 12
+    },
+    "duration_sec": 30.0,
+    "effects": [
+      {
+        "stat": "loot_yield_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_05",
+    "name_key": "res_res_guild_05_name",
+    "desc_key": "res_res_guild_05_desc",
+    "name_ko": "모험가 전술학 5단계",
+    "name_en": "Guild Tactics Tier 5",
+    "branch": "guild",
+    "tier": 5,
+    "prerequisites": [
+      "res_guild_04"
+    ],
+    "cost": {
+      "gold": 795,
+      "research_points": 15
+    },
+    "duration_sec": 35.0,
+    "effects": [
+      {
+        "stat": "combat_atk_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_06",
+    "name_key": "res_res_guild_06_name",
+    "desc_key": "res_res_guild_06_desc",
+    "name_ko": "모험가 전술학 6단계",
+    "name_en": "Guild Tactics Tier 6",
+    "branch": "guild",
+    "tier": 6,
+    "prerequisites": [
+      "res_guild_05"
+    ],
+    "cost": {
+      "gold": 1153,
+      "research_points": 18
+    },
+    "duration_sec": 40.0,
+    "effects": [
+      {
+        "stat": "combat_def_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_07",
+    "name_key": "res_res_guild_07_name",
+    "desc_key": "res_res_guild_07_desc",
+    "name_ko": "모험가 전술학 7단계",
+    "name_en": "Guild Tactics Tier 7",
+    "branch": "guild",
+    "tier": 7,
+    "prerequisites": [
+      "res_guild_06"
+    ],
+    "cost": {
+      "gold": 1672,
+      "research_points": 21
+    },
+    "duration_sec": 45.0,
+    "effects": [
+      {
+        "stat": "adv_xp_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_08",
+    "name_key": "res_res_guild_08_name",
+    "desc_key": "res_res_guild_08_desc",
+    "name_ko": "모험가 전술학 8단계",
+    "name_en": "Guild Tactics Tier 8",
+    "branch": "guild",
+    "tier": 8,
+    "prerequisites": [
+      "res_guild_07"
+    ],
+    "cost": {
+      "gold": 2425,
+      "research_points": 24
+    },
+    "duration_sec": 50.0,
+    "effects": [
+      {
+        "stat": "loot_yield_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_09",
+    "name_key": "res_res_guild_09_name",
+    "desc_key": "res_res_guild_09_desc",
+    "name_ko": "모험가 전술학 9단계",
+    "name_en": "Guild Tactics Tier 9",
+    "branch": "guild",
+    "tier": 9,
+    "prerequisites": [
+      "res_guild_08"
+    ],
+    "cost": {
+      "gold": 3517,
+      "research_points": 27
+    },
+    "duration_sec": 55.0,
+    "effects": [
+      {
+        "stat": "combat_atk_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_10",
+    "name_key": "res_res_guild_10_name",
+    "desc_key": "res_res_guild_10_desc",
+    "name_ko": "모험가 전술학 10단계",
+    "name_en": "Guild Tactics Tier 10",
+    "branch": "guild",
+    "tier": 10,
+    "prerequisites": [
+      "res_guild_09"
+    ],
+    "cost": {
+      "gold": 5100,
+      "research_points": 30
+    },
+    "duration_sec": 60.0,
+    "effects": [
+      {
+        "stat": "combat_def_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_11",
+    "name_key": "res_res_guild_11_name",
+    "desc_key": "res_res_guild_11_desc",
+    "name_ko": "모험가 전술학 11단계",
+    "name_en": "Guild Tactics Tier 11",
+    "branch": "guild",
+    "tier": 11,
+    "prerequisites": [
+      "res_guild_10"
+    ],
+    "cost": {
+      "gold": 7395,
+      "research_points": 33
+    },
+    "duration_sec": 65.0,
+    "effects": [
+      {
+        "stat": "adv_xp_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_12",
+    "name_key": "res_res_guild_12_name",
+    "desc_key": "res_res_guild_12_desc",
+    "name_ko": "모험가 전술학 12단계",
+    "name_en": "Guild Tactics Tier 12",
+    "branch": "guild",
+    "tier": 12,
+    "prerequisites": [
+      "res_guild_11"
+    ],
+    "cost": {
+      "gold": 10723,
+      "research_points": 36
+    },
+    "duration_sec": 70.0,
+    "effects": [
+      {
+        "stat": "loot_yield_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_13",
+    "name_key": "res_res_guild_13_name",
+    "desc_key": "res_res_guild_13_desc",
+    "name_ko": "모험가 전술학 13단계",
+    "name_en": "Guild Tactics Tier 13",
+    "branch": "guild",
+    "tier": 13,
+    "prerequisites": [
+      "res_guild_12"
+    ],
+    "cost": {
+      "gold": 15548,
+      "research_points": 39
+    },
+    "duration_sec": 75.0,
+    "effects": [
+      {
+        "stat": "combat_atk_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_14",
+    "name_key": "res_res_guild_14_name",
+    "desc_key": "res_res_guild_14_desc",
+    "name_ko": "모험가 전술학 14단계",
+    "name_en": "Guild Tactics Tier 14",
+    "branch": "guild",
+    "tier": 14,
+    "prerequisites": [
+      "res_guild_13"
+    ],
+    "cost": {
+      "gold": 22545,
+      "research_points": 42
+    },
+    "duration_sec": 80.0,
+    "effects": [
+      {
+        "stat": "combat_def_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_15",
+    "name_key": "res_res_guild_15_name",
+    "desc_key": "res_res_guild_15_desc",
+    "name_ko": "모험가 전술학 15단계",
+    "name_en": "Guild Tactics Tier 15",
+    "branch": "guild",
+    "tier": 15,
+    "prerequisites": [
+      "res_guild_14"
+    ],
+    "cost": {
+      "gold": 32690,
+      "research_points": 45
+    },
+    "duration_sec": 85.0,
+    "effects": [
+      {
+        "stat": "adv_xp_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_16",
+    "name_key": "res_res_guild_16_name",
+    "desc_key": "res_res_guild_16_desc",
+    "name_ko": "모험가 전술학 16단계",
+    "name_en": "Guild Tactics Tier 16",
+    "branch": "guild",
+    "tier": 16,
+    "prerequisites": [
+      "res_guild_15"
+    ],
+    "cost": {
+      "gold": 47401,
+      "research_points": 48
+    },
+    "duration_sec": 90.0,
+    "effects": [
+      {
+        "stat": "loot_yield_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_17",
+    "name_key": "res_res_guild_17_name",
+    "desc_key": "res_res_guild_17_desc",
+    "name_ko": "모험가 전술학 17단계",
+    "name_en": "Guild Tactics Tier 17",
+    "branch": "guild",
+    "tier": 17,
+    "prerequisites": [
+      "res_guild_16"
+    ],
+    "cost": {
+      "gold": 68732,
+      "research_points": 51
+    },
+    "duration_sec": 95.0,
+    "effects": [
+      {
+        "stat": "combat_atk_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_guild_18",
+    "name_key": "res_res_guild_18_name",
+    "desc_key": "res_res_guild_18_desc",
+    "name_ko": "모험가 전술학 18단계",
+    "name_en": "Guild Tactics Tier 18",
+    "branch": "guild",
+    "tier": 18,
+    "prerequisites": [
+      "res_guild_17"
+    ],
+    "cost": {
+      "gold": 99661,
+      "research_points": 54
+    },
+    "duration_sec": 100.0,
+    "effects": [
+      {
+        "stat": "combat_def_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_guild.png"
+  },
+  {
+    "id": "res_trade_01",
+    "name_key": "res_res_trade_01_name",
+    "desc_key": "res_res_trade_01_desc",
+    "name_ko": "대륙 상업학 1단계",
+    "name_en": "Continental Commerce Tier 1",
+    "branch": "trade",
+    "tier": 1,
+    "prerequisites": [],
+    "cost": {
+      "gold": 180,
+      "research_points": 3
+    },
+    "duration_sec": 15.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_02",
+    "name_key": "res_res_trade_02_name",
+    "desc_key": "res_res_trade_02_desc",
+    "name_ko": "대륙 상업학 2단계",
+    "name_en": "Continental Commerce Tier 2",
+    "branch": "trade",
+    "tier": 2,
+    "prerequisites": [
+      "res_trade_01"
+    ],
+    "cost": {
+      "gold": 261,
+      "research_points": 6
+    },
+    "duration_sec": 20.0,
+    "effects": [
+      {
+        "stat": "caravan_capacity_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_03",
+    "name_key": "res_res_trade_03_name",
+    "desc_key": "res_res_trade_03_desc",
+    "name_ko": "대륙 상업학 3단계",
+    "name_en": "Continental Commerce Tier 3",
+    "branch": "trade",
+    "tier": 3,
+    "prerequisites": [
+      "res_trade_02"
+    ],
+    "cost": {
+      "gold": 378,
+      "research_points": 9
+    },
+    "duration_sec": 25.0,
+    "effects": [
+      {
+        "stat": "caravan_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_04",
+    "name_key": "res_res_trade_04_name",
+    "desc_key": "res_res_trade_04_desc",
+    "name_ko": "대륙 상업학 4단계",
+    "name_en": "Continental Commerce Tier 4",
+    "branch": "trade",
+    "tier": 4,
+    "prerequisites": [
+      "res_trade_03"
+    ],
+    "cost": {
+      "gold": 548,
+      "research_points": 12
+    },
+    "duration_sec": 30.0,
+    "effects": [
+      {
+        "stat": "sell_price_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_05",
+    "name_key": "res_res_trade_05_name",
+    "desc_key": "res_res_trade_05_desc",
+    "name_ko": "대륙 상업학 5단계",
+    "name_en": "Continental Commerce Tier 5",
+    "branch": "trade",
+    "tier": 5,
+    "prerequisites": [
+      "res_trade_04"
+    ],
+    "cost": {
+      "gold": 795,
+      "research_points": 15
+    },
+    "duration_sec": 35.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_06",
+    "name_key": "res_res_trade_06_name",
+    "desc_key": "res_res_trade_06_desc",
+    "name_ko": "대륙 상업학 6단계",
+    "name_en": "Continental Commerce Tier 6",
+    "branch": "trade",
+    "tier": 6,
+    "prerequisites": [
+      "res_trade_05"
+    ],
+    "cost": {
+      "gold": 1153,
+      "research_points": 18
+    },
+    "duration_sec": 40.0,
+    "effects": [
+      {
+        "stat": "caravan_capacity_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_07",
+    "name_key": "res_res_trade_07_name",
+    "desc_key": "res_res_trade_07_desc",
+    "name_ko": "대륙 상업학 7단계",
+    "name_en": "Continental Commerce Tier 7",
+    "branch": "trade",
+    "tier": 7,
+    "prerequisites": [
+      "res_trade_06"
+    ],
+    "cost": {
+      "gold": 1672,
+      "research_points": 21
+    },
+    "duration_sec": 45.0,
+    "effects": [
+      {
+        "stat": "caravan_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_08",
+    "name_key": "res_res_trade_08_name",
+    "desc_key": "res_res_trade_08_desc",
+    "name_ko": "대륙 상업학 8단계",
+    "name_en": "Continental Commerce Tier 8",
+    "branch": "trade",
+    "tier": 8,
+    "prerequisites": [
+      "res_trade_07"
+    ],
+    "cost": {
+      "gold": 2425,
+      "research_points": 24
+    },
+    "duration_sec": 50.0,
+    "effects": [
+      {
+        "stat": "sell_price_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_09",
+    "name_key": "res_res_trade_09_name",
+    "desc_key": "res_res_trade_09_desc",
+    "name_ko": "대륙 상업학 9단계",
+    "name_en": "Continental Commerce Tier 9",
+    "branch": "trade",
+    "tier": 9,
+    "prerequisites": [
+      "res_trade_08"
+    ],
+    "cost": {
+      "gold": 3517,
+      "research_points": 27
+    },
+    "duration_sec": 55.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_10",
+    "name_key": "res_res_trade_10_name",
+    "desc_key": "res_res_trade_10_desc",
+    "name_ko": "대륙 상업학 10단계",
+    "name_en": "Continental Commerce Tier 10",
+    "branch": "trade",
+    "tier": 10,
+    "prerequisites": [
+      "res_trade_09"
+    ],
+    "cost": {
+      "gold": 5100,
+      "research_points": 30
+    },
+    "duration_sec": 60.0,
+    "effects": [
+      {
+        "stat": "caravan_capacity_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_11",
+    "name_key": "res_res_trade_11_name",
+    "desc_key": "res_res_trade_11_desc",
+    "name_ko": "대륙 상업학 11단계",
+    "name_en": "Continental Commerce Tier 11",
+    "branch": "trade",
+    "tier": 11,
+    "prerequisites": [
+      "res_trade_10"
+    ],
+    "cost": {
+      "gold": 7395,
+      "research_points": 33
+    },
+    "duration_sec": 65.0,
+    "effects": [
+      {
+        "stat": "caravan_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_12",
+    "name_key": "res_res_trade_12_name",
+    "desc_key": "res_res_trade_12_desc",
+    "name_ko": "대륙 상업학 12단계",
+    "name_en": "Continental Commerce Tier 12",
+    "branch": "trade",
+    "tier": 12,
+    "prerequisites": [
+      "res_trade_11"
+    ],
+    "cost": {
+      "gold": 10723,
+      "research_points": 36
+    },
+    "duration_sec": 70.0,
+    "effects": [
+      {
+        "stat": "sell_price_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_13",
+    "name_key": "res_res_trade_13_name",
+    "desc_key": "res_res_trade_13_desc",
+    "name_ko": "대륙 상업학 13단계",
+    "name_en": "Continental Commerce Tier 13",
+    "branch": "trade",
+    "tier": 13,
+    "prerequisites": [
+      "res_trade_12"
+    ],
+    "cost": {
+      "gold": 15548,
+      "research_points": 39
+    },
+    "duration_sec": 75.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_14",
+    "name_key": "res_res_trade_14_name",
+    "desc_key": "res_res_trade_14_desc",
+    "name_ko": "대륙 상업학 14단계",
+    "name_en": "Continental Commerce Tier 14",
+    "branch": "trade",
+    "tier": 14,
+    "prerequisites": [
+      "res_trade_13"
+    ],
+    "cost": {
+      "gold": 22545,
+      "research_points": 42
+    },
+    "duration_sec": 80.0,
+    "effects": [
+      {
+        "stat": "caravan_capacity_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_15",
+    "name_key": "res_res_trade_15_name",
+    "desc_key": "res_res_trade_15_desc",
+    "name_ko": "대륙 상업학 15단계",
+    "name_en": "Continental Commerce Tier 15",
+    "branch": "trade",
+    "tier": 15,
+    "prerequisites": [
+      "res_trade_14"
+    ],
+    "cost": {
+      "gold": 32690,
+      "research_points": 45
+    },
+    "duration_sec": 85.0,
+    "effects": [
+      {
+        "stat": "caravan_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_16",
+    "name_key": "res_res_trade_16_name",
+    "desc_key": "res_res_trade_16_desc",
+    "name_ko": "대륙 상업학 16단계",
+    "name_en": "Continental Commerce Tier 16",
+    "branch": "trade",
+    "tier": 16,
+    "prerequisites": [
+      "res_trade_15"
+    ],
+    "cost": {
+      "gold": 47401,
+      "research_points": 48
+    },
+    "duration_sec": 90.0,
+    "effects": [
+      {
+        "stat": "sell_price_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_17",
+    "name_key": "res_res_trade_17_name",
+    "desc_key": "res_res_trade_17_desc",
+    "name_ko": "대륙 상업학 17단계",
+    "name_en": "Continental Commerce Tier 17",
+    "branch": "trade",
+    "tier": 17,
+    "prerequisites": [
+      "res_trade_16"
+    ],
+    "cost": {
+      "gold": 68732,
+      "research_points": 51
+    },
+    "duration_sec": 95.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_trade_18",
+    "name_key": "res_res_trade_18_name",
+    "desc_key": "res_res_trade_18_desc",
+    "name_ko": "대륙 상업학 18단계",
+    "name_en": "Continental Commerce Tier 18",
+    "branch": "trade",
+    "tier": 18,
+    "prerequisites": [
+      "res_trade_17"
+    ],
+    "cost": {
+      "gold": 99661,
+      "research_points": 54
+    },
+    "duration_sec": 100.0,
+    "effects": [
+      {
+        "stat": "caravan_capacity_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_trade.png"
+  },
+  {
+    "id": "res_medical_01",
+    "name_key": "res_res_medical_01_name",
+    "desc_key": "res_res_medical_01_desc",
+    "name_ko": "왕립 의학 연구 1단계",
+    "name_en": "Royal Medical Science Tier 1",
+    "branch": "medical",
+    "tier": 1,
+    "prerequisites": [],
+    "cost": {
+      "gold": 180,
+      "research_points": 3
+    },
+    "duration_sec": 15.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_02",
+    "name_key": "res_res_medical_02_name",
+    "desc_key": "res_res_medical_02_desc",
+    "name_ko": "왕립 의학 연구 2단계",
+    "name_en": "Royal Medical Science Tier 2",
+    "branch": "medical",
+    "tier": 2,
+    "prerequisites": [
+      "res_medical_01"
+    ],
+    "cost": {
+      "gold": 261,
+      "research_points": 6
+    },
+    "duration_sec": 20.0,
+    "effects": [
+      {
+        "stat": "med_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_03",
+    "name_key": "res_res_medical_03_name",
+    "desc_key": "res_res_medical_03_desc",
+    "name_ko": "왕립 의학 연구 3단계",
+    "name_en": "Royal Medical Science Tier 3",
+    "branch": "medical",
+    "tier": 3,
+    "prerequisites": [
+      "res_medical_02"
+    ],
+    "cost": {
+      "gold": 378,
+      "research_points": 9
+    },
+    "duration_sec": 25.0,
+    "effects": [
+      {
+        "stat": "adv_injury_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_04",
+    "name_key": "res_res_medical_04_name",
+    "desc_key": "res_res_medical_04_desc",
+    "name_ko": "왕립 의학 연구 4단계",
+    "name_en": "Royal Medical Science Tier 4",
+    "branch": "medical",
+    "tier": 4,
+    "prerequisites": [
+      "res_medical_03"
+    ],
+    "cost": {
+      "gold": 548,
+      "research_points": 12
+    },
+    "duration_sec": 30.0,
+    "effects": [
+      {
+        "stat": "citizen_satisfaction_flat",
+        "value": 1.5
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_05",
+    "name_key": "res_res_medical_05_name",
+    "desc_key": "res_res_medical_05_desc",
+    "name_ko": "왕립 의학 연구 5단계",
+    "name_en": "Royal Medical Science Tier 5",
+    "branch": "medical",
+    "tier": 5,
+    "prerequisites": [
+      "res_medical_04"
+    ],
+    "cost": {
+      "gold": 795,
+      "research_points": 15
+    },
+    "duration_sec": 35.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_06",
+    "name_key": "res_res_medical_06_name",
+    "desc_key": "res_res_medical_06_desc",
+    "name_ko": "왕립 의학 연구 6단계",
+    "name_en": "Royal Medical Science Tier 6",
+    "branch": "medical",
+    "tier": 6,
+    "prerequisites": [
+      "res_medical_05"
+    ],
+    "cost": {
+      "gold": 1153,
+      "research_points": 18
+    },
+    "duration_sec": 40.0,
+    "effects": [
+      {
+        "stat": "med_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_07",
+    "name_key": "res_res_medical_07_name",
+    "desc_key": "res_res_medical_07_desc",
+    "name_ko": "왕립 의학 연구 7단계",
+    "name_en": "Royal Medical Science Tier 7",
+    "branch": "medical",
+    "tier": 7,
+    "prerequisites": [
+      "res_medical_06"
+    ],
+    "cost": {
+      "gold": 1672,
+      "research_points": 21
+    },
+    "duration_sec": 45.0,
+    "effects": [
+      {
+        "stat": "adv_injury_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_08",
+    "name_key": "res_res_medical_08_name",
+    "desc_key": "res_res_medical_08_desc",
+    "name_ko": "왕립 의학 연구 8단계",
+    "name_en": "Royal Medical Science Tier 8",
+    "branch": "medical",
+    "tier": 8,
+    "prerequisites": [
+      "res_medical_07"
+    ],
+    "cost": {
+      "gold": 2425,
+      "research_points": 24
+    },
+    "duration_sec": 50.0,
+    "effects": [
+      {
+        "stat": "citizen_satisfaction_flat",
+        "value": 1.5
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_09",
+    "name_key": "res_res_medical_09_name",
+    "desc_key": "res_res_medical_09_desc",
+    "name_ko": "왕립 의학 연구 9단계",
+    "name_en": "Royal Medical Science Tier 9",
+    "branch": "medical",
+    "tier": 9,
+    "prerequisites": [
+      "res_medical_08"
+    ],
+    "cost": {
+      "gold": 3517,
+      "research_points": 27
+    },
+    "duration_sec": 55.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_10",
+    "name_key": "res_res_medical_10_name",
+    "desc_key": "res_res_medical_10_desc",
+    "name_ko": "왕립 의학 연구 10단계",
+    "name_en": "Royal Medical Science Tier 10",
+    "branch": "medical",
+    "tier": 10,
+    "prerequisites": [
+      "res_medical_09"
+    ],
+    "cost": {
+      "gold": 5100,
+      "research_points": 30
+    },
+    "duration_sec": 60.0,
+    "effects": [
+      {
+        "stat": "med_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_11",
+    "name_key": "res_res_medical_11_name",
+    "desc_key": "res_res_medical_11_desc",
+    "name_ko": "왕립 의학 연구 11단계",
+    "name_en": "Royal Medical Science Tier 11",
+    "branch": "medical",
+    "tier": 11,
+    "prerequisites": [
+      "res_medical_10"
+    ],
+    "cost": {
+      "gold": 7395,
+      "research_points": 33
+    },
+    "duration_sec": 65.0,
+    "effects": [
+      {
+        "stat": "adv_injury_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_12",
+    "name_key": "res_res_medical_12_name",
+    "desc_key": "res_res_medical_12_desc",
+    "name_ko": "왕립 의학 연구 12단계",
+    "name_en": "Royal Medical Science Tier 12",
+    "branch": "medical",
+    "tier": 12,
+    "prerequisites": [
+      "res_medical_11"
+    ],
+    "cost": {
+      "gold": 10723,
+      "research_points": 36
+    },
+    "duration_sec": 70.0,
+    "effects": [
+      {
+        "stat": "citizen_satisfaction_flat",
+        "value": 1.5
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_13",
+    "name_key": "res_res_medical_13_name",
+    "desc_key": "res_res_medical_13_desc",
+    "name_ko": "왕립 의학 연구 13단계",
+    "name_en": "Royal Medical Science Tier 13",
+    "branch": "medical",
+    "tier": 13,
+    "prerequisites": [
+      "res_medical_12"
+    ],
+    "cost": {
+      "gold": 15548,
+      "research_points": 39
+    },
+    "duration_sec": 75.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_14",
+    "name_key": "res_res_medical_14_name",
+    "desc_key": "res_res_medical_14_desc",
+    "name_ko": "왕립 의학 연구 14단계",
+    "name_en": "Royal Medical Science Tier 14",
+    "branch": "medical",
+    "tier": 14,
+    "prerequisites": [
+      "res_medical_13"
+    ],
+    "cost": {
+      "gold": 22545,
+      "research_points": 42
+    },
+    "duration_sec": 80.0,
+    "effects": [
+      {
+        "stat": "med_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_15",
+    "name_key": "res_res_medical_15_name",
+    "desc_key": "res_res_medical_15_desc",
+    "name_ko": "왕립 의학 연구 15단계",
+    "name_en": "Royal Medical Science Tier 15",
+    "branch": "medical",
+    "tier": 15,
+    "prerequisites": [
+      "res_medical_14"
+    ],
+    "cost": {
+      "gold": 32690,
+      "research_points": 45
+    },
+    "duration_sec": 85.0,
+    "effects": [
+      {
+        "stat": "adv_injury_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_16",
+    "name_key": "res_res_medical_16_name",
+    "desc_key": "res_res_medical_16_desc",
+    "name_ko": "왕립 의학 연구 16단계",
+    "name_en": "Royal Medical Science Tier 16",
+    "branch": "medical",
+    "tier": 16,
+    "prerequisites": [
+      "res_medical_15"
+    ],
+    "cost": {
+      "gold": 47401,
+      "research_points": 48
+    },
+    "duration_sec": 90.0,
+    "effects": [
+      {
+        "stat": "citizen_satisfaction_flat",
+        "value": 1.5
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_17",
+    "name_key": "res_res_medical_17_name",
+    "desc_key": "res_res_medical_17_desc",
+    "name_ko": "왕립 의학 연구 17단계",
+    "name_en": "Royal Medical Science Tier 17",
+    "branch": "medical",
+    "tier": 17,
+    "prerequisites": [
+      "res_medical_16"
+    ],
+    "cost": {
+      "gold": 68732,
+      "research_points": 51
+    },
+    "duration_sec": 95.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_medical_18",
+    "name_key": "res_res_medical_18_name",
+    "desc_key": "res_res_medical_18_desc",
+    "name_ko": "왕립 의학 연구 18단계",
+    "name_en": "Royal Medical Science Tier 18",
+    "branch": "medical",
+    "tier": 18,
+    "prerequisites": [
+      "res_medical_17"
+    ],
+    "cost": {
+      "gold": 99661,
+      "research_points": 54
+    },
+    "duration_sec": 100.0,
+    "effects": [
+      {
+        "stat": "med_cost_rel_red",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_medical.png"
+  },
+  {
+    "id": "res_military_01",
+    "name_key": "res_res_military_01_name",
+    "desc_key": "res_res_military_01_desc",
+    "name_ko": "영토·국방 공학 1단계",
+    "name_en": "Realm & Defense Engineering Tier 1",
+    "branch": "military",
+    "tier": 1,
+    "prerequisites": [],
+    "cost": {
+      "gold": 180,
+      "research_points": 3
+    },
+    "duration_sec": 15.0,
+    "effects": [
+      {
+        "stat": "build_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_02",
+    "name_key": "res_res_military_02_name",
+    "desc_key": "res_res_military_02_desc",
+    "name_ko": "영토·국방 공학 2단계",
+    "name_en": "Realm & Defense Engineering Tier 2",
+    "branch": "military",
+    "tier": 2,
+    "prerequisites": [
+      "res_military_01"
+    ],
+    "cost": {
+      "gold": 261,
+      "research_points": 6
+    },
+    "duration_sec": 20.0,
+    "effects": [
+      {
+        "stat": "resource_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_03",
+    "name_key": "res_res_military_03_name",
+    "desc_key": "res_res_military_03_desc",
+    "name_ko": "영토·국방 공학 3단계",
+    "name_en": "Realm & Defense Engineering Tier 3",
+    "branch": "military",
+    "tier": 3,
+    "prerequisites": [
+      "res_military_02"
+    ],
+    "cost": {
+      "gold": 378,
+      "research_points": 9
+    },
+    "duration_sec": 25.0,
+    "effects": [
+      {
+        "stat": "military_power_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_04",
+    "name_key": "res_res_military_04_name",
+    "desc_key": "res_res_military_04_desc",
+    "name_ko": "영토·국방 공학 4단계",
+    "name_en": "Realm & Defense Engineering Tier 4",
+    "branch": "military",
+    "tier": 4,
+    "prerequisites": [
+      "res_military_03"
+    ],
+    "cost": {
+      "gold": 548,
+      "research_points": 12
+    },
+    "duration_sec": 30.0,
+    "effects": [
+      {
+        "stat": "farm_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_05",
+    "name_key": "res_res_military_05_name",
+    "desc_key": "res_res_military_05_desc",
+    "name_ko": "영토·국방 공학 5단계",
+    "name_en": "Realm & Defense Engineering Tier 5",
+    "branch": "military",
+    "tier": 5,
+    "prerequisites": [
+      "res_military_04"
+    ],
+    "cost": {
+      "gold": 795,
+      "research_points": 15
+    },
+    "duration_sec": 35.0,
+    "effects": [
+      {
+        "stat": "build_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_06",
+    "name_key": "res_res_military_06_name",
+    "desc_key": "res_res_military_06_desc",
+    "name_ko": "영토·국방 공학 6단계",
+    "name_en": "Realm & Defense Engineering Tier 6",
+    "branch": "military",
+    "tier": 6,
+    "prerequisites": [
+      "res_military_05"
+    ],
+    "cost": {
+      "gold": 1153,
+      "research_points": 18
+    },
+    "duration_sec": 40.0,
+    "effects": [
+      {
+        "stat": "resource_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_07",
+    "name_key": "res_res_military_07_name",
+    "desc_key": "res_res_military_07_desc",
+    "name_ko": "영토·국방 공학 7단계",
+    "name_en": "Realm & Defense Engineering Tier 7",
+    "branch": "military",
+    "tier": 7,
+    "prerequisites": [
+      "res_military_06"
+    ],
+    "cost": {
+      "gold": 1672,
+      "research_points": 21
+    },
+    "duration_sec": 45.0,
+    "effects": [
+      {
+        "stat": "military_power_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_08",
+    "name_key": "res_res_military_08_name",
+    "desc_key": "res_res_military_08_desc",
+    "name_ko": "영토·국방 공학 8단계",
+    "name_en": "Realm & Defense Engineering Tier 8",
+    "branch": "military",
+    "tier": 8,
+    "prerequisites": [
+      "res_military_07"
+    ],
+    "cost": {
+      "gold": 2425,
+      "research_points": 24
+    },
+    "duration_sec": 50.0,
+    "effects": [
+      {
+        "stat": "farm_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_09",
+    "name_key": "res_res_military_09_name",
+    "desc_key": "res_res_military_09_desc",
+    "name_ko": "영토·국방 공학 9단계",
+    "name_en": "Realm & Defense Engineering Tier 9",
+    "branch": "military",
+    "tier": 9,
+    "prerequisites": [
+      "res_military_08"
+    ],
+    "cost": {
+      "gold": 3517,
+      "research_points": 27
+    },
+    "duration_sec": 55.0,
+    "effects": [
+      {
+        "stat": "build_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_10",
+    "name_key": "res_res_military_10_name",
+    "desc_key": "res_res_military_10_desc",
+    "name_ko": "영토·국방 공학 10단계",
+    "name_en": "Realm & Defense Engineering Tier 10",
+    "branch": "military",
+    "tier": 10,
+    "prerequisites": [
+      "res_military_09"
+    ],
+    "cost": {
+      "gold": 5100,
+      "research_points": 30
+    },
+    "duration_sec": 60.0,
+    "effects": [
+      {
+        "stat": "resource_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_11",
+    "name_key": "res_res_military_11_name",
+    "desc_key": "res_res_military_11_desc",
+    "name_ko": "영토·국방 공학 11단계",
+    "name_en": "Realm & Defense Engineering Tier 11",
+    "branch": "military",
+    "tier": 11,
+    "prerequisites": [
+      "res_military_10"
+    ],
+    "cost": {
+      "gold": 7395,
+      "research_points": 33
+    },
+    "duration_sec": 65.0,
+    "effects": [
+      {
+        "stat": "military_power_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_12",
+    "name_key": "res_res_military_12_name",
+    "desc_key": "res_res_military_12_desc",
+    "name_ko": "영토·국방 공학 12단계",
+    "name_en": "Realm & Defense Engineering Tier 12",
+    "branch": "military",
+    "tier": 12,
+    "prerequisites": [
+      "res_military_11"
+    ],
+    "cost": {
+      "gold": 10723,
+      "research_points": 36
+    },
+    "duration_sec": 70.0,
+    "effects": [
+      {
+        "stat": "farm_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_13",
+    "name_key": "res_res_military_13_name",
+    "desc_key": "res_res_military_13_desc",
+    "name_ko": "영토·국방 공학 13단계",
+    "name_en": "Realm & Defense Engineering Tier 13",
+    "branch": "military",
+    "tier": 13,
+    "prerequisites": [
+      "res_military_12"
+    ],
+    "cost": {
+      "gold": 15548,
+      "research_points": 39
+    },
+    "duration_sec": 75.0,
+    "effects": [
+      {
+        "stat": "build_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_14",
+    "name_key": "res_res_military_14_name",
+    "desc_key": "res_res_military_14_desc",
+    "name_ko": "영토·국방 공학 14단계",
+    "name_en": "Realm & Defense Engineering Tier 14",
+    "branch": "military",
+    "tier": 14,
+    "prerequisites": [
+      "res_military_13"
+    ],
+    "cost": {
+      "gold": 22545,
+      "research_points": 42
+    },
+    "duration_sec": 80.0,
+    "effects": [
+      {
+        "stat": "resource_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_15",
+    "name_key": "res_res_military_15_name",
+    "desc_key": "res_res_military_15_desc",
+    "name_ko": "영토·국방 공학 15단계",
+    "name_en": "Realm & Defense Engineering Tier 15",
+    "branch": "military",
+    "tier": 15,
+    "prerequisites": [
+      "res_military_14"
+    ],
+    "cost": {
+      "gold": 32690,
+      "research_points": 45
+    },
+    "duration_sec": 85.0,
+    "effects": [
+      {
+        "stat": "military_power_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_16",
+    "name_key": "res_res_military_16_name",
+    "desc_key": "res_res_military_16_desc",
+    "name_ko": "영토·국방 공학 16단계",
+    "name_en": "Realm & Defense Engineering Tier 16",
+    "branch": "military",
+    "tier": 16,
+    "prerequisites": [
+      "res_military_15"
+    ],
+    "cost": {
+      "gold": 47401,
+      "research_points": 48
+    },
+    "duration_sec": 90.0,
+    "effects": [
+      {
+        "stat": "farm_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_17",
+    "name_key": "res_res_military_17_name",
+    "desc_key": "res_res_military_17_desc",
+    "name_ko": "영토·국방 공학 17단계",
+    "name_en": "Realm & Defense Engineering Tier 17",
+    "branch": "military",
+    "tier": 17,
+    "prerequisites": [
+      "res_military_16"
+    ],
+    "cost": {
+      "gold": 68732,
+      "research_points": 51
+    },
+    "duration_sec": 95.0,
+    "effects": [
+      {
+        "stat": "build_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_military_18",
+    "name_key": "res_res_military_18_name",
+    "desc_key": "res_res_military_18_desc",
+    "name_ko": "영토·국방 공학 18단계",
+    "name_en": "Realm & Defense Engineering Tier 18",
+    "branch": "military",
+    "tier": 18,
+    "prerequisites": [
+      "res_military_17"
+    ],
+    "cost": {
+      "gold": 99661,
+      "research_points": 54
+    },
+    "duration_sec": 100.0,
+    "effects": [
+      {
+        "stat": "resource_prod_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_military.png"
+  },
+  {
+    "id": "res_ancient_01",
+    "name_key": "res_res_ancient_01_name",
+    "desc_key": "res_res_ancient_01_desc",
+    "name_ko": "고대 문명 초월학 1단계",
+    "name_en": "Ancient Transcendence Tier 1",
+    "branch": "ancient",
+    "tier": 1,
+    "prerequisites": [],
+    "cost": {
+      "gold": 180,
+      "research_points": 3
+    },
+    "duration_sec": 15.0,
+    "effects": [
+      {
+        "stat": "research_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_02",
+    "name_key": "res_res_ancient_02_name",
+    "desc_key": "res_res_ancient_02_desc",
+    "name_ko": "고대 문명 초월학 2단계",
+    "name_en": "Ancient Transcendence Tier 2",
+    "branch": "ancient",
+    "tier": 2,
+    "prerequisites": [
+      "res_ancient_01"
+    ],
+    "cost": {
+      "gold": 261,
+      "research_points": 6
+    },
+    "duration_sec": 20.0,
+    "effects": [
+      {
+        "stat": "offline_max_hours_flat",
+        "value": 1.0
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_03",
+    "name_key": "res_res_ancient_03_name",
+    "desc_key": "res_res_ancient_03_desc",
+    "name_ko": "고대 문명 초월학 3단계",
+    "name_en": "Ancient Transcendence Tier 3",
+    "branch": "ancient",
+    "tier": 3,
+    "prerequisites": [
+      "res_ancient_02"
+    ],
+    "cost": {
+      "gold": 378,
+      "research_points": 9
+    },
+    "duration_sec": 25.0,
+    "effects": [
+      {
+        "stat": "offline_reward_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_04",
+    "name_key": "res_res_ancient_04_name",
+    "desc_key": "res_res_ancient_04_desc",
+    "name_ko": "고대 문명 초월학 4단계",
+    "name_en": "Ancient Transcendence Tier 4",
+    "branch": "ancient",
+    "tier": 4,
+    "prerequisites": [
+      "res_ancient_03"
+    ],
+    "cost": {
+      "gold": 548,
+      "research_points": 12
+    },
+    "duration_sec": 30.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_05",
+    "name_key": "res_res_ancient_05_name",
+    "desc_key": "res_res_ancient_05_desc",
+    "name_ko": "고대 문명 초월학 5단계",
+    "name_en": "Ancient Transcendence Tier 5",
+    "branch": "ancient",
+    "tier": 5,
+    "prerequisites": [
+      "res_ancient_04"
+    ],
+    "cost": {
+      "gold": 795,
+      "research_points": 15
+    },
+    "duration_sec": 35.0,
+    "effects": [
+      {
+        "stat": "research_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_06",
+    "name_key": "res_res_ancient_06_name",
+    "desc_key": "res_res_ancient_06_desc",
+    "name_ko": "고대 문명 초월학 6단계",
+    "name_en": "Ancient Transcendence Tier 6",
+    "branch": "ancient",
+    "tier": 6,
+    "prerequisites": [
+      "res_ancient_05"
+    ],
+    "cost": {
+      "gold": 1153,
+      "research_points": 18
+    },
+    "duration_sec": 40.0,
+    "effects": [
+      {
+        "stat": "offline_max_hours_flat",
+        "value": 1.0
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_07",
+    "name_key": "res_res_ancient_07_name",
+    "desc_key": "res_res_ancient_07_desc",
+    "name_ko": "고대 문명 초월학 7단계",
+    "name_en": "Ancient Transcendence Tier 7",
+    "branch": "ancient",
+    "tier": 7,
+    "prerequisites": [
+      "res_ancient_06"
+    ],
+    "cost": {
+      "gold": 1672,
+      "research_points": 21
+    },
+    "duration_sec": 45.0,
+    "effects": [
+      {
+        "stat": "offline_reward_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_08",
+    "name_key": "res_res_ancient_08_name",
+    "desc_key": "res_res_ancient_08_desc",
+    "name_ko": "고대 문명 초월학 8단계",
+    "name_en": "Ancient Transcendence Tier 8",
+    "branch": "ancient",
+    "tier": 8,
+    "prerequisites": [
+      "res_ancient_07"
+    ],
+    "cost": {
+      "gold": 2425,
+      "research_points": 24
+    },
+    "duration_sec": 50.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_09",
+    "name_key": "res_res_ancient_09_name",
+    "desc_key": "res_res_ancient_09_desc",
+    "name_ko": "고대 문명 초월학 9단계",
+    "name_en": "Ancient Transcendence Tier 9",
+    "branch": "ancient",
+    "tier": 9,
+    "prerequisites": [
+      "res_ancient_08"
+    ],
+    "cost": {
+      "gold": 3517,
+      "research_points": 27
+    },
+    "duration_sec": 55.0,
+    "effects": [
+      {
+        "stat": "research_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_10",
+    "name_key": "res_res_ancient_10_name",
+    "desc_key": "res_res_ancient_10_desc",
+    "name_ko": "고대 문명 초월학 10단계",
+    "name_en": "Ancient Transcendence Tier 10",
+    "branch": "ancient",
+    "tier": 10,
+    "prerequisites": [
+      "res_ancient_09"
+    ],
+    "cost": {
+      "gold": 5100,
+      "research_points": 30
+    },
+    "duration_sec": 60.0,
+    "effects": [
+      {
+        "stat": "offline_max_hours_flat",
+        "value": 1.0
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_11",
+    "name_key": "res_res_ancient_11_name",
+    "desc_key": "res_res_ancient_11_desc",
+    "name_ko": "고대 문명 초월학 11단계",
+    "name_en": "Ancient Transcendence Tier 11",
+    "branch": "ancient",
+    "tier": 11,
+    "prerequisites": [
+      "res_ancient_10"
+    ],
+    "cost": {
+      "gold": 7395,
+      "research_points": 33
+    },
+    "duration_sec": 65.0,
+    "effects": [
+      {
+        "stat": "offline_reward_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_12",
+    "name_key": "res_res_ancient_12_name",
+    "desc_key": "res_res_ancient_12_desc",
+    "name_ko": "고대 문명 초월학 12단계",
+    "name_en": "Ancient Transcendence Tier 12",
+    "branch": "ancient",
+    "tier": 12,
+    "prerequisites": [
+      "res_ancient_11"
+    ],
+    "cost": {
+      "gold": 10723,
+      "research_points": 36
+    },
+    "duration_sec": 70.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_13",
+    "name_key": "res_res_ancient_13_name",
+    "desc_key": "res_res_ancient_13_desc",
+    "name_ko": "고대 문명 초월학 13단계",
+    "name_en": "Ancient Transcendence Tier 13",
+    "branch": "ancient",
+    "tier": 13,
+    "prerequisites": [
+      "res_ancient_12"
+    ],
+    "cost": {
+      "gold": 15548,
+      "research_points": 39
+    },
+    "duration_sec": 75.0,
+    "effects": [
+      {
+        "stat": "research_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_14",
+    "name_key": "res_res_ancient_14_name",
+    "desc_key": "res_res_ancient_14_desc",
+    "name_ko": "고대 문명 초월학 14단계",
+    "name_en": "Ancient Transcendence Tier 14",
+    "branch": "ancient",
+    "tier": 14,
+    "prerequisites": [
+      "res_ancient_13"
+    ],
+    "cost": {
+      "gold": 22545,
+      "research_points": 42
+    },
+    "duration_sec": 80.0,
+    "effects": [
+      {
+        "stat": "offline_max_hours_flat",
+        "value": 1.0
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_15",
+    "name_key": "res_res_ancient_15_name",
+    "desc_key": "res_res_ancient_15_desc",
+    "name_ko": "고대 문명 초월학 15단계",
+    "name_en": "Ancient Transcendence Tier 15",
+    "branch": "ancient",
+    "tier": 15,
+    "prerequisites": [
+      "res_ancient_14"
+    ],
+    "cost": {
+      "gold": 32690,
+      "research_points": 45
+    },
+    "duration_sec": 85.0,
+    "effects": [
+      {
+        "stat": "offline_reward_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_16",
+    "name_key": "res_res_ancient_16_name",
+    "desc_key": "res_res_ancient_16_desc",
+    "name_ko": "고대 문명 초월학 16단계",
+    "name_en": "Ancient Transcendence Tier 16",
+    "branch": "ancient",
+    "tier": 16,
+    "prerequisites": [
+      "res_ancient_15"
+    ],
+    "cost": {
+      "gold": 47401,
+      "research_points": 48
+    },
+    "duration_sec": 90.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_17",
+    "name_key": "res_res_ancient_17_name",
+    "desc_key": "res_res_ancient_17_desc",
+    "name_ko": "고대 문명 초월학 17단계",
+    "name_en": "Ancient Transcendence Tier 17",
+    "branch": "ancient",
+    "tier": 17,
+    "prerequisites": [
+      "res_ancient_16"
+    ],
+    "cost": {
+      "gold": 68732,
+      "research_points": 51
+    },
+    "duration_sec": 95.0,
+    "effects": [
+      {
+        "stat": "research_speed_rel_inc",
+        "value": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  },
+  {
+    "id": "res_ancient_18",
+    "name_key": "res_res_ancient_18_name",
+    "desc_key": "res_res_ancient_18_desc",
+    "name_ko": "고대 문명 초월학 18단계",
+    "name_en": "Ancient Transcendence Tier 18",
+    "branch": "ancient",
+    "tier": 18,
+    "prerequisites": [
+      "res_ancient_17"
+    ],
+    "cost": {
+      "gold": 99661,
+      "research_points": 54
+    },
+    "duration_sec": 100.0,
+    "effects": [
+      {
+        "stat": "offline_max_hours_flat",
+        "value": 1.0
+      }
+    ],
+    "icon_path": "res://assets/art/icons/skills/skill_ancient.png"
+  }
+]

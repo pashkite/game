@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "ach_craft_01",
+    "name_key": "ach_ach_craft_01_name",
+    "desc_key": "ach_ach_craft_01_desc",
+    "name_ko": "대장장이 장인 1",
+    "name_en": "Master Blacksmith 1",
+    "metric": "crafted_total",
+    "threshold": 1,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_craft_02",
+    "name_key": "ach_ach_craft_02_name",
+    "desc_key": "ach_ach_craft_02_desc",
+    "name_ko": "대장장이 장인 2",
+    "name_en": "Master Blacksmith 2",
+    "metric": "crafted_total",
+    "threshold": 5,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_craft_03",
+    "name_key": "ach_ach_craft_03_name",
+    "desc_key": "ach_ach_craft_03_desc",
+    "name_ko": "대장장이 장인 3",
+    "name_en": "Master Blacksmith 3",
+    "metric": "crafted_total",
+    "threshold": 15,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_craft_04",
+    "name_key": "ach_ach_craft_04_name",
+    "desc_key": "ach_ach_craft_04_desc",
+    "name_ko": "대장장이 장인 4",
+    "name_en": "Master Blacksmith 4",
+    "metric": "crafted_total",
+    "threshold": 40,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_craft_05",
+    "name_key": "ach_ach_craft_05_name",
+    "desc_key": "ach_ach_craft_05_desc",
+    "name_ko": "대장장이 장인 5",
+    "name_en": "Master Blacksmith 5",
+    "metric": "crafted_total",
+    "threshold": 100,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_craft_06",
+    "name_key": "ach_ach_craft_06_name",
+    "desc_key": "ach_ach_craft_06_desc",
+    "name_ko": "대장장이 장인 6",
+    "name_en": "Master Blacksmith 6",
+    "metric": "crafted_total",
+    "threshold": 250,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_craft_07",
+    "name_key": "ach_ach_craft_07_name",
+    "desc_key": "ach_ach_craft_07_desc",
+    "name_ko": "대장장이 장인 7",
+    "name_en": "Master Blacksmith 7",
+    "metric": "crafted_total",
+    "threshold": 500,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_craft_08",
+    "name_key": "ach_ach_craft_08_name",
+    "desc_key": "ach_ach_craft_08_desc",
+    "name_ko": "대장장이 장인 8",
+    "name_en": "Master Blacksmith 8",
+    "metric": "crafted_total",
+    "threshold": 1000,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_craft_09",
+    "name_key": "ach_ach_craft_09_name",
+    "desc_key": "ach_ach_craft_09_desc",
+    "name_ko": "대장장이 장인 9",
+    "name_en": "Master Blacksmith 9",
+    "metric": "crafted_total",
+    "threshold": 2500,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_craft_10",
+    "name_key": "ach_ach_craft_10_name",
+    "desc_key": "ach_ach_craft_10_desc",
+    "name_ko": "대장장이 장인 10",
+    "name_en": "Master Blacksmith 10",
+    "metric": "crafted_total",
+    "threshold": 5000,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_craft_11",
+    "name_key": "ach_ach_craft_11_name",
+    "desc_key": "ach_ach_craft_11_desc",
+    "name_ko": "대장장이 장인 11",
+    "name_en": "Master Blacksmith 11",
+    "metric": "crafted_total",
+    "threshold": 10000,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_craft_12",
+    "name_key": "ach_ach_craft_12_name",
+    "desc_key": "ach_ach_craft_12_desc",
+    "name_ko": "대장장이 장인 12",
+    "name_en": "Master Blacksmith 12",
+    "metric": "crafted_total",
+    "threshold": 25000,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  },
+  {
+    "id": "ach_enhance_01",
+    "name_key": "ach_ach_enhance_01_name",
+    "desc_key": "ach_ach_enhance_01_desc",
+    "name_ko": "강화의 달인 1",
+    "name_en": "Enhancement Master 1",
+    "metric": "enhanced_total",
+    "threshold": 1,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_enhance_02",
+    "name_key": "ach_ach_enhance_02_name",
+    "desc_key": "ach_ach_enhance_02_desc",
+    "name_ko": "강화의 달인 2",
+    "name_en": "Enhancement Master 2",
+    "metric": "enhanced_total",
+    "threshold": 5,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_enhance_03",
+    "name_key": "ach_ach_enhance_03_name",
+    "desc_key": "ach_ach_enhance_03_desc",
+    "name_ko": "강화의 달인 3",
+    "name_en": "Enhancement Master 3",
+    "metric": "enhanced_total",
+    "threshold": 15,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_enhance_04",
+    "name_key": "ach_ach_enhance_04_name",
+    "desc_key": "ach_ach_enhance_04_desc",
+    "name_ko": "강화의 달인 4",
+    "name_en": "Enhancement Master 4",
+    "metric": "enhanced_total",
+    "threshold": 40,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_enhance_05",
+    "name_key": "ach_ach_enhance_05_name",
+    "desc_key": "ach_ach_enhance_05_desc",
+    "name_ko": "강화의 달인 5",
+    "name_en": "Enhancement Master 5",
+    "metric": "enhanced_total",
+    "threshold": 100,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_enhance_06",
+    "name_key": "ach_ach_enhance_06_name",
+    "desc_key": "ach_ach_enhance_06_desc",
+    "name_ko": "강화의 달인 6",
+    "name_en": "Enhancement Master 6",
+    "metric": "enhanced_total",
+    "threshold": 250,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_enhance_07",
+    "name_key": "ach_ach_enhance_07_name",
+    "desc_key": "ach_ach_enhance_07_desc",
+    "name_ko": "강화의 달인 7",
+    "name_en": "Enhancement Master 7",
+    "metric": "enhanced_total",
+    "threshold": 500,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_enhance_08",
+    "name_key": "ach_ach_enhance_08_name",
+    "desc_key": "ach_ach_enhance_08_desc",
+    "name_ko": "강화의 달인 8",
+    "name_en": "Enhancement Master 8",
+    "metric": "enhanced_total",
+    "threshold": 1000,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_enhance_09",
+    "name_key": "ach_ach_enhance_09_name",
+    "desc_key": "ach_ach_enhance_09_desc",
+    "name_ko": "강화의 달인 9",
+    "name_en": "Enhancement Master 9",
+    "metric": "enhanced_total",
+    "threshold": 2500,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_enhance_10",
+    "name_key": "ach_ach_enhance_10_name",
+    "desc_key": "ach_ach_enhance_10_desc",
+    "name_ko": "강화의 달인 10",
+    "name_en": "Enhancement Master 10",
+    "metric": "enhanced_total",
+    "threshold": 5000,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_enhance_11",
+    "name_key": "ach_ach_enhance_11_name",
+    "desc_key": "ach_ach_enhance_11_desc",
+    "name_ko": "강화의 달인 11",
+    "name_en": "Enhancement Master 11",
+    "metric": "enhanced_total",
+    "threshold": 10000,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_enhance_12",
+    "name_key": "ach_ach_enhance_12_name",
+    "desc_key": "ach_ach_enhance_12_desc",
+    "name_ko": "강화의 달인 12",
+    "name_en": "Enhancement Master 12",
+    "metric": "enhanced_total",
+    "threshold": 25000,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  },
+  {
+    "id": "ach_expedition_01",
+    "name_key": "ach_ach_expedition_01_name",
+    "desc_key": "ach_ach_expedition_01_desc",
+    "name_ko": "원정 길드 영웅 1",
+    "name_en": "Guild Expedition Hero 1",
+    "metric": "expeditions_completed",
+    "threshold": 1,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_expedition_02",
+    "name_key": "ach_ach_expedition_02_name",
+    "desc_key": "ach_ach_expedition_02_desc",
+    "name_ko": "원정 길드 영웅 2",
+    "name_en": "Guild Expedition Hero 2",
+    "metric": "expeditions_completed",
+    "threshold": 3,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_expedition_03",
+    "name_key": "ach_ach_expedition_03_name",
+    "desc_key": "ach_ach_expedition_03_desc",
+    "name_ko": "원정 길드 영웅 3",
+    "name_en": "Guild Expedition Hero 3",
+    "metric": "expeditions_completed",
+    "threshold": 10,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_expedition_04",
+    "name_key": "ach_ach_expedition_04_name",
+    "desc_key": "ach_ach_expedition_04_desc",
+    "name_ko": "원정 길드 영웅 4",
+    "name_en": "Guild Expedition Hero 4",
+    "metric": "expeditions_completed",
+    "threshold": 25,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_expedition_05",
+    "name_key": "ach_ach_expedition_05_name",
+    "desc_key": "ach_ach_expedition_05_desc",
+    "name_ko": "원정 길드 영웅 5",
+    "name_en": "Guild Expedition Hero 5",
+    "metric": "expeditions_completed",
+    "threshold": 60,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_expedition_06",
+    "name_key": "ach_ach_expedition_06_name",
+    "desc_key": "ach_ach_expedition_06_desc",
+    "name_ko": "원정 길드 영웅 6",
+    "name_en": "Guild Expedition Hero 6",
+    "metric": "expeditions_completed",
+    "threshold": 120,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_expedition_07",
+    "name_key": "ach_ach_expedition_07_name",
+    "desc_key": "ach_ach_expedition_07_desc",
+    "name_ko": "원정 길드 영웅 7",
+    "name_en": "Guild Expedition Hero 7",
+    "metric": "expeditions_completed",
+    "threshold": 250,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_expedition_08",
+    "name_key": "ach_ach_expedition_08_name",
+    "desc_key": "ach_ach_expedition_08_desc",
+    "name_ko": "원정 길드 영웅 8",
+    "name_en": "Guild Expedition Hero 8",
+    "metric": "expeditions_completed",
+    "threshold": 500,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_expedition_09",
+    "name_key": "ach_ach_expedition_09_name",
+    "desc_key": "ach_ach_expedition_09_desc",
+    "name_ko": "원정 길드 영웅 9",
+    "name_en": "Guild Expedition Hero 9",
+    "metric": "expeditions_completed",
+    "threshold": 1000,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_expedition_10",
+    "name_key": "ach_ach_expedition_10_name",
+    "desc_key": "ach_ach_expedition_10_desc",
+    "name_ko": "원정 길드 영웅 10",
+    "name_en": "Guild Expedition Hero 10",
+    "metric": "expeditions_completed",
+    "threshold": 2000,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_expedition_11",
+    "name_key": "ach_ach_expedition_11_name",
+    "desc_key": "ach_ach_expedition_11_desc",
+    "name_ko": "원정 길드 영웅 11",
+    "name_en": "Guild Expedition Hero 11",
+    "metric": "expeditions_completed",
+    "threshold": 4000,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_expedition_12",
+    "name_key": "ach_ach_expedition_12_name",
+    "desc_key": "ach_ach_expedition_12_desc",
+    "name_ko": "원정 길드 영웅 12",
+    "name_en": "Guild Expedition Hero 12",
+    "metric": "expeditions_completed",
+    "threshold": 8000,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  },
+  {
+    "id": "ach_trade_01",
+    "name_key": "ach_ach_trade_01_name",
+    "desc_key": "ach_ach_trade_01_desc",
+    "name_ko": "황금 상단 거상 1",
+    "name_en": "Golden Caravan Tycoon 1",
+    "metric": "trades_completed",
+    "threshold": 1,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_trade_02",
+    "name_key": "ach_ach_trade_02_name",
+    "desc_key": "ach_ach_trade_02_desc",
+    "name_ko": "황금 상단 거상 2",
+    "name_en": "Golden Caravan Tycoon 2",
+    "metric": "trades_completed",
+    "threshold": 3,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_trade_03",
+    "name_key": "ach_ach_trade_03_name",
+    "desc_key": "ach_ach_trade_03_desc",
+    "name_ko": "황금 상단 거상 3",
+    "name_en": "Golden Caravan Tycoon 3",
+    "metric": "trades_completed",
+    "threshold": 10,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_trade_04",
+    "name_key": "ach_ach_trade_04_name",
+    "desc_key": "ach_ach_trade_04_desc",
+    "name_ko": "황금 상단 거상 4",
+    "name_en": "Golden Caravan Tycoon 4",
+    "metric": "trades_completed",
+    "threshold": 25,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_trade_05",
+    "name_key": "ach_ach_trade_05_name",
+    "desc_key": "ach_ach_trade_05_desc",
+    "name_ko": "황금 상단 거상 5",
+    "name_en": "Golden Caravan Tycoon 5",
+    "metric": "trades_completed",
+    "threshold": 60,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_trade_06",
+    "name_key": "ach_ach_trade_06_name",
+    "desc_key": "ach_ach_trade_06_desc",
+    "name_ko": "황금 상단 거상 6",
+    "name_en": "Golden Caravan Tycoon 6",
+    "metric": "trades_completed",
+    "threshold": 120,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_trade_07",
+    "name_key": "ach_ach_trade_07_name",
+    "desc_key": "ach_ach_trade_07_desc",
+    "name_ko": "황금 상단 거상 7",
+    "name_en": "Golden Caravan Tycoon 7",
+    "metric": "trades_completed",
+    "threshold": 250,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_trade_08",
+    "name_key": "ach_ach_trade_08_name",
+    "desc_key": "ach_ach_trade_08_desc",
+    "name_ko": "황금 상단 거상 8",
+    "name_en": "Golden Caravan Tycoon 8",
+    "metric": "trades_completed",
+    "threshold": 500,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_trade_09",
+    "name_key": "ach_ach_trade_09_name",
+    "desc_key": "ach_ach_trade_09_desc",
+    "name_ko": "황금 상단 거상 9",
+    "name_en": "Golden Caravan Tycoon 9",
+    "metric": "trades_completed",
+    "threshold": 1000,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_trade_10",
+    "name_key": "ach_ach_trade_10_name",
+    "desc_key": "ach_ach_trade_10_desc",
+    "name_ko": "황금 상단 거상 10",
+    "name_en": "Golden Caravan Tycoon 10",
+    "metric": "trades_completed",
+    "threshold": 2000,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_trade_11",
+    "name_key": "ach_ach_trade_11_name",
+    "desc_key": "ach_ach_trade_11_desc",
+    "name_ko": "황금 상단 거상 11",
+    "name_en": "Golden Caravan Tycoon 11",
+    "metric": "trades_completed",
+    "threshold": 4000,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_trade_12",
+    "name_key": "ach_ach_trade_12_name",
+    "desc_key": "ach_ach_trade_12_desc",
+    "name_ko": "황금 상단 거상 12",
+    "name_en": "Golden Caravan Tycoon 12",
+    "metric": "trades_completed",
+    "threshold": 8000,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  },
+  {
+    "id": "ach_hospital_01",
+    "name_key": "ach_ach_hospital_01_name",
+    "desc_key": "ach_ach_hospital_01_desc",
+    "name_ko": "생명의 수호자 1",
+    "name_en": "Guardian of Life 1",
+    "metric": "patients_healed",
+    "threshold": 1,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_hospital_02",
+    "name_key": "ach_ach_hospital_02_name",
+    "desc_key": "ach_ach_hospital_02_desc",
+    "name_ko": "생명의 수호자 2",
+    "name_en": "Guardian of Life 2",
+    "metric": "patients_healed",
+    "threshold": 5,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_hospital_03",
+    "name_key": "ach_ach_hospital_03_name",
+    "desc_key": "ach_ach_hospital_03_desc",
+    "name_ko": "생명의 수호자 3",
+    "name_en": "Guardian of Life 3",
+    "metric": "patients_healed",
+    "threshold": 15,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_hospital_04",
+    "name_key": "ach_ach_hospital_04_name",
+    "desc_key": "ach_ach_hospital_04_desc",
+    "name_ko": "생명의 수호자 4",
+    "name_en": "Guardian of Life 4",
+    "metric": "patients_healed",
+    "threshold": 40,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_hospital_05",
+    "name_key": "ach_ach_hospital_05_name",
+    "desc_key": "ach_ach_hospital_05_desc",
+    "name_ko": "생명의 수호자 5",
+    "name_en": "Guardian of Life 5",
+    "metric": "patients_healed",
+    "threshold": 100,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_hospital_06",
+    "name_key": "ach_ach_hospital_06_name",
+    "desc_key": "ach_ach_hospital_06_desc",
+    "name_ko": "생명의 수호자 6",
+    "name_en": "Guardian of Life 6",
+    "metric": "patients_healed",
+    "threshold": 250,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_hospital_07",
+    "name_key": "ach_ach_hospital_07_name",
+    "desc_key": "ach_ach_hospital_07_desc",
+    "name_ko": "생명의 수호자 7",
+    "name_en": "Guardian of Life 7",
+    "metric": "patients_healed",
+    "threshold": 500,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_hospital_08",
+    "name_key": "ach_ach_hospital_08_name",
+    "desc_key": "ach_ach_hospital_08_desc",
+    "name_ko": "생명의 수호자 8",
+    "name_en": "Guardian of Life 8",
+    "metric": "patients_healed",
+    "threshold": 1000,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_hospital_09",
+    "name_key": "ach_ach_hospital_09_name",
+    "desc_key": "ach_ach_hospital_09_desc",
+    "name_ko": "생명의 수호자 9",
+    "name_en": "Guardian of Life 9",
+    "metric": "patients_healed",
+    "threshold": 2000,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_hospital_10",
+    "name_key": "ach_ach_hospital_10_name",
+    "desc_key": "ach_ach_hospital_10_desc",
+    "name_ko": "생명의 수호자 10",
+    "name_en": "Guardian of Life 10",
+    "metric": "patients_healed",
+    "threshold": 4000,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_hospital_11",
+    "name_key": "ach_ach_hospital_11_name",
+    "desc_key": "ach_ach_hospital_11_desc",
+    "name_ko": "생명의 수호자 11",
+    "name_en": "Guardian of Life 11",
+    "metric": "patients_healed",
+    "threshold": 8000,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_hospital_12",
+    "name_key": "ach_ach_hospital_12_name",
+    "desc_key": "ach_ach_hospital_12_desc",
+    "name_ko": "생명의 수호자 12",
+    "name_en": "Guardian of Life 12",
+    "metric": "patients_healed",
+    "threshold": 15000,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  },
+  {
+    "id": "ach_stage_01",
+    "name_key": "ach_ach_stage_01_name",
+    "desc_key": "ach_ach_stage_01_desc",
+    "name_ko": "시대의 개척자 1",
+    "name_en": "Pioneer of Eras 1",
+    "metric": "current_stage",
+    "threshold": 2,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_stage_02",
+    "name_key": "ach_ach_stage_02_name",
+    "desc_key": "ach_ach_stage_02_desc",
+    "name_ko": "시대의 개척자 2",
+    "name_en": "Pioneer of Eras 2",
+    "metric": "current_stage",
+    "threshold": 3,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_stage_03",
+    "name_key": "ach_ach_stage_03_name",
+    "desc_key": "ach_ach_stage_03_desc",
+    "name_ko": "시대의 개척자 3",
+    "name_en": "Pioneer of Eras 3",
+    "metric": "current_stage",
+    "threshold": 4,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_stage_04",
+    "name_key": "ach_ach_stage_04_name",
+    "desc_key": "ach_ach_stage_04_desc",
+    "name_ko": "시대의 개척자 4",
+    "name_en": "Pioneer of Eras 4",
+    "metric": "current_stage",
+    "threshold": 5,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_stage_05",
+    "name_key": "ach_ach_stage_05_name",
+    "desc_key": "ach_ach_stage_05_desc",
+    "name_ko": "시대의 개척자 5",
+    "name_en": "Pioneer of Eras 5",
+    "metric": "current_stage",
+    "threshold": 6,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_stage_06",
+    "name_key": "ach_ach_stage_06_name",
+    "desc_key": "ach_ach_stage_06_desc",
+    "name_ko": "시대의 개척자 6",
+    "name_en": "Pioneer of Eras 6",
+    "metric": "current_stage",
+    "threshold": 7,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_stage_07",
+    "name_key": "ach_ach_stage_07_name",
+    "desc_key": "ach_ach_stage_07_desc",
+    "name_ko": "시대의 개척자 7",
+    "name_en": "Pioneer of Eras 7",
+    "metric": "current_stage",
+    "threshold": 8,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_stage_08",
+    "name_key": "ach_ach_stage_08_name",
+    "desc_key": "ach_ach_stage_08_desc",
+    "name_ko": "시대의 개척자 8",
+    "name_en": "Pioneer of Eras 8",
+    "metric": "current_stage",
+    "threshold": 9,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_stage_09",
+    "name_key": "ach_ach_stage_09_name",
+    "desc_key": "ach_ach_stage_09_desc",
+    "name_ko": "시대의 개척자 9",
+    "name_en": "Pioneer of Eras 9",
+    "metric": "current_stage",
+    "threshold": 10,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_stage_10",
+    "name_key": "ach_ach_stage_10_name",
+    "desc_key": "ach_ach_stage_10_desc",
+    "name_ko": "시대의 개척자 10",
+    "name_en": "Pioneer of Eras 10",
+    "metric": "current_stage",
+    "threshold": 11,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_stage_11",
+    "name_key": "ach_ach_stage_11_name",
+    "desc_key": "ach_ach_stage_11_desc",
+    "name_ko": "시대의 개척자 11",
+    "name_en": "Pioneer of Eras 11",
+    "metric": "current_stage",
+    "threshold": 11,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_stage_12",
+    "name_key": "ach_ach_stage_12_name",
+    "desc_key": "ach_ach_stage_12_desc",
+    "name_ko": "시대의 개척자 12",
+    "name_en": "Pioneer of Eras 12",
+    "metric": "current_stage",
+    "threshold": 11,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  },
+  {
+    "id": "ach_codex_01",
+    "name_key": "ach_ach_codex_01_name",
+    "desc_key": "ach_ach_codex_01_desc",
+    "name_ko": "장비 도감 수집가 1",
+    "name_en": "Codex Collector 1",
+    "metric": "codex_discovered",
+    "threshold": 3,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_codex_02",
+    "name_key": "ach_ach_codex_02_name",
+    "desc_key": "ach_ach_codex_02_desc",
+    "name_ko": "장비 도감 수집가 2",
+    "name_en": "Codex Collector 2",
+    "metric": "codex_discovered",
+    "threshold": 10,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_codex_03",
+    "name_key": "ach_ach_codex_03_name",
+    "desc_key": "ach_ach_codex_03_desc",
+    "name_ko": "장비 도감 수집가 3",
+    "name_en": "Codex Collector 3",
+    "metric": "codex_discovered",
+    "threshold": 25,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_codex_04",
+    "name_key": "ach_ach_codex_04_name",
+    "desc_key": "ach_ach_codex_04_desc",
+    "name_ko": "장비 도감 수집가 4",
+    "name_en": "Codex Collector 4",
+    "metric": "codex_discovered",
+    "threshold": 50,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_codex_05",
+    "name_key": "ach_ach_codex_05_name",
+    "desc_key": "ach_ach_codex_05_desc",
+    "name_ko": "장비 도감 수집가 5",
+    "name_en": "Codex Collector 5",
+    "metric": "codex_discovered",
+    "threshold": 80,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_codex_06",
+    "name_key": "ach_ach_codex_06_name",
+    "desc_key": "ach_ach_codex_06_desc",
+    "name_ko": "장비 도감 수집가 6",
+    "name_en": "Codex Collector 6",
+    "metric": "codex_discovered",
+    "threshold": 120,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_codex_07",
+    "name_key": "ach_ach_codex_07_name",
+    "desc_key": "ach_ach_codex_07_desc",
+    "name_ko": "장비 도감 수집가 7",
+    "name_en": "Codex Collector 7",
+    "metric": "codex_discovered",
+    "threshold": 160,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_codex_08",
+    "name_key": "ach_ach_codex_08_name",
+    "desc_key": "ach_ach_codex_08_desc",
+    "name_ko": "장비 도감 수집가 8",
+    "name_en": "Codex Collector 8",
+    "metric": "codex_discovered",
+    "threshold": 200,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_codex_09",
+    "name_key": "ach_ach_codex_09_name",
+    "desc_key": "ach_ach_codex_09_desc",
+    "name_ko": "장비 도감 수집가 9",
+    "name_en": "Codex Collector 9",
+    "metric": "codex_discovered",
+    "threshold": 240,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_codex_10",
+    "name_key": "ach_ach_codex_10_name",
+    "desc_key": "ach_ach_codex_10_desc",
+    "name_ko": "장비 도감 수집가 10",
+    "name_en": "Codex Collector 10",
+    "metric": "codex_discovered",
+    "threshold": 270,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_codex_11",
+    "name_key": "ach_ach_codex_11_name",
+    "desc_key": "ach_ach_codex_11_desc",
+    "name_ko": "장비 도감 수집가 11",
+    "name_en": "Codex Collector 11",
+    "metric": "codex_discovered",
+    "threshold": 300,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_codex_12",
+    "name_key": "ach_ach_codex_12_name",
+    "desc_key": "ach_ach_codex_12_desc",
+    "name_ko": "장비 도감 수집가 12",
+    "name_en": "Codex Collector 12",
+    "metric": "codex_discovered",
+    "threshold": 320,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  },
+  {
+    "id": "ach_research_01",
+    "name_key": "ach_ach_research_01_name",
+    "desc_key": "ach_ach_research_01_desc",
+    "name_ko": "왕립 대학자 1",
+    "name_en": "Royal Grand Scholar 1",
+    "metric": "research_completed",
+    "threshold": 1,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_research_02",
+    "name_key": "ach_ach_research_02_name",
+    "desc_key": "ach_ach_research_02_desc",
+    "name_ko": "왕립 대학자 2",
+    "name_en": "Royal Grand Scholar 2",
+    "metric": "research_completed",
+    "threshold": 3,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_research_03",
+    "name_key": "ach_ach_research_03_name",
+    "desc_key": "ach_ach_research_03_desc",
+    "name_ko": "왕립 대학자 3",
+    "name_en": "Royal Grand Scholar 3",
+    "metric": "research_completed",
+    "threshold": 8,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_research_04",
+    "name_key": "ach_ach_research_04_name",
+    "desc_key": "ach_ach_research_04_desc",
+    "name_ko": "왕립 대학자 4",
+    "name_en": "Royal Grand Scholar 4",
+    "metric": "research_completed",
+    "threshold": 15,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_research_05",
+    "name_key": "ach_ach_research_05_name",
+    "desc_key": "ach_ach_research_05_desc",
+    "name_ko": "왕립 대학자 5",
+    "name_en": "Royal Grand Scholar 5",
+    "metric": "research_completed",
+    "threshold": 25,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_research_06",
+    "name_key": "ach_ach_research_06_name",
+    "desc_key": "ach_ach_research_06_desc",
+    "name_ko": "왕립 대학자 6",
+    "name_en": "Royal Grand Scholar 6",
+    "metric": "research_completed",
+    "threshold": 35,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_research_07",
+    "name_key": "ach_ach_research_07_name",
+    "desc_key": "ach_ach_research_07_desc",
+    "name_ko": "왕립 대학자 7",
+    "name_en": "Royal Grand Scholar 7",
+    "metric": "research_completed",
+    "threshold": 45,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_research_08",
+    "name_key": "ach_ach_research_08_name",
+    "desc_key": "ach_ach_research_08_desc",
+    "name_ko": "왕립 대학자 8",
+    "name_en": "Royal Grand Scholar 8",
+    "metric": "research_completed",
+    "threshold": 60,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_research_09",
+    "name_key": "ach_ach_research_09_name",
+    "desc_key": "ach_ach_research_09_desc",
+    "name_ko": "왕립 대학자 9",
+    "name_en": "Royal Grand Scholar 9",
+    "metric": "research_completed",
+    "threshold": 75,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_research_10",
+    "name_key": "ach_ach_research_10_name",
+    "desc_key": "ach_ach_research_10_desc",
+    "name_ko": "왕립 대학자 10",
+    "name_en": "Royal Grand Scholar 10",
+    "metric": "research_completed",
+    "threshold": 88,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_research_11",
+    "name_key": "ach_ach_research_11_name",
+    "desc_key": "ach_ach_research_11_desc",
+    "name_ko": "왕립 대학자 11",
+    "name_en": "Royal Grand Scholar 11",
+    "metric": "research_completed",
+    "threshold": 98,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_research_12",
+    "name_key": "ach_ach_research_12_name",
+    "desc_key": "ach_ach_research_12_desc",
+    "name_ko": "왕립 대학자 12",
+    "name_en": "Royal Grand Scholar 12",
+    "metric": "research_completed",
+    "threshold": 108,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  },
+  {
+    "id": "ach_augment_01",
+    "name_key": "ach_ach_augment_01_name",
+    "desc_key": "ach_ach_augment_01_desc",
+    "name_ko": "운명의 증강 선택자 1",
+    "name_en": "Master of Augments 1",
+    "metric": "augments_selected",
+    "threshold": 1,
+    "rewards": {
+      "gold": 150,
+      "fame": 2
+    }
+  },
+  {
+    "id": "ach_augment_02",
+    "name_key": "ach_ach_augment_02_name",
+    "desc_key": "ach_ach_augment_02_desc",
+    "name_ko": "운명의 증강 선택자 2",
+    "name_en": "Master of Augments 2",
+    "metric": "augments_selected",
+    "threshold": 2,
+    "rewards": {
+      "gold": 600,
+      "fame": 4
+    }
+  },
+  {
+    "id": "ach_augment_03",
+    "name_key": "ach_ach_augment_03_name",
+    "desc_key": "ach_ach_augment_03_desc",
+    "name_ko": "운명의 증강 선택자 3",
+    "name_en": "Master of Augments 3",
+    "metric": "augments_selected",
+    "threshold": 4,
+    "rewards": {
+      "gold": 1350,
+      "fame": 6
+    }
+  },
+  {
+    "id": "ach_augment_04",
+    "name_key": "ach_ach_augment_04_name",
+    "desc_key": "ach_ach_augment_04_desc",
+    "name_ko": "운명의 증강 선택자 4",
+    "name_en": "Master of Augments 4",
+    "metric": "augments_selected",
+    "threshold": 6,
+    "rewards": {
+      "gold": 2400,
+      "fame": 8
+    }
+  },
+  {
+    "id": "ach_augment_05",
+    "name_key": "ach_ach_augment_05_name",
+    "desc_key": "ach_ach_augment_05_desc",
+    "name_ko": "운명의 증강 선택자 5",
+    "name_en": "Master of Augments 5",
+    "metric": "augments_selected",
+    "threshold": 9,
+    "rewards": {
+      "gold": 3750,
+      "fame": 10
+    }
+  },
+  {
+    "id": "ach_augment_06",
+    "name_key": "ach_ach_augment_06_name",
+    "desc_key": "ach_ach_augment_06_desc",
+    "name_ko": "운명의 증강 선택자 6",
+    "name_en": "Master of Augments 6",
+    "metric": "augments_selected",
+    "threshold": 12,
+    "rewards": {
+      "gold": 5400,
+      "fame": 12
+    }
+  },
+  {
+    "id": "ach_augment_07",
+    "name_key": "ach_ach_augment_07_name",
+    "desc_key": "ach_ach_augment_07_desc",
+    "name_ko": "운명의 증강 선택자 7",
+    "name_en": "Master of Augments 7",
+    "metric": "augments_selected",
+    "threshold": 16,
+    "rewards": {
+      "gold": 7350,
+      "fame": 14
+    }
+  },
+  {
+    "id": "ach_augment_08",
+    "name_key": "ach_ach_augment_08_name",
+    "desc_key": "ach_ach_augment_08_desc",
+    "name_ko": "운명의 증강 선택자 8",
+    "name_en": "Master of Augments 8",
+    "metric": "augments_selected",
+    "threshold": 20,
+    "rewards": {
+      "gold": 9600,
+      "fame": 16
+    }
+  },
+  {
+    "id": "ach_augment_09",
+    "name_key": "ach_ach_augment_09_name",
+    "desc_key": "ach_ach_augment_09_desc",
+    "name_ko": "운명의 증강 선택자 9",
+    "name_en": "Master of Augments 9",
+    "metric": "augments_selected",
+    "threshold": 25,
+    "rewards": {
+      "gold": 12150,
+      "fame": 18
+    }
+  },
+  {
+    "id": "ach_augment_10",
+    "name_key": "ach_ach_augment_10_name",
+    "desc_key": "ach_ach_augment_10_desc",
+    "name_ko": "운명의 증강 선택자 10",
+    "name_en": "Master of Augments 10",
+    "metric": "augments_selected",
+    "threshold": 30,
+    "rewards": {
+      "gold": 15000,
+      "fame": 20
+    }
+  },
+  {
+    "id": "ach_augment_11",
+    "name_key": "ach_ach_augment_11_name",
+    "desc_key": "ach_ach_augment_11_desc",
+    "name_ko": "운명의 증강 선택자 11",
+    "name_en": "Master of Augments 11",
+    "metric": "augments_selected",
+    "threshold": 40,
+    "rewards": {
+      "gold": 18150,
+      "fame": 22
+    }
+  },
+  {
+    "id": "ach_augment_12",
+    "name_key": "ach_ach_augment_12_name",
+    "desc_key": "ach_ach_augment_12_desc",
+    "name_ko": "운명의 증강 선택자 12",
+    "name_en": "Master of Augments 12",
+    "metric": "augments_selected",
+    "threshold": 50,
+    "rewards": {
+      "gold": 21600,
+      "fame": 24
+    }
+  }
+]

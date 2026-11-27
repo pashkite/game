@@ -1,0 +1,123 @@
+keys,ko,en,_notes
+chron_law_enacted,왕국 법률 제정,Kingdom Law Enacted,chronicle
+chron_national_treasure,전설 국보 등재,Legendary National Treasure Designated,chronicle
+chron_stage_10,대륙 강철 제국 선포!,Proclamation of the Continental Steel Empire!,chronicle
+chron_stage_11,고대 문명과 초월 시대 개막!,Dawn of the Ancient & Transcendent Era!,chronicle
+chron_stage_2,첫 모험가 파티 결성,First Adventurer Party Formed,chronicle
+chron_stage_3,모험가 길드 창설,Adventurer Guild Founded,chronicle
+chron_stage_4,페르나리아 상단 출범,Pernaria Caravan Established,chronicle
+chron_stage_5,마을 병원 개원,Village Hospital Opened,chronicle
+chron_stage_6,철로 마을 번영 선언,Ironhearth Village Flourishes,chronicle
+chron_stage_7,성벽 도시 승격,Elevated to Walled City,chronicle
+chron_stage_8,강철 영지 봉토 선포,Steel Fiefdom Proclaimed,chronicle
+chron_stage_9,강철의 왕국 건국!,Founding of the Kingdom of Steel!,chronicle
+chron_succession,가문 계승과 새 시대,Family Succession & New Generation,chronicle
+chron_world_event,대륙 세계 사건 기록,Continental World Event Recorded,chronicle
+ev_ev_disaster_06_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_06_name,페르나리아 자연 재난 #6,Pernaria Natural Disaster #6,disaster
+ev_ev_disaster_12_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_12_name,페르나리아 자연 재난 #12,Pernaria Natural Disaster #12,disaster
+ev_ev_disaster_18_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_18_name,페르나리아 자연 재난 #18,Pernaria Natural Disaster #18,disaster
+ev_ev_disaster_24_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_24_name,페르나리아 자연 재난 #24,Pernaria Natural Disaster #24,disaster
+ev_ev_disaster_30_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_30_name,페르나리아 자연 재난 #30,Pernaria Natural Disaster #30,disaster
+ev_ev_disaster_36_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_36_name,페르나리아 자연 재난 #36,Pernaria Natural Disaster #36,disaster
+ev_ev_disaster_42_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_42_name,페르나리아 자연 재난 #42,Pernaria Natural Disaster #42,disaster
+ev_ev_disaster_48_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_48_name,페르나리아 자연 재난 #48,Pernaria Natural Disaster #48,disaster
+ev_ev_disaster_54_desc,대륙 전역에 자연 재난이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Natural Disaster sweeps across Pernaria, shifting trade prices and multi-industry yields.",disaster
+ev_ev_disaster_54_name,페르나리아 자연 재난 #54,Pernaria Natural Disaster #54,disaster
+ev_ev_economic_02_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_02_name,페르나리아 경제 호황 #2,Pernaria Trade Boom #2,economic
+ev_ev_economic_08_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_08_name,페르나리아 경제 호황 #8,Pernaria Trade Boom #8,economic
+ev_ev_economic_14_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_14_name,페르나리아 경제 호황 #14,Pernaria Trade Boom #14,economic
+ev_ev_economic_20_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_20_name,페르나리아 경제 호황 #20,Pernaria Trade Boom #20,economic
+ev_ev_economic_26_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_26_name,페르나리아 경제 호황 #26,Pernaria Trade Boom #26,economic
+ev_ev_economic_32_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_32_name,페르나리아 경제 호황 #32,Pernaria Trade Boom #32,economic
+ev_ev_economic_38_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_38_name,페르나리아 경제 호황 #38,Pernaria Trade Boom #38,economic
+ev_ev_economic_44_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_44_name,페르나리아 경제 호황 #44,Pernaria Trade Boom #44,economic
+ev_ev_economic_50_desc,대륙 전역에 경제 호황이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Trade Boom sweeps across Pernaria, shifting trade prices and multi-industry yields.",economic
+ev_ev_economic_50_name,페르나리아 경제 호황 #50,Pernaria Trade Boom #50,economic
+ev_ev_festival_01_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_01_name,페르나리아 축제 #1,Pernaria Festival #1,festival
+ev_ev_festival_07_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_07_name,페르나리아 축제 #7,Pernaria Festival #7,festival
+ev_ev_festival_13_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_13_name,페르나리아 축제 #13,Pernaria Festival #13,festival
+ev_ev_festival_19_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_19_name,페르나리아 축제 #19,Pernaria Festival #19,festival
+ev_ev_festival_25_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_25_name,페르나리아 축제 #25,Pernaria Festival #25,festival
+ev_ev_festival_31_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_31_name,페르나리아 축제 #31,Pernaria Festival #31,festival
+ev_ev_festival_37_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_37_name,페르나리아 축제 #37,Pernaria Festival #37,festival
+ev_ev_festival_43_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_43_name,페르나리아 축제 #43,Pernaria Festival #43,festival
+ev_ev_festival_49_desc,대륙 전역에 축제이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Festival sweeps across Pernaria, shifting trade prices and multi-industry yields.",festival
+ev_ev_festival_49_name,페르나리아 축제 #49,Pernaria Festival #49,festival
+ev_ev_harvest_03_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_03_name,페르나리아 대풍년 #3,Pernaria Bountiful Harvest #3,harvest
+ev_ev_harvest_09_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_09_name,페르나리아 대풍년 #9,Pernaria Bountiful Harvest #9,harvest
+ev_ev_harvest_15_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_15_name,페르나리아 대풍년 #15,Pernaria Bountiful Harvest #15,harvest
+ev_ev_harvest_21_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_21_name,페르나리아 대풍년 #21,Pernaria Bountiful Harvest #21,harvest
+ev_ev_harvest_27_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_27_name,페르나리아 대풍년 #27,Pernaria Bountiful Harvest #27,harvest
+ev_ev_harvest_33_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_33_name,페르나리아 대풍년 #33,Pernaria Bountiful Harvest #33,harvest
+ev_ev_harvest_39_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_39_name,페르나리아 대풍년 #39,Pernaria Bountiful Harvest #39,harvest
+ev_ev_harvest_45_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_45_name,페르나리아 대풍년 #45,Pernaria Bountiful Harvest #45,harvest
+ev_ev_harvest_51_desc,대륙 전역에 대풍년이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Bountiful Harvest sweeps across Pernaria, shifting trade prices and multi-industry yields.",harvest
+ev_ev_harvest_51_name,페르나리아 대풍년 #51,Pernaria Bountiful Harvest #51,harvest
+ev_ev_invasion_05_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_05_name,페르나리아 몬스터 침공 #5,Pernaria Monster Invasion #5,invasion
+ev_ev_invasion_11_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_11_name,페르나리아 몬스터 침공 #11,Pernaria Monster Invasion #11,invasion
+ev_ev_invasion_17_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_17_name,페르나리아 몬스터 침공 #17,Pernaria Monster Invasion #17,invasion
+ev_ev_invasion_23_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_23_name,페르나리아 몬스터 침공 #23,Pernaria Monster Invasion #23,invasion
+ev_ev_invasion_29_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_29_name,페르나리아 몬스터 침공 #29,Pernaria Monster Invasion #29,invasion
+ev_ev_invasion_35_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_35_name,페르나리아 몬스터 침공 #35,Pernaria Monster Invasion #35,invasion
+ev_ev_invasion_41_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_41_name,페르나리아 몬스터 침공 #41,Pernaria Monster Invasion #41,invasion
+ev_ev_invasion_47_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_47_name,페르나리아 몬스터 침공 #47,Pernaria Monster Invasion #47,invasion
+ev_ev_invasion_53_desc,대륙 전역에 몬스터 침공이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Monster Invasion sweeps across Pernaria, shifting trade prices and multi-industry yields.",invasion
+ev_ev_invasion_53_name,페르나리아 몬스터 침공 #53,Pernaria Monster Invasion #53,invasion
+ev_ev_war_04_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_04_name,페르나리아 국경 분쟁 #4,Pernaria Border Conflict #4,war
+ev_ev_war_10_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_10_name,페르나리아 국경 분쟁 #10,Pernaria Border Conflict #10,war
+ev_ev_war_16_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_16_name,페르나리아 국경 분쟁 #16,Pernaria Border Conflict #16,war
+ev_ev_war_22_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_22_name,페르나리아 국경 분쟁 #22,Pernaria Border Conflict #22,war
+ev_ev_war_28_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_28_name,페르나리아 국경 분쟁 #28,Pernaria Border Conflict #28,war
+ev_ev_war_34_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_34_name,페르나리아 국경 분쟁 #34,Pernaria Border Conflict #34,war
+ev_ev_war_40_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_40_name,페르나리아 국경 분쟁 #40,Pernaria Border Conflict #40,war
+ev_ev_war_46_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_46_name,페르나리아 국경 분쟁 #46,Pernaria Border Conflict #46,war
+ev_ev_war_52_desc,대륙 전역에 국경 분쟁이(가) 발생해 무역 시세와 여러 산업에 영향을 미칩니다.,"Border Conflict sweeps across Pernaria, shifting trade prices and multi-industry yields.",war
+ev_ev_war_52_name,페르나리아 국경 분쟁 #52,Pernaria Border Conflict #52,war

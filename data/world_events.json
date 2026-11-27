@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ev_festival_01",
+    "name_key": "ev_ev_festival_01_name",
+    "desc_key": "ev_ev_festival_01_desc",
+    "name_ko": "페르나리아 축제 #1",
+    "name_en": "Pernaria Festival #1",
+    "category": "festival",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_02",
+    "name_key": "ev_ev_economic_02_name",
+    "desc_key": "ev_ev_economic_02_desc",
+    "name_ko": "페르나리아 경제 호황 #2",
+    "name_en": "Pernaria Trade Boom #2",
+    "category": "economic",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_03",
+    "name_key": "ev_ev_harvest_03_name",
+    "desc_key": "ev_ev_harvest_03_desc",
+    "name_ko": "페르나리아 대풍년 #3",
+    "name_en": "Pernaria Bountiful Harvest #3",
+    "category": "harvest",
+    "duration_sec": 210.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_04",
+    "name_key": "ev_ev_war_04_name",
+    "desc_key": "ev_ev_war_04_desc",
+    "name_ko": "페르나리아 국경 분쟁 #4",
+    "name_en": "Pernaria Border Conflict #4",
+    "category": "war",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_05",
+    "name_key": "ev_ev_invasion_05_name",
+    "desc_key": "ev_ev_invasion_05_desc",
+    "name_ko": "페르나리아 몬스터 침공 #5",
+    "name_en": "Pernaria Monster Invasion #5",
+    "category": "invasion",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_06",
+    "name_key": "ev_ev_disaster_06_name",
+    "desc_key": "ev_ev_disaster_06_desc",
+    "name_ko": "페르나리아 자연 재난 #6",
+    "name_en": "Pernaria Natural Disaster #6",
+    "category": "disaster",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.4
+  },
+  {
+    "id": "ev_festival_07",
+    "name_key": "ev_ev_festival_07_name",
+    "desc_key": "ev_ev_festival_07_desc",
+    "name_ko": "페르나리아 축제 #7",
+    "name_en": "Pernaria Festival #7",
+    "category": "festival",
+    "duration_sec": 210.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_08",
+    "name_key": "ev_ev_economic_08_name",
+    "desc_key": "ev_ev_economic_08_desc",
+    "name_ko": "페르나리아 경제 호황 #8",
+    "name_en": "Pernaria Trade Boom #8",
+    "category": "economic",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_09",
+    "name_key": "ev_ev_harvest_09_name",
+    "desc_key": "ev_ev_harvest_09_desc",
+    "name_ko": "페르나리아 대풍년 #9",
+    "name_en": "Pernaria Bountiful Harvest #9",
+    "category": "harvest",
+    "duration_sec": 150.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_10",
+    "name_key": "ev_ev_war_10_name",
+    "desc_key": "ev_ev_war_10_desc",
+    "name_ko": "페르나리아 국경 분쟁 #10",
+    "name_en": "Pernaria Border Conflict #10",
+    "category": "war",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_11",
+    "name_key": "ev_ev_invasion_11_name",
+    "desc_key": "ev_ev_invasion_11_desc",
+    "name_ko": "페르나리아 몬스터 침공 #11",
+    "name_en": "Pernaria Monster Invasion #11",
+    "category": "invasion",
+    "duration_sec": 210.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_12",
+    "name_key": "ev_ev_disaster_12_name",
+    "desc_key": "ev_ev_disaster_12_desc",
+    "name_ko": "페르나리아 자연 재난 #12",
+    "name_en": "Pernaria Natural Disaster #12",
+    "category": "disaster",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.4
+  },
+  {
+    "id": "ev_festival_13",
+    "name_key": "ev_ev_festival_13_name",
+    "desc_key": "ev_ev_festival_13_desc",
+    "name_ko": "페르나리아 축제 #13",
+    "name_en": "Pernaria Festival #13",
+    "category": "festival",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_14",
+    "name_key": "ev_ev_economic_14_name",
+    "desc_key": "ev_ev_economic_14_desc",
+    "name_ko": "페르나리아 경제 호황 #14",
+    "name_en": "Pernaria Trade Boom #14",
+    "category": "economic",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_15",
+    "name_key": "ev_ev_harvest_15_name",
+    "desc_key": "ev_ev_harvest_15_desc",
+    "name_ko": "페르나리아 대풍년 #15",
+    "name_en": "Pernaria Bountiful Harvest #15",
+    "category": "harvest",
+    "duration_sec": 210.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_16",
+    "name_key": "ev_ev_war_16_name",
+    "desc_key": "ev_ev_war_16_desc",
+    "name_ko": "페르나리아 국경 분쟁 #16",
+    "name_en": "Pernaria Border Conflict #16",
+    "category": "war",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_17",
+    "name_key": "ev_ev_invasion_17_name",
+    "desc_key": "ev_ev_invasion_17_desc",
+    "name_ko": "페르나리아 몬스터 침공 #17",
+    "name_en": "Pernaria Monster Invasion #17",
+    "category": "invasion",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_18",
+    "name_key": "ev_ev_disaster_18_name",
+    "desc_key": "ev_ev_disaster_18_desc",
+    "name_ko": "페르나리아 자연 재난 #18",
+    "name_en": "Pernaria Natural Disaster #18",
+    "category": "disaster",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.4
+  },
+  {
+    "id": "ev_festival_19",
+    "name_key": "ev_ev_festival_19_name",
+    "desc_key": "ev_ev_festival_19_desc",
+    "name_ko": "페르나리아 축제 #19",
+    "name_en": "Pernaria Festival #19",
+    "category": "festival",
+    "duration_sec": 210.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_20",
+    "name_key": "ev_ev_economic_20_name",
+    "desc_key": "ev_ev_economic_20_desc",
+    "name_ko": "페르나리아 경제 호황 #20",
+    "name_en": "Pernaria Trade Boom #20",
+    "category": "economic",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_21",
+    "name_key": "ev_ev_harvest_21_name",
+    "desc_key": "ev_ev_harvest_21_desc",
+    "name_ko": "페르나리아 대풍년 #21",
+    "name_en": "Pernaria Bountiful Harvest #21",
+    "category": "harvest",
+    "duration_sec": 150.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_22",
+    "name_key": "ev_ev_war_22_name",
+    "desc_key": "ev_ev_war_22_desc",
+    "name_ko": "페르나리아 국경 분쟁 #22",
+    "name_en": "Pernaria Border Conflict #22",
+    "category": "war",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_23",
+    "name_key": "ev_ev_invasion_23_name",
+    "desc_key": "ev_ev_invasion_23_desc",
+    "name_ko": "페르나리아 몬스터 침공 #23",
+    "name_en": "Pernaria Monster Invasion #23",
+    "category": "invasion",
+    "duration_sec": 210.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_24",
+    "name_key": "ev_ev_disaster_24_name",
+    "desc_key": "ev_ev_disaster_24_desc",
+    "name_ko": "페르나리아 자연 재난 #24",
+    "name_en": "Pernaria Natural Disaster #24",
+    "category": "disaster",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.4
+  },
+  {
+    "id": "ev_festival_25",
+    "name_key": "ev_ev_festival_25_name",
+    "desc_key": "ev_ev_festival_25_desc",
+    "name_ko": "페르나리아 축제 #25",
+    "name_en": "Pernaria Festival #25",
+    "category": "festival",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_26",
+    "name_key": "ev_ev_economic_26_name",
+    "desc_key": "ev_ev_economic_26_desc",
+    "name_ko": "페르나리아 경제 호황 #26",
+    "name_en": "Pernaria Trade Boom #26",
+    "category": "economic",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_27",
+    "name_key": "ev_ev_harvest_27_name",
+    "desc_key": "ev_ev_harvest_27_desc",
+    "name_ko": "페르나리아 대풍년 #27",
+    "name_en": "Pernaria Bountiful Harvest #27",
+    "category": "harvest",
+    "duration_sec": 210.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_28",
+    "name_key": "ev_ev_war_28_name",
+    "desc_key": "ev_ev_war_28_desc",
+    "name_ko": "페르나리아 국경 분쟁 #28",
+    "name_en": "Pernaria Border Conflict #28",
+    "category": "war",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_29",
+    "name_key": "ev_ev_invasion_29_name",
+    "desc_key": "ev_ev_invasion_29_desc",
+    "name_ko": "페르나리아 몬스터 침공 #29",
+    "name_en": "Pernaria Monster Invasion #29",
+    "category": "invasion",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_30",
+    "name_key": "ev_ev_disaster_30_name",
+    "desc_key": "ev_ev_disaster_30_desc",
+    "name_ko": "페르나리아 자연 재난 #30",
+    "name_en": "Pernaria Natural Disaster #30",
+    "category": "disaster",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.4
+  },
+  {
+    "id": "ev_festival_31",
+    "name_key": "ev_ev_festival_31_name",
+    "desc_key": "ev_ev_festival_31_desc",
+    "name_ko": "페르나리아 축제 #31",
+    "name_en": "Pernaria Festival #31",
+    "category": "festival",
+    "duration_sec": 210.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_32",
+    "name_key": "ev_ev_economic_32_name",
+    "desc_key": "ev_ev_economic_32_desc",
+    "name_ko": "페르나리아 경제 호황 #32",
+    "name_en": "Pernaria Trade Boom #32",
+    "category": "economic",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_33",
+    "name_key": "ev_ev_harvest_33_name",
+    "desc_key": "ev_ev_harvest_33_desc",
+    "name_ko": "페르나리아 대풍년 #33",
+    "name_en": "Pernaria Bountiful Harvest #33",
+    "category": "harvest",
+    "duration_sec": 150.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_34",
+    "name_key": "ev_ev_war_34_name",
+    "desc_key": "ev_ev_war_34_desc",
+    "name_ko": "페르나리아 국경 분쟁 #34",
+    "name_en": "Pernaria Border Conflict #34",
+    "category": "war",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_35",
+    "name_key": "ev_ev_invasion_35_name",
+    "desc_key": "ev_ev_invasion_35_desc",
+    "name_ko": "페르나리아 몬스터 침공 #35",
+    "name_en": "Pernaria Monster Invasion #35",
+    "category": "invasion",
+    "duration_sec": 210.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_36",
+    "name_key": "ev_ev_disaster_36_name",
+    "desc_key": "ev_ev_disaster_36_desc",
+    "name_ko": "페르나리아 자연 재난 #36",
+    "name_en": "Pernaria Natural Disaster #36",
+    "category": "disaster",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.4
+  },
+  {
+    "id": "ev_festival_37",
+    "name_key": "ev_ev_festival_37_name",
+    "desc_key": "ev_ev_festival_37_desc",
+    "name_ko": "페르나리아 축제 #37",
+    "name_en": "Pernaria Festival #37",
+    "category": "festival",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_38",
+    "name_key": "ev_ev_economic_38_name",
+    "desc_key": "ev_ev_economic_38_desc",
+    "name_ko": "페르나리아 경제 호황 #38",
+    "name_en": "Pernaria Trade Boom #38",
+    "category": "economic",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_39",
+    "name_key": "ev_ev_harvest_39_name",
+    "desc_key": "ev_ev_harvest_39_desc",
+    "name_ko": "페르나리아 대풍년 #39",
+    "name_en": "Pernaria Bountiful Harvest #39",
+    "category": "harvest",
+    "duration_sec": 210.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_40",
+    "name_key": "ev_ev_war_40_name",
+    "desc_key": "ev_ev_war_40_desc",
+    "name_ko": "페르나리아 국경 분쟁 #40",
+    "name_en": "Pernaria Border Conflict #40",
+    "category": "war",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_41",
+    "name_key": "ev_ev_invasion_41_name",
+    "desc_key": "ev_ev_invasion_41_desc",
+    "name_ko": "페르나리아 몬스터 침공 #41",
+    "name_en": "Pernaria Monster Invasion #41",
+    "category": "invasion",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_42",
+    "name_key": "ev_ev_disaster_42_name",
+    "desc_key": "ev_ev_disaster_42_desc",
+    "name_ko": "페르나리아 자연 재난 #42",
+    "name_en": "Pernaria Natural Disaster #42",
+    "category": "disaster",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.4
+  },
+  {
+    "id": "ev_festival_43",
+    "name_key": "ev_ev_festival_43_name",
+    "desc_key": "ev_ev_festival_43_desc",
+    "name_ko": "페르나리아 축제 #43",
+    "name_en": "Pernaria Festival #43",
+    "category": "festival",
+    "duration_sec": 210.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_44",
+    "name_key": "ev_ev_economic_44_name",
+    "desc_key": "ev_ev_economic_44_desc",
+    "name_ko": "페르나리아 경제 호황 #44",
+    "name_en": "Pernaria Trade Boom #44",
+    "category": "economic",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_45",
+    "name_key": "ev_ev_harvest_45_name",
+    "desc_key": "ev_ev_harvest_45_desc",
+    "name_ko": "페르나리아 대풍년 #45",
+    "name_en": "Pernaria Bountiful Harvest #45",
+    "category": "harvest",
+    "duration_sec": 150.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_46",
+    "name_key": "ev_ev_war_46_name",
+    "desc_key": "ev_ev_war_46_desc",
+    "name_ko": "페르나리아 국경 분쟁 #46",
+    "name_en": "Pernaria Border Conflict #46",
+    "category": "war",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_47",
+    "name_key": "ev_ev_invasion_47_name",
+    "desc_key": "ev_ev_invasion_47_desc",
+    "name_ko": "페르나리아 몬스터 침공 #47",
+    "name_en": "Pernaria Monster Invasion #47",
+    "category": "invasion",
+    "duration_sec": 210.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_48",
+    "name_key": "ev_ev_disaster_48_name",
+    "desc_key": "ev_ev_disaster_48_desc",
+    "name_ko": "페르나리아 자연 재난 #48",
+    "name_en": "Pernaria Natural Disaster #48",
+    "category": "disaster",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.4
+  },
+  {
+    "id": "ev_festival_49",
+    "name_key": "ev_ev_festival_49_name",
+    "desc_key": "ev_ev_festival_49_desc",
+    "name_ko": "페르나리아 축제 #49",
+    "name_en": "Pernaria Festival #49",
+    "category": "festival",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.25
+  },
+  {
+    "id": "ev_economic_50",
+    "name_key": "ev_ev_economic_50_name",
+    "desc_key": "ev_ev_economic_50_desc",
+    "name_ko": "페르나리아 경제 호황 #50",
+    "name_en": "Pernaria Trade Boom #50",
+    "category": "economic",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.35
+  },
+  {
+    "id": "ev_harvest_51",
+    "name_key": "ev_ev_harvest_51_name",
+    "desc_key": "ev_ev_harvest_51_desc",
+    "name_ko": "페르나리아 대풍년 #51",
+    "name_en": "Pernaria Bountiful Harvest #51",
+    "category": "harvest",
+    "duration_sec": 210.0,
+    "trade_price_mult": 0.85
+  },
+  {
+    "id": "ev_war_52",
+    "name_key": "ev_ev_war_52_name",
+    "desc_key": "ev_ev_war_52_desc",
+    "name_ko": "페르나리아 국경 분쟁 #52",
+    "name_en": "Pernaria Border Conflict #52",
+    "category": "war",
+    "duration_sec": 120.0,
+    "trade_price_mult": 1.45
+  },
+  {
+    "id": "ev_invasion_53",
+    "name_key": "ev_ev_invasion_53_name",
+    "desc_key": "ev_ev_invasion_53_desc",
+    "name_ko": "페르나리아 몬스터 침공 #53",
+    "name_en": "Pernaria Monster Invasion #53",
+    "category": "invasion",
+    "duration_sec": 150.0,
+    "trade_price_mult": 1.3
+  },
+  {
+    "id": "ev_disaster_54",
+    "name_key": "ev_ev_disaster_54_name",
+    "desc_key": "ev_ev_disaster_54_desc",
+    "name_ko": "페르나리아 자연 재난 #54",
+    "name_en": "Pernaria Natural Disaster #54",
+    "category": "disaster",
+    "duration_sec": 180.0,
+    "trade_price_mult": 1.4
+  }
+]

@@ -1,0 +1,654 @@
+keys,ko,en,_notes
+bld_bld_adventurer_guild_desc,모험가 길드관 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Adventurer Guildhall — Village structure advancing realm production and capabilities.,building
+bld_bld_adventurer_guild_name,모험가 길드관,Adventurer Guildhall,building
+bld_bld_aether_reactor_desc,고대 에테르 노심 — 영토와 국가의 생산 및 역량을 발전시키는 empire 건축물입니다.,Ancient Aether Core — Empire structure advancing realm production and capabilities.,building
+bld_bld_aether_reactor_name,고대 에테르 노심,Ancient Aether Core,building
+bld_bld_astral_observatory_desc,성광 천문 관측소 — 영토와 국가의 생산 및 역량을 발전시키는 transcendent 건축물입니다.,Astral Observatory — Transcendent structure advancing realm production and capabilities.,building
+bld_bld_astral_observatory_name,성광 천문 관측소,Astral Observatory,building
+bld_bld_border_watchtower_desc,국경 망루 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Border Watchtower — Fief structure advancing realm production and capabilities.,building
+bld_bld_border_watchtower_name,국경 망루,Border Watchtower,building
+bld_bld_caravan_stable_desc,상단 마구간 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Caravan Stable — Village structure advancing realm production and capabilities.,building
+bld_bld_caravan_stable_name,상단 마구간,Caravan Stable,building
+bld_bld_cathedral_of_steel_desc,강철과 빛의 대성당 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,Cathedral of Steel & Light — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_cathedral_of_steel_name,강철과 빛의 대성당,Cathedral of Steel & Light,building
+bld_bld_chrono_archive_desc,영원 연대기 기록관 — 영토와 국가의 생산 및 역량을 발전시키는 transcendent 건축물입니다.,Chrono Archive — Transcendent structure advancing realm production and capabilities.,building
+bld_bld_chrono_archive_name,영원 연대기 기록관,Chrono Archive,building
+bld_bld_city_bank_desc,길드 은행 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,Guild Bank — City structure advancing realm production and capabilities.,building
+bld_bld_city_bank_name,길드 은행,Guild Bank,building
+bld_bld_city_hall_desc,시청 행정관 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,City Administration Hall — City structure advancing realm production and capabilities.,building
+bld_bld_city_hall_name,시청 행정관,City Administration Hall,building
+bld_bld_commercial_district_desc,상업 지구 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,Commercial District — City structure advancing realm production and capabilities.,building
+bld_bld_commercial_district_name,상업 지구,Commercial District,building
+bld_bld_continental_exchange_desc,대륙 중앙 거래소 — 영토와 국가의 생산 및 역량을 발전시키는 empire 건축물입니다.,Continental Exchange — Empire structure advancing realm production and capabilities.,building
+bld_bld_continental_exchange_name,대륙 중앙 거래소,Continental Exchange,building
+bld_bld_court_apothecary_desc,영지 약초원 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Fief Court Apothecary — Fief structure advancing realm production and capabilities.,building
+bld_bld_court_apothecary_name,영지 약초원,Fief Court Apothecary,building
+bld_bld_deep_mithril_mine_desc,미스릴 대광산 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Deep Mithril Mine — Fief structure advancing realm production and capabilities.,building
+bld_bld_deep_mithril_mine_name,미스릴 대광산,Deep Mithril Mine,building
+bld_bld_diplomacy_embassy_desc,국제 외교관 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,International Embassy — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_diplomacy_embassy_name,국제 외교관,International Embassy,building
+bld_bld_fief_granary_desc,대영지 곡창 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Fief Grand Granary — Fief structure advancing realm production and capabilities.,building
+bld_bld_fief_granary_name,대영지 곡창,Fief Grand Granary,building
+bld_bld_fief_keep_desc,영주 요새 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Lord's Keep — Fief structure advancing realm production and capabilities.,building
+bld_bld_fief_keep_name,영주 요새,Lord's Keep,building
+bld_bld_forge_workshop_desc,대장간 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Blacksmith Forge — Village structure advancing realm production and capabilities.,building
+bld_bld_forge_workshop_name,대장간,Blacksmith Forge,building
+bld_bld_garrison_barracks_desc,영지 병영 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Fief Garrison Barracks — Fief structure advancing realm production and capabilities.,building
+bld_bld_garrison_barracks_name,영지 병영,Fief Garrison Barracks,building
+bld_bld_granary_warehouse_desc,중앙 창고 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Central Warehouse — Village structure advancing realm production and capabilities.,building
+bld_bld_granary_warehouse_name,중앙 창고,Central Warehouse,building
+bld_bld_grand_bazaar_desc,대바자르 경매장 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,Grand Bazaar Hall — City structure advancing realm production and capabilities.,building
+bld_bld_grand_bazaar_name,대바자르 경매장,Grand Bazaar Hall,building
+bld_bld_grand_port_desc,국제 무역 대항만 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,International Grand Port — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_grand_port_name,국제 무역 대항만,International Grand Port,building
+bld_bld_herb_garden_desc,약초 농원 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Herb Garden — Village structure advancing realm production and capabilities.,building
+bld_bld_herb_garden_name,약초 농원,Herb Garden,building
+bld_bld_high_court_desc,왕국 대법원 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,Kingdom High Court — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_high_court_name,왕국 대법원,Kingdom High Court,building
+bld_bld_imperial_legion_fort_desc,제국 근위 요새 — 영토와 국가의 생산 및 역량을 발전시키는 empire 건축물입니다.,Imperial Legion Fortress — Empire structure advancing realm production and capabilities.,building
+bld_bld_imperial_legion_fort_name,제국 근위 요새,Imperial Legion Fortress,building
+bld_bld_imperial_palace_desc,대륙 제국 황궁 — 영토와 국가의 생산 및 역량을 발전시키는 empire 건축물입니다.,Continental Imperial Palace — Empire structure advancing realm production and capabilities.,building
+bld_bld_imperial_palace_name,대륙 제국 황궁,Continental Imperial Palace,building
+bld_bld_industrial_district_desc,산업 공방 지구 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,Industrial District — City structure advancing realm production and capabilities.,building
+bld_bld_industrial_district_name,산업 공방 지구,Industrial District,building
+bld_bld_iron_mine_desc,철광산 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Iron Mine — Village structure advancing realm production and capabilities.,building
+bld_bld_iron_mine_name,철광산,Iron Mine,building
+bld_bld_knight_order_hq_desc,기사단 본부 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Knight Order HQ — Fief structure advancing realm production and capabilities.,building
+bld_bld_knight_order_hq_name,기사단 본부,Knight Order HQ,building
+bld_bld_lumber_camp_desc,벌목장 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Lumber Camp — Village structure advancing realm production and capabilities.,building
+bld_bld_lumber_camp_name,벌목장,Lumber Camp,building
+bld_bld_mana_refinery_desc,마석 정제탑 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,Mana Stone Refinery — City structure advancing realm production and capabilities.,building
+bld_bld_mana_refinery_name,마석 정제탑,Mana Stone Refinery,building
+bld_bld_medical_district_desc,의료 지구 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,Medical District — City structure advancing realm production and capabilities.,building
+bld_bld_medical_district_name,의료 지구,Medical District,building
+bld_bld_national_treasury_desc,국보 전당 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,National Treasure Hall — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_national_treasury_name,국보 전당,National Treasure Hall,building
+bld_bld_noble_manor_desc,귀족 회관 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Noble Manor Hall — Fief structure advancing realm production and capabilities.,building
+bld_bld_noble_manor_name,귀족 회관,Noble Manor Hall,building
+bld_bld_paved_roads_desc,석재 포장 도로망 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,Paved Stone Roads — City structure advancing realm production and capabilities.,building
+bld_bld_paved_roads_name,석재 포장 도로망,Paved Stone Roads,building
+bld_bld_research_institute_desc,도시 연구소 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,City Research Institute — City structure advancing realm production and capabilities.,building
+bld_bld_research_institute_name,도시 연구소,City Research Institute,building
+bld_bld_royal_academy_desc,왕립 대아카데미 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,Royal Grand Academy — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_royal_academy_name,왕립 대아카데미,Royal Grand Academy,building
+bld_bld_royal_armory_desc,왕국 대병기창 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,Royal Grand Armory — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_royal_armory_name,왕국 대병기창,Royal Grand Armory,building
+bld_bld_royal_castle_desc,강철 왕국 왕성 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,Steel Kingdom Castle — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_royal_castle_name,강철 왕국 왕성,Steel Kingdom Castle,building
+bld_bld_royal_forestry_desc,영지 임업국 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Fief Forestry Bureau — Fief structure advancing realm production and capabilities.,building
+bld_bld_royal_forestry_name,영지 임업국,Fief Forestry Bureau,building
+bld_bld_royal_forge_desc,왕실 대제련소 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,Royal Grand Foundry — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_royal_forge_name,왕실 대제련소,Royal Grand Foundry,building
+bld_bld_royal_guild_citadel_desc,왕립 모험가 성채 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,Royal Adventurer Citadel — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_royal_guild_citadel_name,왕립 모험가 성채,Royal Adventurer Citadel,building
+bld_bld_royal_medical_center_desc,국립 중앙 병원 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,National Medical Center — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_royal_medical_center_name,국립 중앙 병원,National Medical Center,building
+bld_bld_royal_mint_desc,왕립 조폐창 — 영토와 국가의 생산 및 역량을 발전시키는 kingdom 건축물입니다.,Royal Mint — Kingdom structure advancing realm production and capabilities.,building
+bld_bld_royal_mint_name,왕립 조폐창,Royal Mint,building
+bld_bld_skyport_hub_desc,창공 비공정 허브 — 영토와 국가의 생산 및 역량을 발전시키는 empire 건축물입니다.,Imperial Skyport Hub — Empire structure advancing realm production and capabilities.,building
+bld_bld_skyport_hub_name,창공 비공정 허브,Imperial Skyport Hub,building
+bld_bld_smeltery_desc,제련소 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Smeltery — Village structure advancing realm production and capabilities.,building
+bld_bld_smeltery_name,제련소,Smeltery,building
+bld_bld_stone_walls_desc,도시 석조 성벽 — 영토와 국가의 생산 및 역량을 발전시키는 city 건축물입니다.,Stone City Walls — City structure advancing realm production and capabilities.,building
+bld_bld_stone_walls_name,도시 석조 성벽,Stone City Walls,building
+bld_bld_sunforge_monument_desc,태양화로 신화 공방 — 영토와 국가의 생산 및 역량을 발전시키는 transcendent 건축물입니다.,Sunforge Mythic Foundry — Transcendent structure advancing realm production and capabilities.,building
+bld_bld_sunforge_monument_name,태양화로 신화 공방,Sunforge Mythic Foundry,building
+bld_bld_tax_bureau_desc,영지 징세청 — 영토와 국가의 생산 및 역량을 발전시키는 fief 건축물입니다.,Fief Tax Bureau — Fief structure advancing realm production and capabilities.,building
+bld_bld_tax_bureau_name,영지 징세청,Fief Tax Bureau,building
+bld_bld_transcendent_throne_desc,초월 강철의 왕좌 — 영토와 국가의 생산 및 역량을 발전시키는 transcendent 건축물입니다.,Throne of Transcendent Steel — Transcendent structure advancing realm production and capabilities.,building
+bld_bld_transcendent_throne_name,초월 강철의 왕좌,Throne of Transcendent Steel,building
+bld_bld_traveler_inn_desc,모험가 여관 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Traveler's Inn — Village structure advancing realm production and capabilities.,building
+bld_bld_traveler_inn_name,모험가 여관,Traveler's Inn,building
+bld_bld_village_clinic_desc,마을 병원 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Village Hospital — Village structure advancing realm production and capabilities.,building
+bld_bld_village_clinic_name,마을 병원,Village Hospital,building
+bld_bld_village_house_desc,주민 주택 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Village Cottage — Village structure advancing realm production and capabilities.,building
+bld_bld_village_house_name,주민 주택,Village Cottage,building
+bld_bld_village_market_desc,마을 시장 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Village Market — Village structure advancing realm production and capabilities.,building
+bld_bld_village_market_name,마을 시장,Village Market,building
+bld_bld_village_well_desc,마을 광장 우물 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Village Square Well — Village structure advancing realm production and capabilities.,building
+bld_bld_village_well_name,마을 광장 우물,Village Square Well,building
+bld_bld_wheat_farm_desc,밀 농장 — 영토와 국가의 생산 및 역량을 발전시키는 village 건축물입니다.,Wheat Farm — Village structure advancing realm production and capabilities.,building
+bld_bld_wheat_farm_name,밀 농장,Wheat Farm,building
+bld_bld_worldtree_sanctuary_desc,세계수 치유 성역 — 영토와 국가의 생산 및 역량을 발전시키는 transcendent 건축물입니다.,Worldtree Sanctuary — Transcendent structure advancing realm production and capabilities.,building
+bld_bld_worldtree_sanctuary_name,세계수 치유 성역,Worldtree Sanctuary,building
+boss_boss_arch_lich_name,폐허 대리치 말자르,Arch-Lich Malzar,boss
+boss_boss_astral_dragon_name,성광 성좌룡 아스트라,Astral Star-Dragon Astra,boss
+boss_boss_bone_sovereign_name,지하묘 해골왕,Crypt Bone Sovereign,boss
+boss_boss_chronos_warden_name,시간의 수호자 크로노스,Chronos Time Warden,boss
+boss_boss_cobalt_wyrm_name,코발트 지저용,Cobalt Deepwyrm,boss
+boss_boss_crimson_chimera_name,진홍 화산 키메라,Crimson Caldera Chimera,boss
+boss_boss_dread_knight_name,심연 흑기사단장,Abyssal Dread Knight,boss
+boss_boss_eclipse_sovereign_name,일식 초월 제왕,Eclipse Transcendent Sovereign,boss
+boss_boss_elder_treant_name,에메랄드 고목신,Emerald Elder Treant,boss
+boss_boss_frost_giant_name,서리봉 거인 족장,Frostpeak Giant Jarl,boss
+boss_boss_goblin_chieftain_name,고블린 대족장 크라그,Goblin Chieftain Krag,boss
+boss_boss_iron_golem_name,강철 골렘 군주,Iron Golem Lord,boss
+boss_boss_kraken_spawn_name,청옥 해안 크라켄,Azure Coast Kraken,boss
+boss_boss_magma_colossus_name,용암 거신,Magma Colossus,boss
+boss_boss_mithril_sentinel_name,미스릴 고대 수호자,Mithril Ancient Sentinel,boss
+boss_boss_obsidian_drake_name,흑요석 고룡 발라크,Obsidian Elder Drake Balak,boss
+boss_boss_orc_warlord_name,붉은 엄니 대군주,Redtusk Warlord,boss
+boss_boss_primordial_smith_name,태초의 대장장이 거신,Primordial Forge Colossus,boss
+boss_boss_silver_griffin_name,은빛 그리핀 제왕,Silver Griffin Monarch,boss
+boss_boss_starfall_titan_name,별낙하 강철 거신,Starfall Steel Titan,boss
+boss_boss_storm_leviathan_name,폭풍 해룡 레비아탄,Storm Leviathan,boss
+boss_boss_sunforge_phoenix_name,태양화로 불사조,Sunforge Immortal Phoenix,boss
+boss_boss_swamp_hydra_name,안개늪 히드라,Mire Hydra,boss
+boss_boss_void_emperor_name,공허의 군주 제르가,Void Emperor Zerga,boss
+city_city_astral_nexus_name,성광 차원 무역거점,Astral Trade Nexus,trade_city
+city_city_azure_harbor_name,청옥 무역항,Azure Trade Harbor,trade_city
+city_city_coppervale_name,구리골 상점가,Coppervale Bazaar,trade_city
+city_city_crimson_port_name,진홍 향신료 항구,Crimson Spice Port,trade_city
+city_city_dragonwatch_name,용감시 요새시,Dragonwatch Citadel,trade_city
+city_city_emberpeak_name,불씨봉 드워프 교역도시,Emberpeak Dwarven Hub,trade_city
+city_city_eternal_capital_name,영원 제국 수도 시장,Eternal Capital Emporium,trade_city
+city_city_frosthaven_name,서리항구 교역기지,Frosthaven Port,trade_city
+city_city_goldenscale_name,황금저울 자유시,Goldenscale Free City,trade_city
+city_city_imperial_cross_name,제국 십자로 대도시,Imperial Crossroads,trade_city
+city_city_ironhearth_name,철로 마을 시장,Ironhearth Market,trade_city
+city_city_ivory_bay_name,상아만 도자기 도시,Ivory Bay Porcelain City,trade_city
+city_city_mithril_gate_name,미스릴 관문 도시,Mithril Gate City,trade_city
+city_city_oakbridge_name,참나무다리 교역소,Oakbridge Post,trade_city
+city_city_obsidian_bazaar_name,흑요석 암시장,Obsidian Bazaar,trade_city
+city_city_silvercrown_name,은빛 왕도 대시장,Silvercrown Grand Market,trade_city
+city_city_skyport_aether_name,에테르 창공항,Aether Skyport,trade_city
+city_city_starfall_exchange_name,별낙하 보석 거래소,Starfall Gem Exchange,trade_city
+city_city_sunforge_agora_name,태양화로 고대 광장,Sunforge Ancient Agora,trade_city
+city_city_sunspire_name,태양첨탑 학술도시,Sunspire Academy City,trade_city
+city_city_verdant_hollow_name,신록 약초 도시,Verdant Herb Haven,trade_city
+city_city_windward_isle_name,순풍 군도 교역항,Windward Trade Isle,trade_city
+class_alchemist_desc,연금술사 (support) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Alchemist (support) — Adventurer class with specialized tactical combat role.,class
+class_alchemist_name,연금술사,Alchemist,class
+class_archer_desc,궁수 (ranged) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Archer (ranged) — Adventurer class with specialized tactical combat role.,class
+class_archer_name,궁수,Archer,class
+class_archmage_desc,대마법사 (magic) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Archmage (magic) — Adventurer class with specialized tactical combat role.,class
+class_archmage_name,대마법사,Archmage,class
+class_assassin_desc,암살자 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Assassin (melee) — Adventurer class with specialized tactical combat role.,class
+class_assassin_name,암살자,Assassin,class
+class_berserker_desc,광전사 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Berserker (melee) — Adventurer class with specialized tactical combat role.,class
+class_berserker_name,광전사,Berserker,class
+class_chronomancer_desc,시공간 마도사 (magic) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Chronomancer (magic) — Adventurer class with specialized tactical combat role.,class
+class_chronomancer_name,시공간 마도사,Chronomancer,class
+class_cleric_desc,대사제 (support) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,High Cleric (support) — Adventurer class with specialized tactical combat role.,class
+class_cleric_name,대사제,High Cleric,class
+class_dragonknight_desc,용기사 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Dragon Knight (melee) — Adventurer class with specialized tactical combat role.,class
+class_dragonknight_name,용기사,Dragon Knight,class
+class_herbalist_desc,약초학자 (support) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Master Herbalist (support) — Adventurer class with specialized tactical combat role.,class
+class_herbalist_name,약초학자,Master Herbalist,class
+class_inquisitor_desc,심판관 (magic) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Inquisitor (magic) — Adventurer class with specialized tactical combat role.,class
+class_inquisitor_name,심판관,Inquisitor,class
+class_knight_desc,기사 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Knight (melee) — Adventurer class with specialized tactical combat role.,class
+class_knight_name,기사,Knight,class
+class_mage_desc,마법사 (magic) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Mage (magic) — Adventurer class with specialized tactical combat role.,class
+class_mage_name,마법사,Mage,class
+class_paladin_desc,성기사 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Paladin (melee) — Adventurer class with specialized tactical combat role.,class
+class_paladin_name,성기사,Paladin,class
+class_priest_desc,사제 (support) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Priest (support) — Adventurer class with specialized tactical combat role.,class
+class_priest_name,사제,Priest,class
+class_ranger_desc,명궁수 (ranged) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Ranger (ranged) — Adventurer class with specialized tactical combat role.,class
+class_ranger_name,명궁수,Ranger,class
+class_rogue_desc,도적 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Rogue (melee) — Adventurer class with specialized tactical combat role.,class
+class_rogue_name,도적,Rogue,class
+class_runesmith_desc,룬 대장장이 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Runesmith (melee) — Adventurer class with specialized tactical combat role.,class
+class_runesmith_name,룬 대장장이,Runesmith,class
+class_siege_engineer_desc,공성 공병 (ranged) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Siege Engineer (ranged) — Adventurer class with specialized tactical combat role.,class
+class_siege_engineer_name,공성 공병,Siege Engineer,class
+class_skywarden_desc,창공 감시자 (ranged) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Skywarden (ranged) — Adventurer class with specialized tactical combat role.,class
+class_skywarden_name,창공 감시자,Skywarden,class
+class_sovereign_guard_desc,왕실 근위대장 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Sovereign Guard (melee) — Adventurer class with specialized tactical combat role.,class
+class_sovereign_guard_name,왕실 근위대장,Sovereign Guard,class
+class_spellblade_desc,마검사 (magic) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Spellblade (magic) — Adventurer class with specialized tactical combat role.,class
+class_spellblade_name,마검사,Spellblade,class
+class_warrior_desc,전사 (melee) — 고유 전투 역할과 전술 스킬을 갖춘 모험가 직업입니다.,Warrior (melee) — Adventurer class with specialized tactical combat role.,class
+class_warrior_name,전사,Warrior,class
+dng_dng_abbey_catacomb_name,대수도원 납골당,Abbey Catacombs,dungeon
+dng_dng_alchemist_cellar_name,폐쇄된 연금 지하실,Sealed Alchemy Cellar,dungeon
+dng_dng_astral_spire_name,성광 관측 첨탑,Astral Observatory Spire,dungeon
+dng_dng_basalt_forge_name,현무암 고대 화로,Basalt Ancient Forge,dungeon
+dng_dng_caldera_core_name,진홍 용암 심장부,Crimson Caldera Core,dungeon
+dng_dng_cobalt_vault_name,코발트 지하 금고,Cobalt Subterranean Vault,dungeon
+dng_dng_copper_pit_name,구리 채굴갱,Copper Excavation Pit,dungeon
+dng_dng_crypt_hall_name,망자의 지하 회랑,Crypt of the Fallen,dungeon
+dng_dng_dragon_lair_name,용척추 둥지,Dragonspine Lair,dungeon
+dng_dng_eclipse_observatory_name,일식 천문대,Eclipse Observatory,dungeon
+dng_dng_ember_camp_name,불씨 오크 요새,Ember Orc Encampment,dungeon
+dng_dng_emerald_grove_name,에메랄드 성림,Emerald Sacred Grove,dungeon
+dng_dng_eternal_crucible_name,영원의 시련 도가니,Crucible of Eternity,dungeon
+dng_dng_frost_cave_name,서리봉 빙하굴,Frostpeak Ice Cavern,dungeon
+dng_dng_gargoyle_belfry_name,가고일 종탑,Gargoyle Belfry,dungeon
+dng_dng_goblin_foundry_name,고블린 밀수 공방,Goblin Smuggler Foundry,dungeon
+dng_dng_hydra_marsh_name,히드라 독늪,Hydra Venom Marsh,dungeon
+dng_dng_iron_mine_name,철로 폐광,Abandoned Iron Mine,dungeon
+dng_dng_mist_ruin_name,안개 늪 제단,Misty Swamp Shrine,dungeon
+dng_dng_mithril_shaft_name,미스릴 심층 갱도,Mithril Deep Shaft,dungeon
+dng_dng_oak_den_name,참나무 야수굴,Oakwood Beast Den,dungeon
+dng_dng_obsidian_keep_name,흑요석 암흑 성채,Obsidian Dark Keep,dungeon
+dng_dng_primordial_hall_name,태초 문명 전당,Hall of Primordial Kings,dungeon
+dng_dng_sea_grotto_name,청옥 해식 동굴,Azure Sea Grotto,dungeon
+dng_dng_silver_tunnel_name,은맥 지하터널,Silver Vein Tunnel,dungeon
+dng_dng_starfall_crater_name,별낙하 운석구,Starfall Impact Crater,dungeon
+dng_dng_sunforge_sanctum_name,태양화로 성소,Sunforge Inner Sanctum,dungeon
+dng_dng_sunken_armada_name,침몰한 함대 묘지,Sunken Armada Graveyard,dungeon
+dng_dng_throne_of_steel_name,초월 강철의 시련장,Trial of the Steel Throne,dungeon
+dng_dng_titan_quarry_name,거신 채석장,Titan Stone Quarry,dungeon
+dng_dng_void_chasm_name,공허의 심연 협곡,Chasm of the Void,dungeon
+dng_dng_wolf_ridge_name,늑대 고개 협곡,Wolfridge Ravine,dungeon
+mon_arcane_wisp_name,비전 도깨비불,Arcane Wisp,monster
+mon_astral_arcane_wisp_name,성광 비전 도깨비불,Astral Arcane Wisp,monster
+mon_astral_bog_leech_name,성광 늪지 거머리,Astral Bog Leech,monster
+mon_astral_cave_slime_name,성광 동굴 슬라임,Astral Cave Slime,monster
+mon_astral_crypt_archer_name,성광 지하묘 궁수,Astral Crypt Archer,monster
+mon_astral_crystal_elemental_name,성광 수정 정령,Astral Crystal Elemental,monster
+mon_astral_ember_hound_name,성광 불씨 사냥개,Astral Ember Hound,monster
+mon_astral_frost_warg_name,성광 서리 와르그,Astral Frost Warg,monster
+mon_astral_gargoyle_sentry_name,성광 가고일 파수꾼,Astral Gargoyle Sentry,monster
+mon_astral_ghoul_stalker_name,성광 구울 추적자,Astral Ghoul Stalker,monster
+mon_astral_goblin_miner_name,성광 고블린 광부,Astral Goblin Miner,monster
+mon_astral_harpy_scout_name,성광 하피 정찰병,Astral Harpy Scout,monster
+mon_astral_iron_automaton_name,성광 강철 자동인형,Astral Iron Automaton,monster
+mon_astral_orc_raider_name,성광 오크 약탈자,Astral Orc Raider,monster
+mon_astral_rust_beetle_name,성광 녹슨 갑충,Astral Rust Beetle,monster
+mon_astral_skeleton_footman_name,성광 해골 보병,Astral Skeleton Footman,monster
+mon_astral_stone_imp_name,성광 석재 임프,Astral Stone Imp,monster
+mon_astral_timber_wolf_name,성광 참나무 늑대,Astral Timber Wolf,monster
+mon_astral_troll_bruiser_name,성광 트롤 분쇄자,Astral Troll Bruiser,monster
+mon_astral_venom_basilisk_name,성광 맹독 바실리스크,Astral Venom Basilisk,monster
+mon_astral_wraith_mage_name,성광 망령 마도사,Astral Wraith Mage,monster
+mon_astral_wyvern_hunter_name,성광 와이번 사냥꾼,Astral Wyvern Hunter,monster
+mon_bog_leech_name,늪지 거머리,Bog Leech,monster
+mon_cave_slime_name,동굴 슬라임,Cave Slime,monster
+mon_crypt_archer_name,지하묘 궁수,Crypt Archer,monster
+mon_crystal_elemental_name,수정 정령,Crystal Elemental,monster
+mon_dread_arcane_wisp_name,공포의 비전 도깨비불,Dread Arcane Wisp,monster
+mon_dread_bog_leech_name,공포의 늪지 거머리,Dread Bog Leech,monster
+mon_dread_cave_slime_name,공포의 동굴 슬라임,Dread Cave Slime,monster
+mon_dread_crypt_archer_name,공포의 지하묘 궁수,Dread Crypt Archer,monster
+mon_dread_crystal_elemental_name,공포의 수정 정령,Dread Crystal Elemental,monster
+mon_dread_ember_hound_name,공포의 불씨 사냥개,Dread Ember Hound,monster
+mon_dread_frost_warg_name,공포의 서리 와르그,Dread Frost Warg,monster
+mon_dread_gargoyle_sentry_name,공포의 가고일 파수꾼,Dread Gargoyle Sentry,monster
+mon_dread_ghoul_stalker_name,공포의 구울 추적자,Dread Ghoul Stalker,monster
+mon_dread_goblin_miner_name,공포의 고블린 광부,Dread Goblin Miner,monster
+mon_dread_harpy_scout_name,공포의 하피 정찰병,Dread Harpy Scout,monster
+mon_dread_iron_automaton_name,공포의 강철 자동인형,Dread Iron Automaton,monster
+mon_dread_orc_raider_name,공포의 오크 약탈자,Dread Orc Raider,monster
+mon_dread_rust_beetle_name,공포의 녹슨 갑충,Dread Rust Beetle,monster
+mon_dread_skeleton_footman_name,공포의 해골 보병,Dread Skeleton Footman,monster
+mon_dread_stone_imp_name,공포의 석재 임프,Dread Stone Imp,monster
+mon_dread_timber_wolf_name,공포의 참나무 늑대,Dread Timber Wolf,monster
+mon_dread_troll_bruiser_name,공포의 트롤 분쇄자,Dread Troll Bruiser,monster
+mon_dread_venom_basilisk_name,공포의 맹독 바실리스크,Dread Venom Basilisk,monster
+mon_dread_wraith_mage_name,공포의 망령 마도사,Dread Wraith Mage,monster
+mon_dread_wyvern_hunter_name,공포의 와이번 사냥꾼,Dread Wyvern Hunter,monster
+mon_ember_hound_name,불씨 사냥개,Ember Hound,monster
+mon_frost_warg_name,서리 와르그,Frost Warg,monster
+mon_gargoyle_sentry_name,가고일 파수꾼,Gargoyle Sentry,monster
+mon_ghoul_stalker_name,구울 추적자,Ghoul Stalker,monster
+mon_goblin_miner_name,고블린 광부,Goblin Miner,monster
+mon_harpy_scout_name,하피 정찰병,Harpy Scout,monster
+mon_iron_automaton_name,강철 자동인형,Iron Automaton,monster
+mon_orc_raider_name,오크 약탈자,Orc Raider,monster
+mon_rust_beetle_name,녹슨 갑충,Rust Beetle,monster
+mon_skeleton_footman_name,해골 보병,Skeleton Footman,monster
+mon_stone_imp_name,석재 임프,Stone Imp,monster
+mon_timber_wolf_name,참나무 늑대,Timber Wolf,monster
+mon_troll_bruiser_name,트롤 분쇄자,Troll Bruiser,monster
+mon_venom_basilisk_name,맹독 바실리스크,Venom Basilisk,monster
+mon_veteran_arcane_wisp_name,정예 비전 도깨비불,Veteran Arcane Wisp,monster
+mon_veteran_bog_leech_name,정예 늪지 거머리,Veteran Bog Leech,monster
+mon_veteran_cave_slime_name,정예 동굴 슬라임,Veteran Cave Slime,monster
+mon_veteran_crypt_archer_name,정예 지하묘 궁수,Veteran Crypt Archer,monster
+mon_veteran_crystal_elemental_name,정예 수정 정령,Veteran Crystal Elemental,monster
+mon_veteran_ember_hound_name,정예 불씨 사냥개,Veteran Ember Hound,monster
+mon_veteran_frost_warg_name,정예 서리 와르그,Veteran Frost Warg,monster
+mon_veteran_gargoyle_sentry_name,정예 가고일 파수꾼,Veteran Gargoyle Sentry,monster
+mon_veteran_ghoul_stalker_name,정예 구울 추적자,Veteran Ghoul Stalker,monster
+mon_veteran_goblin_miner_name,정예 고블린 광부,Veteran Goblin Miner,monster
+mon_veteran_harpy_scout_name,정예 하피 정찰병,Veteran Harpy Scout,monster
+mon_veteran_iron_automaton_name,정예 강철 자동인형,Veteran Iron Automaton,monster
+mon_veteran_orc_raider_name,정예 오크 약탈자,Veteran Orc Raider,monster
+mon_veteran_rust_beetle_name,정예 녹슨 갑충,Veteran Rust Beetle,monster
+mon_veteran_skeleton_footman_name,정예 해골 보병,Veteran Skeleton Footman,monster
+mon_veteran_stone_imp_name,정예 석재 임프,Veteran Stone Imp,monster
+mon_veteran_timber_wolf_name,정예 참나무 늑대,Veteran Timber Wolf,monster
+mon_veteran_troll_bruiser_name,정예 트롤 분쇄자,Veteran Troll Bruiser,monster
+mon_veteran_venom_basilisk_name,정예 맹독 바실리스크,Veteran Venom Basilisk,monster
+mon_veteran_wraith_mage_name,정예 망령 마도사,Veteran Wraith Mage,monster
+mon_veteran_wyvern_hunter_name,정예 와이번 사냥꾼,Veteran Wyvern Hunter,monster
+mon_wraith_mage_name,망령 마도사,Wraith Mage,monster
+mon_wyvern_hunter_name,와이번 사냥꾼,Wyvern Hunter,monster
+reg_reg_astral_rift_desc,성광 차원 균열 — 티어 11 탐험 지역(arcane)으로 고유 자원과 던전이 분포합니다.,Astral Rift — Tier 11 exploration region (arcane) rich with resources and dungeons.,region
+reg_reg_astral_rift_name,성광 차원 균열,Astral Rift,region
+reg_reg_azure_coast_desc,청옥 해안 절벽 — 티어 4 탐험 지역(coast)으로 고유 자원과 던전이 분포합니다.,Azure Coast Cliffs — Tier 4 exploration region (coast) rich with resources and dungeons.,region
+reg_reg_azure_coast_name,청옥 해안 절벽,Azure Coast Cliffs,region
+reg_reg_basalt_badlands_desc,현무암 황무지 — 티어 5 탐험 지역(volcanic)으로 고유 자원과 던전이 분포합니다.,Basalt Badlands — Tier 5 exploration region (volcanic) rich with resources and dungeons.,region
+reg_reg_basalt_badlands_name,현무암 황무지,Basalt Badlands,region
+reg_reg_cobalt_caverns_desc,코발트 지하 동굴 — 티어 6 탐험 지역(cavern)으로 고유 자원과 던전이 분포합니다.,Cobalt Caverns — Tier 6 exploration region (cavern) rich with resources and dungeons.,region
+reg_reg_cobalt_caverns_name,코발트 지하 동굴,Cobalt Caverns,region
+reg_reg_copper_canyon_desc,구리 협곡 — 티어 2 탐험 지역(canyon)으로 고유 자원과 던전이 분포합니다.,Copper Canyon — Tier 2 exploration region (canyon) rich with resources and dungeons.,region
+reg_reg_copper_canyon_name,구리 협곡,Copper Canyon,region
+reg_reg_crimson_caldera_desc,진홍 화산 분지 — 티어 7 탐험 지역(volcanic)으로 고유 자원과 던전이 분포합니다.,Crimson Caldera — Tier 7 exploration region (volcanic) rich with resources and dungeons.,region
+reg_reg_crimson_caldera_name,진홍 화산 분지,Crimson Caldera,region
+reg_reg_dragonspine_crag_desc,용척추 암벽 — 티어 9 탐험 지역(mountain)으로 고유 자원과 던전이 분포합니다.,Dragonspine Crag — Tier 9 exploration region (mountain) rich with resources and dungeons.,region
+reg_reg_dragonspine_crag_name,용척추 암벽,Dragonspine Crag,region
+reg_reg_ember_steppe_desc,불씨 대초원 — 티어 4 탐험 지역(plains)으로 고유 자원과 던전이 분포합니다.,Ember Steppe — Tier 4 exploration region (plains) rich with resources and dungeons.,region
+reg_reg_ember_steppe_name,불씨 대초원,Ember Steppe,region
+reg_reg_emerald_canopy_desc,에메랄드 원시림 — 티어 8 탐험 지역(forest)으로 고유 자원과 던전이 분포합니다.,Emerald Canopy — Tier 8 exploration region (forest) rich with resources and dungeons.,region
+reg_reg_emerald_canopy_name,에메랄드 원시림,Emerald Canopy,region
+reg_reg_frostpeak_pass_desc,서리봉 고개 — 티어 5 탐험 지역(snow)으로 고유 자원과 던전이 분포합니다.,Frostpeak Pass — Tier 5 exploration region (snow) rich with resources and dungeons.,region
+reg_reg_frostpeak_pass_name,서리봉 고개,Frostpeak Pass,region
+reg_reg_ironhearth_hills_desc,철로 구릉지 — 티어 1 탐험 지역(temperate)으로 고유 자원과 던전이 분포합니다.,Ironhearth Hills — Tier 1 exploration region (temperate) rich with resources and dungeons.,region
+reg_reg_ironhearth_hills_name,철로 구릉지,Ironhearth Hills,region
+reg_reg_misty_marsh_desc,안개 늪지대 — 티어 2 탐험 지역(swamp)으로 고유 자원과 던전이 분포합니다.,Misty Marshlands — Tier 2 exploration region (swamp) rich with resources and dungeons.,region
+reg_reg_misty_marsh_name,안개 늪지대,Misty Marshlands,region
+reg_reg_mithril_peaks_desc,미스릴 고봉 — 티어 7 탐험 지역(mountain)으로 고유 자원과 던전이 분포합니다.,Mithril Peaks — Tier 7 exploration region (mountain) rich with resources and dungeons.,region
+reg_reg_mithril_peaks_name,미스릴 고봉,Mithril Peaks,region
+reg_reg_obsidian_wastes_desc,흑요석 대황무지 — 티어 9 탐험 지역(volcanic)으로 고유 자원과 던전이 분포합니다.,Obsidian Wastes — Tier 9 exploration region (volcanic) rich with resources and dungeons.,region
+reg_reg_obsidian_wastes_name,흑요석 대황무지,Obsidian Wastes,region
+reg_reg_primordial_citadel_desc,태초 문명 성채 — 티어 11 탐험 지역(arcane)으로 고유 자원과 던전이 분포합니다.,Primordial Citadel — Tier 11 exploration region (arcane) rich with resources and dungeons.,region
+reg_reg_primordial_citadel_name,태초 문명 성채,Primordial Citadel,region
+reg_reg_ruined_abbey_desc,폐허 대수도원 — 티어 6 탐험 지역(ruins)으로 고유 자원과 던전이 분포합니다.,Ruined Grand Abbey — Tier 6 exploration region (ruins) rich with resources and dungeons.,region
+reg_reg_ruined_abbey_name,폐허 대수도원,Ruined Grand Abbey,region
+reg_reg_shattered_isles_desc,부서진 군도 — 티어 8 탐험 지역(coast)으로 고유 자원과 던전이 분포합니다.,Shattered Isles — Tier 8 exploration region (coast) rich with resources and dungeons.,region
+reg_reg_shattered_isles_name,부서진 군도,Shattered Isles,region
+reg_reg_silver_ridge_desc,은빛 산맥 — 티어 3 탐험 지역(mountain)으로 고유 자원과 던전이 분포합니다.,Silver Ridge — Tier 3 exploration region (mountain) rich with resources and dungeons.,region
+reg_reg_silver_ridge_name,은빛 산맥,Silver Ridge,region
+reg_reg_starfall_plateau_desc,별낙하 고원 — 티어 10 탐험 지역(arcane)으로 고유 자원과 던전이 분포합니다.,Starfall Plateau — Tier 10 exploration region (arcane) rich with resources and dungeons.,region
+reg_reg_starfall_plateau_name,별낙하 고원,Starfall Plateau,region
+reg_reg_sunforge_ruins_desc,고대 태양화로 유적 — 티어 10 탐험 지역(ruins)으로 고유 자원과 던전이 분포합니다.,Ancient Sunforge Ruins — Tier 10 exploration region (ruins) rich with resources and dungeons.,region
+reg_reg_sunforge_ruins_name,고대 태양화로 유적,Ancient Sunforge Ruins,region
+reg_reg_sunken_crypts_desc,가라앉은 지하묘지 — 티어 3 탐험 지역(ruins)으로 고유 자원과 던전이 분포합니다.,Sunken Crypts — Tier 3 exploration region (ruins) rich with resources and dungeons.,region
+reg_reg_sunken_crypts_name,가라앉은 지하묘지,Sunken Crypts,region
+reg_reg_whispering_woods_desc,속삭이는 참나무 숲 — 티어 1 탐험 지역(forest)으로 고유 자원과 던전이 분포합니다.,Whispering Oakwoods — Tier 1 exploration region (forest) rich with resources and dungeons.,region
+reg_reg_whispering_woods_name,속삭이는 참나무 숲,Whispering Oakwoods,region
+res_res_ancient_01_desc,고대 문명 초월학 제1 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 1 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_01_name,고대 문명 초월학 1단계,Ancient Transcendence Tier 1,research
+res_res_ancient_02_desc,고대 문명 초월학 제2 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 2 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_02_name,고대 문명 초월학 2단계,Ancient Transcendence Tier 2,research
+res_res_ancient_03_desc,고대 문명 초월학 제3 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 3 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_03_name,고대 문명 초월학 3단계,Ancient Transcendence Tier 3,research
+res_res_ancient_04_desc,고대 문명 초월학 제4 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 4 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_04_name,고대 문명 초월학 4단계,Ancient Transcendence Tier 4,research
+res_res_ancient_05_desc,고대 문명 초월학 제5 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 5 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_05_name,고대 문명 초월학 5단계,Ancient Transcendence Tier 5,research
+res_res_ancient_06_desc,고대 문명 초월학 제6 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 6 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_06_name,고대 문명 초월학 6단계,Ancient Transcendence Tier 6,research
+res_res_ancient_07_desc,고대 문명 초월학 제7 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 7 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_07_name,고대 문명 초월학 7단계,Ancient Transcendence Tier 7,research
+res_res_ancient_08_desc,고대 문명 초월학 제8 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 8 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_08_name,고대 문명 초월학 8단계,Ancient Transcendence Tier 8,research
+res_res_ancient_09_desc,고대 문명 초월학 제9 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 9 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_09_name,고대 문명 초월학 9단계,Ancient Transcendence Tier 9,research
+res_res_ancient_10_desc,고대 문명 초월학 제10 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 10 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_10_name,고대 문명 초월학 10단계,Ancient Transcendence Tier 10,research
+res_res_ancient_11_desc,고대 문명 초월학 제11 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 11 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_11_name,고대 문명 초월학 11단계,Ancient Transcendence Tier 11,research
+res_res_ancient_12_desc,고대 문명 초월학 제12 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 12 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_12_name,고대 문명 초월학 12단계,Ancient Transcendence Tier 12,research
+res_res_ancient_13_desc,고대 문명 초월학 제13 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 13 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_13_name,고대 문명 초월학 13단계,Ancient Transcendence Tier 13,research
+res_res_ancient_14_desc,고대 문명 초월학 제14 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 14 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_14_name,고대 문명 초월학 14단계,Ancient Transcendence Tier 14,research
+res_res_ancient_15_desc,고대 문명 초월학 제15 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 15 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_15_name,고대 문명 초월학 15단계,Ancient Transcendence Tier 15,research
+res_res_ancient_16_desc,고대 문명 초월학 제16 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 16 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_16_name,고대 문명 초월학 16단계,Ancient Transcendence Tier 16,research
+res_res_ancient_17_desc,고대 문명 초월학 제17 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 17 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_17_name,고대 문명 초월학 17단계,Ancient Transcendence Tier 17,research
+res_res_ancient_18_desc,고대 문명 초월학 제18 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 18 Ancient Transcendence permanently upgrading core realm efficiency.,research
+res_res_ancient_18_name,고대 문명 초월학 18단계,Ancient Transcendence Tier 18,research
+res_res_forge_01_desc,대장간 야금술 제1 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 1 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_01_name,대장간 야금술 1단계,Forge Metallurgy Tier 1,research
+res_res_forge_02_desc,대장간 야금술 제2 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 2 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_02_name,대장간 야금술 2단계,Forge Metallurgy Tier 2,research
+res_res_forge_03_desc,대장간 야금술 제3 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 3 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_03_name,대장간 야금술 3단계,Forge Metallurgy Tier 3,research
+res_res_forge_04_desc,대장간 야금술 제4 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 4 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_04_name,대장간 야금술 4단계,Forge Metallurgy Tier 4,research
+res_res_forge_05_desc,대장간 야금술 제5 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 5 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_05_name,대장간 야금술 5단계,Forge Metallurgy Tier 5,research
+res_res_forge_06_desc,대장간 야금술 제6 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 6 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_06_name,대장간 야금술 6단계,Forge Metallurgy Tier 6,research
+res_res_forge_07_desc,대장간 야금술 제7 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 7 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_07_name,대장간 야금술 7단계,Forge Metallurgy Tier 7,research
+res_res_forge_08_desc,대장간 야금술 제8 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 8 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_08_name,대장간 야금술 8단계,Forge Metallurgy Tier 8,research
+res_res_forge_09_desc,대장간 야금술 제9 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 9 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_09_name,대장간 야금술 9단계,Forge Metallurgy Tier 9,research
+res_res_forge_10_desc,대장간 야금술 제10 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 10 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_10_name,대장간 야금술 10단계,Forge Metallurgy Tier 10,research
+res_res_forge_11_desc,대장간 야금술 제11 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 11 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_11_name,대장간 야금술 11단계,Forge Metallurgy Tier 11,research
+res_res_forge_12_desc,대장간 야금술 제12 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 12 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_12_name,대장간 야금술 12단계,Forge Metallurgy Tier 12,research
+res_res_forge_13_desc,대장간 야금술 제13 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 13 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_13_name,대장간 야금술 13단계,Forge Metallurgy Tier 13,research
+res_res_forge_14_desc,대장간 야금술 제14 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 14 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_14_name,대장간 야금술 14단계,Forge Metallurgy Tier 14,research
+res_res_forge_15_desc,대장간 야금술 제15 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 15 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_15_name,대장간 야금술 15단계,Forge Metallurgy Tier 15,research
+res_res_forge_16_desc,대장간 야금술 제16 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 16 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_16_name,대장간 야금술 16단계,Forge Metallurgy Tier 16,research
+res_res_forge_17_desc,대장간 야금술 제17 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 17 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_17_name,대장간 야금술 17단계,Forge Metallurgy Tier 17,research
+res_res_forge_18_desc,대장간 야금술 제18 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 18 Forge Metallurgy permanently upgrading core realm efficiency.,research
+res_res_forge_18_name,대장간 야금술 18단계,Forge Metallurgy Tier 18,research
+res_res_guild_01_desc,모험가 전술학 제1 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 1 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_01_name,모험가 전술학 1단계,Guild Tactics Tier 1,research
+res_res_guild_02_desc,모험가 전술학 제2 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 2 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_02_name,모험가 전술학 2단계,Guild Tactics Tier 2,research
+res_res_guild_03_desc,모험가 전술학 제3 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 3 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_03_name,모험가 전술학 3단계,Guild Tactics Tier 3,research
+res_res_guild_04_desc,모험가 전술학 제4 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 4 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_04_name,모험가 전술학 4단계,Guild Tactics Tier 4,research
+res_res_guild_05_desc,모험가 전술학 제5 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 5 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_05_name,모험가 전술학 5단계,Guild Tactics Tier 5,research
+res_res_guild_06_desc,모험가 전술학 제6 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 6 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_06_name,모험가 전술학 6단계,Guild Tactics Tier 6,research
+res_res_guild_07_desc,모험가 전술학 제7 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 7 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_07_name,모험가 전술학 7단계,Guild Tactics Tier 7,research
+res_res_guild_08_desc,모험가 전술학 제8 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 8 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_08_name,모험가 전술학 8단계,Guild Tactics Tier 8,research
+res_res_guild_09_desc,모험가 전술학 제9 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 9 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_09_name,모험가 전술학 9단계,Guild Tactics Tier 9,research
+res_res_guild_10_desc,모험가 전술학 제10 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 10 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_10_name,모험가 전술학 10단계,Guild Tactics Tier 10,research
+res_res_guild_11_desc,모험가 전술학 제11 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 11 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_11_name,모험가 전술학 11단계,Guild Tactics Tier 11,research
+res_res_guild_12_desc,모험가 전술학 제12 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 12 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_12_name,모험가 전술학 12단계,Guild Tactics Tier 12,research
+res_res_guild_13_desc,모험가 전술학 제13 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 13 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_13_name,모험가 전술학 13단계,Guild Tactics Tier 13,research
+res_res_guild_14_desc,모험가 전술학 제14 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 14 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_14_name,모험가 전술학 14단계,Guild Tactics Tier 14,research
+res_res_guild_15_desc,모험가 전술학 제15 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 15 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_15_name,모험가 전술학 15단계,Guild Tactics Tier 15,research
+res_res_guild_16_desc,모험가 전술학 제16 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 16 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_16_name,모험가 전술학 16단계,Guild Tactics Tier 16,research
+res_res_guild_17_desc,모험가 전술학 제17 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 17 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_17_name,모험가 전술학 17단계,Guild Tactics Tier 17,research
+res_res_guild_18_desc,모험가 전술학 제18 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 18 Guild Tactics permanently upgrading core realm efficiency.,research
+res_res_guild_18_name,모험가 전술학 18단계,Guild Tactics Tier 18,research
+res_res_medical_01_desc,왕립 의학 연구 제1 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 1 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_01_name,왕립 의학 연구 1단계,Royal Medical Science Tier 1,research
+res_res_medical_02_desc,왕립 의학 연구 제2 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 2 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_02_name,왕립 의학 연구 2단계,Royal Medical Science Tier 2,research
+res_res_medical_03_desc,왕립 의학 연구 제3 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 3 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_03_name,왕립 의학 연구 3단계,Royal Medical Science Tier 3,research
+res_res_medical_04_desc,왕립 의학 연구 제4 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 4 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_04_name,왕립 의학 연구 4단계,Royal Medical Science Tier 4,research
+res_res_medical_05_desc,왕립 의학 연구 제5 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 5 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_05_name,왕립 의학 연구 5단계,Royal Medical Science Tier 5,research
+res_res_medical_06_desc,왕립 의학 연구 제6 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 6 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_06_name,왕립 의학 연구 6단계,Royal Medical Science Tier 6,research
+res_res_medical_07_desc,왕립 의학 연구 제7 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 7 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_07_name,왕립 의학 연구 7단계,Royal Medical Science Tier 7,research
+res_res_medical_08_desc,왕립 의학 연구 제8 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 8 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_08_name,왕립 의학 연구 8단계,Royal Medical Science Tier 8,research
+res_res_medical_09_desc,왕립 의학 연구 제9 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 9 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_09_name,왕립 의학 연구 9단계,Royal Medical Science Tier 9,research
+res_res_medical_10_desc,왕립 의학 연구 제10 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 10 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_10_name,왕립 의학 연구 10단계,Royal Medical Science Tier 10,research
+res_res_medical_11_desc,왕립 의학 연구 제11 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 11 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_11_name,왕립 의학 연구 11단계,Royal Medical Science Tier 11,research
+res_res_medical_12_desc,왕립 의학 연구 제12 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 12 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_12_name,왕립 의학 연구 12단계,Royal Medical Science Tier 12,research
+res_res_medical_13_desc,왕립 의학 연구 제13 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 13 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_13_name,왕립 의학 연구 13단계,Royal Medical Science Tier 13,research
+res_res_medical_14_desc,왕립 의학 연구 제14 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 14 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_14_name,왕립 의학 연구 14단계,Royal Medical Science Tier 14,research
+res_res_medical_15_desc,왕립 의학 연구 제15 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 15 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_15_name,왕립 의학 연구 15단계,Royal Medical Science Tier 15,research
+res_res_medical_16_desc,왕립 의학 연구 제16 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 16 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_16_name,왕립 의학 연구 16단계,Royal Medical Science Tier 16,research
+res_res_medical_17_desc,왕립 의학 연구 제17 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 17 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_17_name,왕립 의학 연구 17단계,Royal Medical Science Tier 17,research
+res_res_medical_18_desc,왕립 의학 연구 제18 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 18 Royal Medical Science permanently upgrading core realm efficiency.,research
+res_res_medical_18_name,왕립 의학 연구 18단계,Royal Medical Science Tier 18,research
+res_res_military_01_desc,영토·국방 공학 제1 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 1 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_01_name,영토·국방 공학 1단계,Realm & Defense Engineering Tier 1,research
+res_res_military_02_desc,영토·국방 공학 제2 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 2 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_02_name,영토·국방 공학 2단계,Realm & Defense Engineering Tier 2,research
+res_res_military_03_desc,영토·국방 공학 제3 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 3 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_03_name,영토·국방 공학 3단계,Realm & Defense Engineering Tier 3,research
+res_res_military_04_desc,영토·국방 공학 제4 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 4 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_04_name,영토·국방 공학 4단계,Realm & Defense Engineering Tier 4,research
+res_res_military_05_desc,영토·국방 공학 제5 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 5 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_05_name,영토·국방 공학 5단계,Realm & Defense Engineering Tier 5,research
+res_res_military_06_desc,영토·국방 공학 제6 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 6 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_06_name,영토·국방 공학 6단계,Realm & Defense Engineering Tier 6,research
+res_res_military_07_desc,영토·국방 공학 제7 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 7 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_07_name,영토·국방 공학 7단계,Realm & Defense Engineering Tier 7,research
+res_res_military_08_desc,영토·국방 공학 제8 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 8 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_08_name,영토·국방 공학 8단계,Realm & Defense Engineering Tier 8,research
+res_res_military_09_desc,영토·국방 공학 제9 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 9 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_09_name,영토·국방 공학 9단계,Realm & Defense Engineering Tier 9,research
+res_res_military_10_desc,영토·국방 공학 제10 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 10 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_10_name,영토·국방 공학 10단계,Realm & Defense Engineering Tier 10,research
+res_res_military_11_desc,영토·국방 공학 제11 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 11 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_11_name,영토·국방 공학 11단계,Realm & Defense Engineering Tier 11,research
+res_res_military_12_desc,영토·국방 공학 제12 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 12 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_12_name,영토·국방 공학 12단계,Realm & Defense Engineering Tier 12,research
+res_res_military_13_desc,영토·국방 공학 제13 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 13 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_13_name,영토·국방 공학 13단계,Realm & Defense Engineering Tier 13,research
+res_res_military_14_desc,영토·국방 공학 제14 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 14 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_14_name,영토·국방 공학 14단계,Realm & Defense Engineering Tier 14,research
+res_res_military_15_desc,영토·국방 공학 제15 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 15 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_15_name,영토·국방 공학 15단계,Realm & Defense Engineering Tier 15,research
+res_res_military_16_desc,영토·국방 공학 제16 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 16 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_16_name,영토·국방 공학 16단계,Realm & Defense Engineering Tier 16,research
+res_res_military_17_desc,영토·국방 공학 제17 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 17 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_17_name,영토·국방 공학 17단계,Realm & Defense Engineering Tier 17,research
+res_res_military_18_desc,영토·국방 공학 제18 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 18 Realm & Defense Engineering permanently upgrading core realm efficiency.,research
+res_res_military_18_name,영토·국방 공학 18단계,Realm & Defense Engineering Tier 18,research
+res_res_trade_01_desc,대륙 상업학 제1 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 1 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_01_name,대륙 상업학 1단계,Continental Commerce Tier 1,research
+res_res_trade_02_desc,대륙 상업학 제2 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 2 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_02_name,대륙 상업학 2단계,Continental Commerce Tier 2,research
+res_res_trade_03_desc,대륙 상업학 제3 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 3 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_03_name,대륙 상업학 3단계,Continental Commerce Tier 3,research
+res_res_trade_04_desc,대륙 상업학 제4 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 4 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_04_name,대륙 상업학 4단계,Continental Commerce Tier 4,research
+res_res_trade_05_desc,대륙 상업학 제5 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 5 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_05_name,대륙 상업학 5단계,Continental Commerce Tier 5,research
+res_res_trade_06_desc,대륙 상업학 제6 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 6 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_06_name,대륙 상업학 6단계,Continental Commerce Tier 6,research
+res_res_trade_07_desc,대륙 상업학 제7 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 7 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_07_name,대륙 상업학 7단계,Continental Commerce Tier 7,research
+res_res_trade_08_desc,대륙 상업학 제8 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 8 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_08_name,대륙 상업학 8단계,Continental Commerce Tier 8,research
+res_res_trade_09_desc,대륙 상업학 제9 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 9 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_09_name,대륙 상업학 9단계,Continental Commerce Tier 9,research
+res_res_trade_10_desc,대륙 상업학 제10 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 10 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_10_name,대륙 상업학 10단계,Continental Commerce Tier 10,research
+res_res_trade_11_desc,대륙 상업학 제11 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 11 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_11_name,대륙 상업학 11단계,Continental Commerce Tier 11,research
+res_res_trade_12_desc,대륙 상업학 제12 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 12 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_12_name,대륙 상업학 12단계,Continental Commerce Tier 12,research
+res_res_trade_13_desc,대륙 상업학 제13 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 13 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_13_name,대륙 상업학 13단계,Continental Commerce Tier 13,research
+res_res_trade_14_desc,대륙 상업학 제14 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 14 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_14_name,대륙 상업학 14단계,Continental Commerce Tier 14,research
+res_res_trade_15_desc,대륙 상업학 제15 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 15 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_15_name,대륙 상업학 15단계,Continental Commerce Tier 15,research
+res_res_trade_16_desc,대륙 상업학 제16 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 16 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_16_name,대륙 상업학 16단계,Continental Commerce Tier 16,research
+res_res_trade_17_desc,대륙 상업학 제17 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 17 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_17_name,대륙 상업학 17단계,Continental Commerce Tier 17,research
+res_res_trade_18_desc,대륙 상업학 제18 연구로 국가 핵심 효율을 영구 향상합니다.,Tier 18 Continental Commerce permanently upgrading core realm efficiency.,research
+res_res_trade_18_name,대륙 상업학 18단계,Continental Commerce Tier 18,research
+stage_stage_01_forge_name,1단계: 대장간,Stage 1: The Forge,stage
+stage_stage_02_adventurer_party_name,2단계: 모험가 파티,Stage 2: Adventurer Party,stage
+stage_stage_03_adventurer_guild_name,3단계: 모험가 길드,Stage 3: Adventurer Guild,stage
+stage_stage_04_caravan_name,4단계: 상단,Stage 4: Merchant Caravan,stage
+stage_stage_05_hospital_name,5단계: 병원,Stage 5: Medical Hospital,stage
+stage_stage_06_village_name,6단계: 마을,Stage 6: Village,stage
+stage_stage_07_city_name,7단계: 도시,Stage 7: City,stage
+stage_stage_08_fief_name,8단계: 영지,Stage 8: Feudal Fief,stage
+stage_stage_09_kingdom_name,9단계: 왕국,Stage 9: Steel Kingdom,stage
+stage_stage_10_empire_name,10단계: 제국,Stage 10: Continental Empire,stage
+stage_stage_11_transcendent_name,11단계: 고대 문명 및 초월 시대,Stage 11: Ancient & Transcendent Era,stage
+trait_arcane_ward_name,마력 저항체,Arcane Ward,trait
+trait_beast_tracker_name,야수 추적자,Beast Tracker,trait
+trait_born_arcane_ward_name,타고난 마력 저항체,Innate Arcane Ward,trait
+trait_born_beast_tracker_name,타고난 야수 추적자,Innate Beast Tracker,trait
+trait_born_caravan_protector_name,타고난 상단 호위 전문가,Innate Caravan Protector,trait
+trait_born_dragon_heart_name,타고난 용의 심장,Innate Dragon Heart,trait
+trait_born_fearless_leader_name,타고난 두려움 없는 지휘관,Innate Fearless Leader,trait
+trait_born_field_surgeon_name,타고난 야전 치유 감각,Innate Field Surgeon,trait
+trait_born_forge_blessed_name,타고난 화로 축복,Innate Forge-Blessed,trait
+trait_born_frugal_scout_name,타고난 알뜰한 정찰병,Innate Frugal Scout,trait
+trait_born_guild_veteran_name,타고난 길드 베테랑,Innate Guild Veteran,trait
+trait_born_iron_will_name,타고난 강철 의지,Innate Iron Will,trait
+trait_born_keen_edge_name,타고난 예리한 감각,Innate Keen Edge,trait
+trait_born_lucky_finder_name,타고난 행운의 탐색가,Innate Lucky Finder,trait
+trait_born_ruin_scholar_name,타고난 유적 학자,Innate Ruin Scholar,trait
+trait_born_sturdy_frame_name,타고난 강건한 체격,Innate Sturdy Frame,trait
+trait_born_swift_stride_name,타고난 민첩한 발걸음,Innate Swift Stride,trait
+trait_born_undead_bane_name,타고난 언데드 학살자,Innate Undead Bane,trait
+trait_caravan_protector_name,상단 호위 전문가,Caravan Protector,trait
+trait_dragon_heart_name,용의 심장,Dragon Heart,trait
+trait_fearless_leader_name,두려움 없는 지휘관,Fearless Leader,trait
+trait_field_surgeon_name,야전 치유 감각,Field Surgeon,trait
+trait_forge_blessed_name,화로 축복,Forge-Blessed,trait
+trait_frugal_scout_name,알뜰한 정찰병,Frugal Scout,trait
+trait_guild_veteran_name,길드 베테랑,Guild Veteran,trait
+trait_iron_will_name,강철 의지,Iron Will,trait
+trait_keen_edge_name,예리한 감각,Keen Edge,trait
+trait_legend_arcane_ward_name,전설의 마력 저항체,Legendary Arcane Ward,trait
+trait_legend_beast_tracker_name,전설의 야수 추적자,Legendary Beast Tracker,trait
+trait_legend_caravan_protector_name,전설의 상단 호위 전문가,Legendary Caravan Protector,trait
+trait_legend_dragon_heart_name,전설의 용의 심장,Legendary Dragon Heart,trait
+trait_legend_fearless_leader_name,전설의 두려움 없는 지휘관,Legendary Fearless Leader,trait
+trait_legend_field_surgeon_name,전설의 야전 치유 감각,Legendary Field Surgeon,trait
+trait_legend_forge_blessed_name,전설의 화로 축복,Legendary Forge-Blessed,trait
+trait_legend_frugal_scout_name,전설의 알뜰한 정찰병,Legendary Frugal Scout,trait
+trait_legend_guild_veteran_name,전설의 길드 베테랑,Legendary Guild Veteran,trait
+trait_legend_iron_will_name,전설의 강철 의지,Legendary Iron Will,trait
+trait_legend_keen_edge_name,전설의 예리한 감각,Legendary Keen Edge,trait
+trait_legend_lucky_finder_name,전설의 행운의 탐색가,Legendary Lucky Finder,trait
+trait_legend_ruin_scholar_name,전설의 유적 학자,Legendary Ruin Scholar,trait
+trait_legend_sturdy_frame_name,전설의 강건한 체격,Legendary Sturdy Frame,trait
+trait_legend_swift_stride_name,전설의 민첩한 발걸음,Legendary Swift Stride,trait
+trait_legend_undead_bane_name,전설의 언데드 학살자,Legendary Undead Bane,trait
+trait_lucky_finder_name,행운의 탐색가,Lucky Finder,trait
+trait_master_arcane_ward_name,숙련된 마력 저항체,Master Arcane Ward,trait
+trait_master_beast_tracker_name,숙련된 야수 추적자,Master Beast Tracker,trait
+trait_master_caravan_protector_name,숙련된 상단 호위 전문가,Master Caravan Protector,trait
+trait_master_dragon_heart_name,숙련된 용의 심장,Master Dragon Heart,trait
+trait_master_fearless_leader_name,숙련된 두려움 없는 지휘관,Master Fearless Leader,trait
+trait_master_field_surgeon_name,숙련된 야전 치유 감각,Master Field Surgeon,trait
+trait_master_forge_blessed_name,숙련된 화로 축복,Master Forge-Blessed,trait
+trait_master_frugal_scout_name,숙련된 알뜰한 정찰병,Master Frugal Scout,trait
+trait_master_guild_veteran_name,숙련된 길드 베테랑,Master Guild Veteran,trait
+trait_master_iron_will_name,숙련된 강철 의지,Master Iron Will,trait
+trait_master_keen_edge_name,숙련된 예리한 감각,Master Keen Edge,trait
+trait_master_lucky_finder_name,숙련된 행운의 탐색가,Master Lucky Finder,trait
+trait_master_ruin_scholar_name,숙련된 유적 학자,Master Ruin Scholar,trait
+trait_master_sturdy_frame_name,숙련된 강건한 체격,Master Sturdy Frame,trait
+trait_master_swift_stride_name,숙련된 민첩한 발걸음,Master Swift Stride,trait
+trait_master_undead_bane_name,숙련된 언데드 학살자,Master Undead Bane,trait
+trait_ruin_scholar_name,유적 학자,Ruin Scholar,trait
+trait_sturdy_frame_name,강건한 체격,Sturdy Frame,trait
+trait_swift_stride_name,민첩한 발걸음,Swift Stride,trait
+trait_undead_bane_name,언데드 학살자,Undead Bane,trait

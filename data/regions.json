@@ -1,0 +1,222 @@
+[
+  {
+    "id": "reg_ironhearth_hills",
+    "name_key": "reg_reg_ironhearth_hills_name",
+    "desc_key": "reg_reg_ironhearth_hills_desc",
+    "name_ko": "철로 구릉지",
+    "name_en": "Ironhearth Hills",
+    "tier": 1,
+    "biome": "temperate",
+    "background_path": "res://assets/art/backgrounds/bg_region_temperate.png"
+  },
+  {
+    "id": "reg_whispering_woods",
+    "name_key": "reg_reg_whispering_woods_name",
+    "desc_key": "reg_reg_whispering_woods_desc",
+    "name_ko": "속삭이는 참나무 숲",
+    "name_en": "Whispering Oakwoods",
+    "tier": 1,
+    "biome": "forest",
+    "background_path": "res://assets/art/backgrounds/bg_region_forest.png"
+  },
+  {
+    "id": "reg_copper_canyon",
+    "name_key": "reg_reg_copper_canyon_name",
+    "desc_key": "reg_reg_copper_canyon_desc",
+    "name_ko": "구리 협곡",
+    "name_en": "Copper Canyon",
+    "tier": 2,
+    "biome": "canyon",
+    "background_path": "res://assets/art/backgrounds/bg_region_canyon.png"
+  },
+  {
+    "id": "reg_misty_marsh",
+    "name_key": "reg_reg_misty_marsh_name",
+    "desc_key": "reg_reg_misty_marsh_desc",
+    "name_ko": "안개 늪지대",
+    "name_en": "Misty Marshlands",
+    "tier": 2,
+    "biome": "swamp",
+    "background_path": "res://assets/art/backgrounds/bg_region_swamp.png"
+  },
+  {
+    "id": "reg_silver_ridge",
+    "name_key": "reg_reg_silver_ridge_name",
+    "desc_key": "reg_reg_silver_ridge_desc",
+    "name_ko": "은빛 산맥",
+    "name_en": "Silver Ridge",
+    "tier": 3,
+    "biome": "mountain",
+    "background_path": "res://assets/art/backgrounds/bg_region_mountain.png"
+  },
+  {
+    "id": "reg_sunken_crypts",
+    "name_key": "reg_reg_sunken_crypts_name",
+    "desc_key": "reg_reg_sunken_crypts_desc",
+    "name_ko": "가라앉은 지하묘지",
+    "name_en": "Sunken Crypts",
+    "tier": 3,
+    "biome": "ruins",
+    "background_path": "res://assets/art/backgrounds/bg_region_ruins.png"
+  },
+  {
+    "id": "reg_ember_steppe",
+    "name_key": "reg_reg_ember_steppe_name",
+    "desc_key": "reg_reg_ember_steppe_desc",
+    "name_ko": "불씨 대초원",
+    "name_en": "Ember Steppe",
+    "tier": 4,
+    "biome": "plains",
+    "background_path": "res://assets/art/backgrounds/bg_region_plains.png"
+  },
+  {
+    "id": "reg_azure_coast",
+    "name_key": "reg_reg_azure_coast_name",
+    "desc_key": "reg_reg_azure_coast_desc",
+    "name_ko": "청옥 해안 절벽",
+    "name_en": "Azure Coast Cliffs",
+    "tier": 4,
+    "biome": "coast",
+    "background_path": "res://assets/art/backgrounds/bg_region_coast.png"
+  },
+  {
+    "id": "reg_frostpeak_pass",
+    "name_key": "reg_reg_frostpeak_pass_name",
+    "desc_key": "reg_reg_frostpeak_pass_desc",
+    "name_ko": "서리봉 고개",
+    "name_en": "Frostpeak Pass",
+    "tier": 5,
+    "biome": "snow",
+    "background_path": "res://assets/art/backgrounds/bg_region_snow.png"
+  },
+  {
+    "id": "reg_basalt_badlands",
+    "name_key": "reg_reg_basalt_badlands_name",
+    "desc_key": "reg_reg_basalt_badlands_desc",
+    "name_ko": "현무암 황무지",
+    "name_en": "Basalt Badlands",
+    "tier": 5,
+    "biome": "volcanic",
+    "background_path": "res://assets/art/backgrounds/bg_region_volcanic.png"
+  },
+  {
+    "id": "reg_cobalt_caverns",
+    "name_key": "reg_reg_cobalt_caverns_name",
+    "desc_key": "reg_reg_cobalt_caverns_desc",
+    "name_ko": "코발트 지하 동굴",
+    "name_en": "Cobalt Caverns",
+    "tier": 6,
+    "biome": "cavern",
+    "background_path": "res://assets/art/backgrounds/bg_region_cavern.png"
+  },
+  {
+    "id": "reg_ruined_abbey",
+    "name_key": "reg_reg_ruined_abbey_name",
+    "desc_key": "reg_reg_ruined_abbey_desc",
+    "name_ko": "폐허 대수도원",
+    "name_en": "Ruined Grand Abbey",
+    "tier": 6,
+    "biome": "ruins",
+    "background_path": "res://assets/art/backgrounds/bg_region_ruins.png"
+  },
+  {
+    "id": "reg_mithril_peaks",
+    "name_key": "reg_reg_mithril_peaks_name",
+    "desc_key": "reg_reg_mithril_peaks_desc",
+    "name_ko": "미스릴 고봉",
+    "name_en": "Mithril Peaks",
+    "tier": 7,
+    "biome": "mountain",
+    "background_path": "res://assets/art/backgrounds/bg_region_mountain.png"
+  },
+  {
+    "id": "reg_crimson_caldera",
+    "name_key": "reg_reg_crimson_caldera_name",
+    "desc_key": "reg_reg_crimson_caldera_desc",
+    "name_ko": "진홍 화산 분지",
+    "name_en": "Crimson Caldera",
+    "tier": 7,
+    "biome": "volcanic",
+    "background_path": "res://assets/art/backgrounds/bg_region_volcanic.png"
+  },
+  {
+    "id": "reg_emerald_canopy",
+    "name_key": "reg_reg_emerald_canopy_name",
+    "desc_key": "reg_reg_emerald_canopy_desc",
+    "name_ko": "에메랄드 원시림",
+    "name_en": "Emerald Canopy",
+    "tier": 8,
+    "biome": "forest",
+    "background_path": "res://assets/art/backgrounds/bg_region_forest.png"
+  },
+  {
+    "id": "reg_shattered_isles",
+    "name_key": "reg_reg_shattered_isles_name",
+    "desc_key": "reg_reg_shattered_isles_desc",
+    "name_ko": "부서진 군도",
+    "name_en": "Shattered Isles",
+    "tier": 8,
+    "biome": "coast",
+    "background_path": "res://assets/art/backgrounds/bg_region_coast.png"
+  },
+  {
+    "id": "reg_dragonspine_crag",
+    "name_key": "reg_reg_dragonspine_crag_name",
+    "desc_key": "reg_reg_dragonspine_crag_desc",
+    "name_ko": "용척추 암벽",
+    "name_en": "Dragonspine Crag",
+    "tier": 9,
+    "biome": "mountain",
+    "background_path": "res://assets/art/backgrounds/bg_region_mountain.png"
+  },
+  {
+    "id": "reg_obsidian_wastes",
+    "name_key": "reg_reg_obsidian_wastes_name",
+    "desc_key": "reg_reg_obsidian_wastes_desc",
+    "name_ko": "흑요석 대황무지",
+    "name_en": "Obsidian Wastes",
+    "tier": 9,
+    "biome": "volcanic",
+    "background_path": "res://assets/art/backgrounds/bg_region_volcanic.png"
+  },
+  {
+    "id": "reg_starfall_plateau",
+    "name_key": "reg_reg_starfall_plateau_name",
+    "desc_key": "reg_reg_starfall_plateau_desc",
+    "name_ko": "별낙하 고원",
+    "name_en": "Starfall Plateau",
+    "tier": 10,
+    "biome": "arcane",
+    "background_path": "res://assets/art/backgrounds/bg_region_arcane.png"
+  },
+  {
+    "id": "reg_sunforge_ruins",
+    "name_key": "reg_reg_sunforge_ruins_name",
+    "desc_key": "reg_reg_sunforge_ruins_desc",
+    "name_ko": "고대 태양화로 유적",
+    "name_en": "Ancient Sunforge Ruins",
+    "tier": 10,
+    "biome": "ruins",
+    "background_path": "res://assets/art/backgrounds/bg_region_ruins.png"
+  },
+  {
+    "id": "reg_astral_rift",
+    "name_key": "reg_reg_astral_rift_name",
+    "desc_key": "reg_reg_astral_rift_desc",
+    "name_ko": "성광 차원 균열",
+    "name_en": "Astral Rift",
+    "tier": 11,
+    "biome": "arcane",
+    "background_path": "res://assets/art/backgrounds/bg_region_arcane.png"
+  },
+  {
+    "id": "reg_primordial_citadel",
+    "name_key": "reg_reg_primordial_citadel_name",
+    "desc_key": "reg_reg_primordial_citadel_desc",
+    "name_ko": "태초 문명 성채",
+    "name_en": "Primordial Citadel",
+    "tier": 11,
+    "biome": "arcane",
+    "background_path": "res://assets/art/backgrounds/bg_region_arcane.png"
+  }
+]

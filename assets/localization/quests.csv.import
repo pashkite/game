@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cxm23k16jo7ca"
+
+[deps]
+
+files=["res://assets/localization/quests.ko.translation", "res://assets/localization/quests.en.translation"]
+
+source_file="res://assets/localization/quests.csv"
+dest_files=["res://assets/localization/quests.ko.translation", "res://assets/localization/quests.en.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

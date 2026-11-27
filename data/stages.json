@@ -1,0 +1,158 @@
+[
+  {
+    "id": "stage_01_forge",
+    "stage_number": 1,
+    "name_key": "stage_stage_01_forge_name",
+    "name_ko": "1단계: 대장간",
+    "name_en": "Stage 1: The Forge",
+    "requires_stage_id": "",
+    "requirements": {}
+  },
+  {
+    "id": "stage_02_adventurer_party",
+    "stage_number": 2,
+    "name_key": "stage_stage_02_adventurer_party_name",
+    "name_ko": "2단계: 모험가 파티",
+    "name_en": "Stage 2: Adventurer Party",
+    "requires_stage_id": "stage_01_forge",
+    "requirements": {
+      "forge_level": 2,
+      "gold": 400,
+      "crafted_total": 2
+    }
+  },
+  {
+    "id": "stage_03_adventurer_guild",
+    "stage_number": 3,
+    "name_key": "stage_stage_03_adventurer_guild_name",
+    "name_ko": "3단계: 모험가 길드",
+    "name_en": "Stage 3: Adventurer Guild",
+    "requires_stage_id": "stage_02_adventurer_party",
+    "requirements": {
+      "forge_level": 4,
+      "fame": 15,
+      "gold": 1500,
+      "adventurers": 1
+    }
+  },
+  {
+    "id": "stage_04_caravan",
+    "stage_number": 4,
+    "name_key": "stage_stage_04_caravan_name",
+    "name_ko": "4단계: 상단",
+    "name_en": "Stage 4: Merchant Caravan",
+    "requires_stage_id": "stage_03_adventurer_guild",
+    "requirements": {
+      "forge_level": 6,
+      "fame": 45,
+      "gold": 5000,
+      "expeditions": 3
+    }
+  },
+  {
+    "id": "stage_05_hospital",
+    "stage_number": 5,
+    "name_key": "stage_stage_05_hospital_name",
+    "name_ko": "5단계: 병원",
+    "name_en": "Stage 5: Medical Hospital",
+    "requires_stage_id": "stage_04_caravan",
+    "requirements": {
+      "forge_level": 8,
+      "fame": 90,
+      "gold": 12000,
+      "trades": 2
+    }
+  },
+  {
+    "id": "stage_06_village",
+    "stage_number": 6,
+    "name_key": "stage_stage_06_village_name",
+    "name_ko": "6단계: 마을",
+    "name_en": "Stage 6: Village",
+    "requires_stage_id": "stage_05_hospital",
+    "requirements": {
+      "forge_level": 10,
+      "fame": 180,
+      "gold": 30000,
+      "population": 12
+    }
+  },
+  {
+    "id": "stage_07_city",
+    "stage_number": 7,
+    "name_key": "stage_stage_07_city_name",
+    "name_ko": "7단계: 도시",
+    "name_en": "Stage 7: City",
+    "requires_stage_id": "stage_06_village",
+    "requirements": {
+      "forge_level": 14,
+      "fame": 450,
+      "gold": 120000,
+      "population": 40,
+      "research": 3
+    }
+  },
+  {
+    "id": "stage_08_fief",
+    "stage_number": 8,
+    "name_key": "stage_stage_08_fief_name",
+    "name_ko": "8단계: 영지",
+    "name_en": "Stage 8: Feudal Fief",
+    "requires_stage_id": "stage_07_city",
+    "requirements": {
+      "forge_level": 18,
+      "fame": 1100,
+      "gold": 450000,
+      "population": 90,
+      "army_power": 50
+    }
+  },
+  {
+    "id": "stage_09_kingdom",
+    "stage_number": 9,
+    "name_key": "stage_stage_09_kingdom_name",
+    "name_ko": "9단계: 왕국",
+    "name_en": "Stage 9: Steel Kingdom",
+    "requires_stage_id": "stage_08_fief",
+    "requirements": {
+      "forge_level": 22,
+      "fame": 2800,
+      "gold": 1800000,
+      "population": 160,
+      "army_power": 180,
+      "research": 8
+    }
+  },
+  {
+    "id": "stage_10_empire",
+    "stage_number": 10,
+    "name_key": "stage_stage_10_empire_name",
+    "name_ko": "10단계: 제국",
+    "name_en": "Stage 10: Continental Empire",
+    "requires_stage_id": "stage_09_kingdom",
+    "requirements": {
+      "forge_level": 28,
+      "fame": 8000,
+      "gold": 10000000,
+      "population": 350,
+      "army_power": 500,
+      "research": 16
+    }
+  },
+  {
+    "id": "stage_11_transcendent",
+    "stage_number": 11,
+    "name_key": "stage_stage_11_transcendent_name",
+    "name_ko": "11단계: 고대 문명 및 초월 시대",
+    "name_en": "Stage 11: Ancient & Transcendent Era",
+    "requires_stage_id": "stage_10_empire",
+    "requirements": {
+      "forge_level": 35,
+      "fame": 25000,
+      "gold": 80000000,
+      "population": 700,
+      "army_power": 1500,
+      "research": 28
+    }
+  }
+]

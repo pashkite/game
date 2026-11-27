@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "goblin_miner",
+    "name_key": "mon_goblin_miner_name",
+    "name_ko": "고블린 광부",
+    "name_en": "Goblin Miner",
+    "family": "beast",
+    "tier": 1,
+    "hp": 75,
+    "atk": 12,
+    "def": 5,
+    "spd": 8,
+    "drops": [
+      "iron_ore",
+      "copper_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_1.png"
+  },
+  {
+    "id": "timber_wolf",
+    "name_key": "mon_timber_wolf_name",
+    "name_ko": "참나무 늑대",
+    "name_en": "Timber Wolf",
+    "family": "beast",
+    "tier": 2,
+    "hp": 82,
+    "atk": 12,
+    "def": 5,
+    "spd": 9,
+    "drops": [
+      "coal_chunk",
+      "silver_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_2.png"
+  },
+  {
+    "id": "cave_slime",
+    "name_key": "mon_cave_slime_name",
+    "name_ko": "동굴 슬라임",
+    "name_en": "Cave Slime",
+    "family": "beast",
+    "tier": 3,
+    "hp": 90,
+    "atk": 13,
+    "def": 5,
+    "spd": 10,
+    "drops": [
+      "cobalt_ore",
+      "mithril_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_3.png"
+  },
+  {
+    "id": "rust_beetle",
+    "name_key": "mon_rust_beetle_name",
+    "name_ko": "녹슨 갑충",
+    "name_en": "Rust Beetle",
+    "family": "construct",
+    "tier": 1,
+    "hp": 97,
+    "atk": 12,
+    "def": 5,
+    "spd": 11,
+    "drops": [
+      "adamantite_ore",
+      "stariron_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_1.png"
+  },
+  {
+    "id": "bog_leech",
+    "name_key": "mon_bog_leech_name",
+    "name_ko": "늪지 거머리",
+    "name_en": "Bog Leech",
+    "family": "beast",
+    "tier": 2,
+    "hp": 75,
+    "atk": 12,
+    "def": 5,
+    "spd": 12,
+    "drops": [
+      "void_ore",
+      "aether_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_2.png"
+  },
+  {
+    "id": "skeleton_footman",
+    "name_key": "mon_skeleton_footman_name",
+    "name_ko": "해골 보병",
+    "name_en": "Skeleton Footman",
+    "family": "undead",
+    "tier": 3,
+    "hp": 82,
+    "atk": 13,
+    "def": 5,
+    "spd": 13,
+    "drops": [
+      "bronze_ingot",
+      "iron_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_3.png"
+  },
+  {
+    "id": "orc_raider",
+    "name_key": "mon_orc_raider_name",
+    "name_ko": "오크 약탈자",
+    "name_en": "Orc Raider",
+    "family": "beast",
+    "tier": 1,
+    "hp": 90,
+    "atk": 12,
+    "def": 5,
+    "spd": 8,
+    "drops": [
+      "silver_ingot",
+      "tempered_steel"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_1.png"
+  },
+  {
+    "id": "harpy_scout",
+    "name_key": "mon_harpy_scout_name",
+    "name_ko": "하피 정찰병",
+    "name_en": "Harpy Scout",
+    "family": "beast",
+    "tier": 2,
+    "hp": 97,
+    "atk": 12,
+    "def": 5,
+    "spd": 9,
+    "drops": [
+      "mithril_ingot",
+      "orichalcum_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_2.png"
+  },
+  {
+    "id": "stone_imp",
+    "name_key": "mon_stone_imp_name",
+    "name_ko": "석재 임프",
+    "name_en": "Stone Imp",
+    "family": "construct",
+    "tier": 3,
+    "hp": 75,
+    "atk": 13,
+    "def": 5,
+    "spd": 10,
+    "drops": [
+      "stariron_ingot",
+      "sunsteel_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_3.png"
+  },
+  {
+    "id": "ghoul_stalker",
+    "name_key": "mon_ghoul_stalker_name",
+    "name_ko": "구울 추적자",
+    "name_en": "Ghoul Stalker",
+    "family": "undead",
+    "tier": 1,
+    "hp": 82,
+    "atk": 12,
+    "def": 5,
+    "spd": 11,
+    "drops": [
+      "oak_timber",
+      "pine_timber"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_1.png"
+  },
+  {
+    "id": "frost_warg",
+    "name_key": "mon_frost_warg_name",
+    "name_ko": "서리 와르그",
+    "name_en": "Frost Warg",
+    "family": "beast",
+    "tier": 2,
+    "hp": 90,
+    "atk": 12,
+    "def": 5,
+    "spd": 12,
+    "drops": [
+      "ironwood_timber",
+      "silverleaf_wood"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_2.png"
+  },
+  {
+    "id": "ember_hound",
+    "name_key": "mon_ember_hound_name",
+    "name_ko": "불씨 사냥개",
+    "name_en": "Ember Hound",
+    "family": "beast",
+    "tier": 3,
+    "hp": 97,
+    "atk": 13,
+    "def": 5,
+    "spd": 13,
+    "drops": [
+      "boar_hide",
+      "wolf_pelt"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_3.png"
+  },
+  {
+    "id": "crypt_archer",
+    "name_key": "mon_crypt_archer_name",
+    "name_ko": "지하묘 궁수",
+    "name_en": "Crypt Archer",
+    "family": "undead",
+    "tier": 1,
+    "hp": 75,
+    "atk": 12,
+    "def": 5,
+    "spd": 8,
+    "drops": [
+      "drake_scale",
+      "phoenix_silk"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_1.png"
+  },
+  {
+    "id": "iron_automaton",
+    "name_key": "mon_iron_automaton_name",
+    "name_ko": "강철 자동인형",
+    "name_en": "Iron Automaton",
+    "family": "construct",
+    "tier": 2,
+    "hp": 82,
+    "atk": 12,
+    "def": 5,
+    "spd": 9,
+    "drops": [
+      "basic_herb",
+      "silverleaf_herb"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_2.png"
+  },
+  {
+    "id": "arcane_wisp",
+    "name_key": "mon_arcane_wisp_name",
+    "name_ko": "비전 도깨비불",
+    "name_en": "Arcane Wisp",
+    "family": "arcane",
+    "tier": 3,
+    "hp": 90,
+    "atk": 13,
+    "def": 5,
+    "spd": 10,
+    "drops": [
+      "moonpetal",
+      "sunblossom"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_arcane_3.png"
+  },
+  {
+    "id": "troll_bruiser",
+    "name_key": "mon_troll_bruiser_name",
+    "name_ko": "트롤 분쇄자",
+    "name_en": "Troll Bruiser",
+    "family": "beast",
+    "tier": 1,
+    "hp": 97,
+    "atk": 12,
+    "def": 5,
+    "spd": 11,
+    "drops": [
+      "dragon_lotus",
+      "elixir_dew"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_1.png"
+  },
+  {
+    "id": "gargoyle_sentry",
+    "name_key": "mon_gargoyle_sentry_name",
+    "name_ko": "가고일 파수꾼",
+    "name_en": "Gargoyle Sentry",
+    "family": "construct",
+    "tier": 2,
+    "hp": 75,
+    "atk": 12,
+    "def": 5,
+    "spd": 12,
+    "drops": [
+      "quicksilver",
+      "amber_resin"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_2.png"
+  },
+  {
+    "id": "venom_basilisk",
+    "name_key": "mon_venom_basilisk_name",
+    "name_ko": "맹독 바실리스크",
+    "name_en": "Venom Basilisk",
+    "family": "dragon",
+    "tier": 3,
+    "hp": 82,
+    "atk": 13,
+    "def": 5,
+    "spd": 13,
+    "drops": [
+      "star_distillate",
+      "panacea_essence"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_dragon_3.png"
+  },
+  {
+    "id": "wraith_mage",
+    "name_key": "mon_wraith_mage_name",
+    "name_ko": "망령 마도사",
+    "name_en": "Wraith Mage",
+    "family": "undead",
+    "tier": 1,
+    "hp": 90,
+    "atk": 12,
+    "def": 5,
+    "spd": 8,
+    "drops": [
+      "enhance_stone_mid",
+      "enhance_stone_high"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_1.png"
+  },
+  {
+    "id": "crystal_elemental",
+    "name_key": "mon_crystal_elemental_name",
+    "name_ko": "수정 정령",
+    "name_en": "Crystal Elemental",
+    "family": "arcane",
+    "tier": 2,
+    "hp": 97,
+    "atk": 12,
+    "def": 5,
+    "spd": 9,
+    "drops": [
+      "protect_destroy_charm",
+      "protect_downgrade_seal"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_arcane_2.png"
+  },
+  {
+    "id": "wyvern_hunter",
+    "name_key": "mon_wyvern_hunter_name",
+    "name_ko": "와이번 사냥꾼",
+    "name_en": "Wyvern Hunter",
+    "family": "dragon",
+    "tier": 3,
+    "hp": 75,
+    "atk": 13,
+    "def": 5,
+    "spd": 10,
+    "drops": [
+      "awakening_prism",
+      "transcend_core"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_dragon_3.png"
+  },
+  {
+    "id": "veteran_goblin_miner",
+    "name_key": "mon_veteran_goblin_miner_name",
+    "name_ko": "정예 고블린 광부",
+    "name_en": "Veteran Goblin Miner",
+    "family": "beast",
+    "tier": 3,
+    "hp": 173,
+    "atk": 25,
+    "def": 10,
+    "spd": 11,
+    "drops": [
+      "goblin_tooth",
+      "slime_gel"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_3.png"
+  },
+  {
+    "id": "veteran_timber_wolf",
+    "name_key": "mon_veteran_timber_wolf_name",
+    "name_ko": "정예 참나무 늑대",
+    "name_en": "Veteran Timber Wolf",
+    "family": "beast",
+    "tier": 4,
+    "hp": 189,
+    "atk": 27,
+    "def": 10,
+    "spd": 12,
+    "drops": [
+      "bone_shard",
+      "harpy_feather"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_4.png"
+  },
+  {
+    "id": "veteran_cave_slime",
+    "name_key": "mon_veteran_cave_slime_name",
+    "name_ko": "정예 동굴 슬라임",
+    "name_en": "Veteran Cave Slime",
+    "family": "beast",
+    "tier": 5,
+    "hp": 204,
+    "atk": 29,
+    "def": 10,
+    "spd": 13,
+    "drops": [
+      "gargoyle_stone",
+      "basilisk_venom"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_5.png"
+  },
+  {
+    "id": "veteran_rust_beetle",
+    "name_key": "mon_veteran_rust_beetle_name",
+    "name_ko": "정예 녹슨 갑충",
+    "name_en": "Veteran Rust Beetle",
+    "family": "construct",
+    "tier": 3,
+    "hp": 157,
+    "atk": 25,
+    "def": 10,
+    "spd": 8,
+    "drops": [
+      "lich_phylactery_dust",
+      "griffin_plume"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_3.png"
+  },
+  {
+    "id": "veteran_bog_leech",
+    "name_key": "mon_veteran_bog_leech_name",
+    "name_ko": "정예 늪지 거머리",
+    "name_en": "Veteran Bog Leech",
+    "family": "beast",
+    "tier": 4,
+    "hp": 173,
+    "atk": 27,
+    "def": 10,
+    "spd": 9,
+    "drops": [
+      "hydra_blood",
+      "wyrm_heart"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_4.png"
+  },
+  {
+    "id": "veteran_skeleton_footman",
+    "name_key": "mon_veteran_skeleton_footman_name",
+    "name_ko": "정예 해골 보병",
+    "name_en": "Veteran Skeleton Footman",
+    "family": "undead",
+    "tier": 5,
+    "hp": 189,
+    "atk": 29,
+    "def": 10,
+    "spd": 10,
+    "drops": [
+      "abyss_shard",
+      "eclipse_feather"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_5.png"
+  },
+  {
+    "id": "veteran_orc_raider",
+    "name_key": "mon_veteran_orc_raider_name",
+    "name_ko": "정예 오크 약탈자",
+    "name_en": "Veteran Orc Raider",
+    "family": "beast",
+    "tier": 3,
+    "hp": 204,
+    "atk": 25,
+    "def": 10,
+    "spd": 11,
+    "drops": [
+      "quartz_crystal",
+      "ruby_shard"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_3.png"
+  },
+  {
+    "id": "veteran_harpy_scout",
+    "name_key": "mon_veteran_harpy_scout_name",
+    "name_ko": "정예 하피 정찰병",
+    "name_en": "Veteran Harpy Scout",
+    "family": "beast",
+    "tier": 4,
+    "hp": 157,
+    "atk": 27,
+    "def": 10,
+    "spd": 12,
+    "drops": [
+      "emerald_shard",
+      "diamond_core"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_4.png"
+  },
+  {
+    "id": "veteran_stone_imp",
+    "name_key": "mon_veteran_stone_imp_name",
+    "name_ko": "정예 석재 임프",
+    "name_en": "Veteran Stone Imp",
+    "family": "construct",
+    "tier": 5,
+    "hp": 173,
+    "atk": 29,
+    "def": 10,
+    "spd": 13,
+    "drops": [
+      "fine_cloth",
+      "royal_spices"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_5.png"
+  },
+  {
+    "id": "veteran_ghoul_stalker",
+    "name_key": "mon_veteran_ghoul_stalker_name",
+    "name_ko": "정예 구울 추적자",
+    "name_en": "Veteran Ghoul Stalker",
+    "family": "undead",
+    "tier": 3,
+    "hp": 189,
+    "atk": 25,
+    "def": 10,
+    "spd": 8,
+    "drops": [
+      "porcelain_ware",
+      "silk_bolt"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_3.png"
+  },
+  {
+    "id": "veteran_frost_warg",
+    "name_key": "mon_veteran_frost_warg_name",
+    "name_ko": "정예 서리 와르그",
+    "name_en": "Veteran Frost Warg",
+    "family": "beast",
+    "tier": 4,
+    "hp": 204,
+    "atk": 27,
+    "def": 10,
+    "spd": 9,
+    "drops": [
+      "brass_gear",
+      "rune_parchment"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_4.png"
+  },
+  {
+    "id": "veteran_ember_hound",
+    "name_key": "mon_veteran_ember_hound_name",
+    "name_ko": "정예 불씨 사냥개",
+    "name_en": "Veteran Ember Hound",
+    "family": "beast",
+    "tier": 5,
+    "hp": 157,
+    "atk": 29,
+    "def": 10,
+    "spd": 10,
+    "drops": [
+      "sun_oil",
+      "imperial_velvet"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_5.png"
+  },
+  {
+    "id": "veteran_crypt_archer",
+    "name_key": "mon_veteran_crypt_archer_name",
+    "name_ko": "정예 지하묘 궁수",
+    "name_en": "Veteran Crypt Archer",
+    "family": "undead",
+    "tier": 3,
+    "hp": 173,
+    "atk": 25,
+    "def": 10,
+    "spd": 11,
+    "drops": [
+      "runic_bronze_cog",
+      "sunforge_ember"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_3.png"
+  },
+  {
+    "id": "veteran_iron_automaton",
+    "name_key": "mon_veteran_iron_automaton_name",
+    "name_ko": "정예 강철 자동인형",
+    "name_en": "Veteran Iron Automaton",
+    "family": "construct",
+    "tier": 4,
+    "hp": 189,
+    "atk": 27,
+    "def": 10,
+    "spd": 12,
+    "drops": [
+      "dragonsteel_rivet",
+      "ancient_aether_coil"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_4.png"
+  },
+  {
+    "id": "veteran_arcane_wisp",
+    "name_key": "mon_veteran_arcane_wisp_name",
+    "name_ko": "정예 비전 도깨비불",
+    "name_en": "Veteran Arcane Wisp",
+    "family": "arcane",
+    "tier": 5,
+    "hp": 204,
+    "atk": 29,
+    "def": 10,
+    "spd": 13,
+    "drops": [
+      "world_anvil_splinter",
+      "sovereign_seal_wax"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_arcane_5.png"
+  },
+  {
+    "id": "veteran_troll_bruiser",
+    "name_key": "mon_veteran_troll_bruiser_name",
+    "name_ko": "정예 트롤 분쇄자",
+    "name_en": "Veteran Troll Bruiser",
+    "family": "beast",
+    "tier": 3,
+    "hp": 157,
+    "atk": 25,
+    "def": 10,
+    "spd": 8,
+    "drops": [
+      "origin_spark",
+      "transcendent_alloy"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_3.png"
+  },
+  {
+    "id": "veteran_gargoyle_sentry",
+    "name_key": "mon_veteran_gargoyle_sentry_name",
+    "name_ko": "정예 가고일 파수꾼",
+    "name_en": "Veteran Gargoyle Sentry",
+    "family": "construct",
+    "tier": 4,
+    "hp": 173,
+    "atk": 27,
+    "def": 10,
+    "spd": 9,
+    "drops": [
+      "copper_ore",
+      "tin_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_4.png"
+  },
+  {
+    "id": "veteran_venom_basilisk",
+    "name_key": "mon_veteran_venom_basilisk_name",
+    "name_ko": "정예 맹독 바실리스크",
+    "name_en": "Veteran Venom Basilisk",
+    "family": "dragon",
+    "tier": 5,
+    "hp": 189,
+    "atk": 29,
+    "def": 10,
+    "spd": 10,
+    "drops": [
+      "silver_ore",
+      "gold_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_dragon_5.png"
+  },
+  {
+    "id": "veteran_wraith_mage",
+    "name_key": "mon_veteran_wraith_mage_name",
+    "name_ko": "정예 망령 마도사",
+    "name_en": "Veteran Wraith Mage",
+    "family": "undead",
+    "tier": 3,
+    "hp": 204,
+    "atk": 25,
+    "def": 10,
+    "spd": 11,
+    "drops": [
+      "mithril_ore",
+      "orichalcum_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_3.png"
+  },
+  {
+    "id": "veteran_crystal_elemental",
+    "name_key": "mon_veteran_crystal_elemental_name",
+    "name_ko": "정예 수정 정령",
+    "name_en": "Veteran Crystal Elemental",
+    "family": "arcane",
+    "tier": 4,
+    "hp": 157,
+    "atk": 27,
+    "def": 10,
+    "spd": 12,
+    "drops": [
+      "stariron_ore",
+      "sunsteel_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_arcane_4.png"
+  },
+  {
+    "id": "veteran_wyvern_hunter",
+    "name_key": "mon_veteran_wyvern_hunter_name",
+    "name_ko": "정예 와이번 사냥꾼",
+    "name_en": "Veteran Wyvern Hunter",
+    "family": "dragon",
+    "tier": 5,
+    "hp": 173,
+    "atk": 29,
+    "def": 10,
+    "spd": 13,
+    "drops": [
+      "aether_ore",
+      "celestial_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_dragon_5.png"
+  },
+  {
+    "id": "dread_goblin_miner",
+    "name_key": "mon_dread_goblin_miner_name",
+    "name_ko": "공포의 고블린 광부",
+    "name_en": "Dread Goblin Miner",
+    "family": "beast",
+    "tier": 6,
+    "hp": 396,
+    "atk": 52,
+    "def": 22,
+    "spd": 8,
+    "drops": [
+      "iron_ingot",
+      "steel_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_6.png"
+  },
+  {
+    "id": "dread_timber_wolf",
+    "name_key": "mon_dread_timber_wolf_name",
+    "name_ko": "공포의 참나무 늑대",
+    "name_en": "Dread Timber Wolf",
+    "family": "beast",
+    "tier": 7,
+    "hp": 429,
+    "atk": 57,
+    "def": 22,
+    "spd": 9,
+    "drops": [
+      "tempered_steel",
+      "cobalt_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_7.png"
+  },
+  {
+    "id": "dread_cave_slime",
+    "name_key": "mon_dread_cave_slime_name",
+    "name_ko": "공포의 동굴 슬라임",
+    "name_en": "Dread Cave Slime",
+    "family": "beast",
+    "tier": 8,
+    "hp": 330,
+    "atk": 61,
+    "def": 22,
+    "spd": 10,
+    "drops": [
+      "orichalcum_ingot",
+      "adamantite_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_8.png"
+  },
+  {
+    "id": "dread_rust_beetle",
+    "name_key": "mon_dread_rust_beetle_name",
+    "name_ko": "공포의 녹슨 갑충",
+    "name_en": "Dread Rust Beetle",
+    "family": "construct",
+    "tier": 6,
+    "hp": 363,
+    "atk": 52,
+    "def": 22,
+    "spd": 11,
+    "drops": [
+      "sunsteel_ingot",
+      "aetherium_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_6.png"
+  },
+  {
+    "id": "dread_bog_leech",
+    "name_key": "mon_dread_bog_leech_name",
+    "name_ko": "공포의 늪지 거머리",
+    "name_en": "Dread Bog Leech",
+    "family": "beast",
+    "tier": 7,
+    "hp": 396,
+    "atk": 57,
+    "def": 22,
+    "spd": 12,
+    "drops": [
+      "pine_timber",
+      "ash_timber"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_7.png"
+  },
+  {
+    "id": "dread_skeleton_footman",
+    "name_key": "mon_dread_skeleton_footman_name",
+    "name_ko": "공포의 해골 보병",
+    "name_en": "Dread Skeleton Footman",
+    "family": "undead",
+    "tier": 8,
+    "hp": 429,
+    "atk": 61,
+    "def": 22,
+    "spd": 13,
+    "drops": [
+      "silverleaf_wood",
+      "worldtree_bough"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_8.png"
+  },
+  {
+    "id": "dread_orc_raider",
+    "name_key": "mon_dread_orc_raider_name",
+    "name_ko": "공포의 오크 약탈자",
+    "name_en": "Dread Orc Raider",
+    "family": "beast",
+    "tier": 6,
+    "hp": 330,
+    "atk": 52,
+    "def": 22,
+    "spd": 8,
+    "drops": [
+      "wolf_pelt",
+      "wyvern_leather"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_6.png"
+  },
+  {
+    "id": "dread_harpy_scout",
+    "name_key": "mon_dread_harpy_scout_name",
+    "name_ko": "공포의 하피 정찰병",
+    "name_en": "Dread Harpy Scout",
+    "family": "beast",
+    "tier": 7,
+    "hp": 363,
+    "atk": 57,
+    "def": 22,
+    "spd": 9,
+    "drops": [
+      "phoenix_silk",
+      "astral_weave"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_7.png"
+  },
+  {
+    "id": "dread_stone_imp",
+    "name_key": "mon_dread_stone_imp_name",
+    "name_ko": "공포의 석재 임프",
+    "name_en": "Dread Stone Imp",
+    "family": "construct",
+    "tier": 8,
+    "hp": 396,
+    "atk": 61,
+    "def": 22,
+    "spd": 10,
+    "drops": [
+      "silverleaf_herb",
+      "bloodroot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_8.png"
+  },
+  {
+    "id": "dread_ghoul_stalker",
+    "name_key": "mon_dread_ghoul_stalker_name",
+    "name_ko": "공포의 구울 추적자",
+    "name_en": "Dread Ghoul Stalker",
+    "family": "undead",
+    "tier": 6,
+    "hp": 429,
+    "atk": 52,
+    "def": 22,
+    "spd": 11,
+    "drops": [
+      "sunblossom",
+      "frostmint"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_6.png"
+  },
+  {
+    "id": "dread_frost_warg",
+    "name_key": "mon_dread_frost_warg_name",
+    "name_ko": "공포의 서리 와르그",
+    "name_en": "Dread Frost Warg",
+    "family": "beast",
+    "tier": 7,
+    "hp": 330,
+    "atk": 57,
+    "def": 22,
+    "spd": 12,
+    "drops": [
+      "elixir_dew",
+      "alchemical_salt"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_7.png"
+  },
+  {
+    "id": "dread_ember_hound",
+    "name_key": "mon_dread_ember_hound_name",
+    "name_ko": "공포의 불씨 사냥개",
+    "name_en": "Dread Ember Hound",
+    "family": "beast",
+    "tier": 8,
+    "hp": 363,
+    "atk": 61,
+    "def": 22,
+    "spd": 13,
+    "drops": [
+      "amber_resin",
+      "philosopher_dust"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_8.png"
+  },
+  {
+    "id": "dread_crypt_archer",
+    "name_key": "mon_dread_crypt_archer_name",
+    "name_ko": "공포의 지하묘 궁수",
+    "name_en": "Dread Crypt Archer",
+    "family": "undead",
+    "tier": 6,
+    "hp": 396,
+    "atk": 52,
+    "def": 22,
+    "spd": 8,
+    "drops": [
+      "panacea_essence",
+      "enhance_stone_low"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_6.png"
+  },
+  {
+    "id": "dread_iron_automaton",
+    "name_key": "mon_dread_iron_automaton_name",
+    "name_ko": "공포의 강철 자동인형",
+    "name_en": "Dread Iron Automaton",
+    "family": "construct",
+    "tier": 7,
+    "hp": 429,
+    "atk": 57,
+    "def": 22,
+    "spd": 9,
+    "drops": [
+      "enhance_stone_high",
+      "enhance_stone_mythic"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_7.png"
+  },
+  {
+    "id": "dread_arcane_wisp",
+    "name_key": "mon_dread_arcane_wisp_name",
+    "name_ko": "공포의 비전 도깨비불",
+    "name_en": "Dread Arcane Wisp",
+    "family": "arcane",
+    "tier": 8,
+    "hp": 330,
+    "atk": 61,
+    "def": 22,
+    "spd": 10,
+    "drops": [
+      "protect_downgrade_seal",
+      "lucky_quench_oil"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_arcane_8.png"
+  },
+  {
+    "id": "dread_troll_bruiser",
+    "name_key": "mon_dread_troll_bruiser_name",
+    "name_ko": "공포의 트롤 분쇄자",
+    "name_en": "Dread Troll Bruiser",
+    "family": "beast",
+    "tier": 6,
+    "hp": 363,
+    "atk": 52,
+    "def": 22,
+    "spd": 11,
+    "drops": [
+      "transcend_core",
+      "reforge_flux"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_6.png"
+  },
+  {
+    "id": "dread_gargoyle_sentry",
+    "name_key": "mon_dread_gargoyle_sentry_name",
+    "name_ko": "공포의 가고일 파수꾼",
+    "name_en": "Dread Gargoyle Sentry",
+    "family": "construct",
+    "tier": 7,
+    "hp": 396,
+    "atk": 57,
+    "def": 22,
+    "spd": 12,
+    "drops": [
+      "slime_gel",
+      "orc_tusk"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_7.png"
+  },
+  {
+    "id": "dread_venom_basilisk",
+    "name_key": "mon_dread_venom_basilisk_name",
+    "name_ko": "공포의 맹독 바실리스크",
+    "name_en": "Dread Venom Basilisk",
+    "family": "dragon",
+    "tier": 8,
+    "hp": 429,
+    "atk": 61,
+    "def": 22,
+    "spd": 13,
+    "drops": [
+      "harpy_feather",
+      "troll_marrow"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_dragon_8.png"
+  },
+  {
+    "id": "dread_wraith_mage",
+    "name_key": "mon_dread_wraith_mage_name",
+    "name_ko": "공포의 망령 마도사",
+    "name_en": "Dread Wraith Mage",
+    "family": "undead",
+    "tier": 6,
+    "hp": 330,
+    "atk": 52,
+    "def": 22,
+    "spd": 8,
+    "drops": [
+      "basilisk_venom",
+      "golem_core"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_6.png"
+  },
+  {
+    "id": "dread_crystal_elemental",
+    "name_key": "mon_dread_crystal_elemental_name",
+    "name_ko": "공포의 수정 정령",
+    "name_en": "Dread Crystal Elemental",
+    "family": "arcane",
+    "tier": 7,
+    "hp": 363,
+    "atk": 57,
+    "def": 22,
+    "spd": 9,
+    "drops": [
+      "griffin_plume",
+      "chimera_horn"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_arcane_7.png"
+  },
+  {
+    "id": "dread_wyvern_hunter",
+    "name_key": "mon_dread_wyvern_hunter_name",
+    "name_ko": "공포의 와이번 사냥꾼",
+    "name_en": "Dread Wyvern Hunter",
+    "family": "dragon",
+    "tier": 8,
+    "hp": 396,
+    "atk": 61,
+    "def": 22,
+    "spd": 10,
+    "drops": [
+      "wyrm_heart",
+      "titan_plate"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_dragon_8.png"
+  },
+  {
+    "id": "astral_goblin_miner",
+    "name_key": "mon_astral_goblin_miner_name",
+    "name_ko": "성광 고블린 광부",
+    "name_en": "Astral Goblin Miner",
+    "family": "beast",
+    "tier": 9,
+    "hp": 858,
+    "atk": 105,
+    "def": 44,
+    "spd": 11,
+    "drops": [
+      "eclipse_feather",
+      "chronos_sand"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_9.png"
+  },
+  {
+    "id": "astral_timber_wolf",
+    "name_key": "mon_astral_timber_wolf_name",
+    "name_ko": "성광 참나무 늑대",
+    "name_en": "Astral Timber Wolf",
+    "family": "beast",
+    "tier": 10,
+    "hp": 660,
+    "atk": 114,
+    "def": 44,
+    "spd": 12,
+    "drops": [
+      "ruby_shard",
+      "sapphire_shard"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_10.png"
+  },
+  {
+    "id": "astral_cave_slime",
+    "name_key": "mon_astral_cave_slime_name",
+    "name_ko": "성광 동굴 슬라임",
+    "name_en": "Astral Cave Slime",
+    "family": "beast",
+    "tier": 11,
+    "hp": 726,
+    "atk": 122,
+    "def": 44,
+    "spd": 13,
+    "drops": [
+      "diamond_core",
+      "star_gem"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_11.png"
+  },
+  {
+    "id": "astral_rust_beetle",
+    "name_key": "mon_astral_rust_beetle_name",
+    "name_ko": "성광 녹슨 갑충",
+    "name_en": "Astral Rust Beetle",
+    "family": "construct",
+    "tier": 9,
+    "hp": 792,
+    "atk": 105,
+    "def": 44,
+    "spd": 8,
+    "drops": [
+      "royal_spices",
+      "amber_wine"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_9.png"
+  },
+  {
+    "id": "astral_bog_leech",
+    "name_key": "mon_astral_bog_leech_name",
+    "name_ko": "성광 늪지 거머리",
+    "name_en": "Astral Bog Leech",
+    "family": "beast",
+    "tier": 10,
+    "hp": 858,
+    "atk": 114,
+    "def": 44,
+    "spd": 9,
+    "drops": [
+      "silk_bolt",
+      "glass_lens"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_10.png"
+  },
+  {
+    "id": "astral_skeleton_footman",
+    "name_key": "mon_astral_skeleton_footman_name",
+    "name_ko": "성광 해골 보병",
+    "name_en": "Astral Skeleton Footman",
+    "family": "undead",
+    "tier": 11,
+    "hp": 660,
+    "atk": 122,
+    "def": 44,
+    "spd": 10,
+    "drops": [
+      "rune_parchment",
+      "royal_ink"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_11.png"
+  },
+  {
+    "id": "astral_orc_raider",
+    "name_key": "mon_astral_orc_raider_name",
+    "name_ko": "성광 오크 약탈자",
+    "name_en": "Astral Orc Raider",
+    "family": "beast",
+    "tier": 9,
+    "hp": 726,
+    "atk": 105,
+    "def": 44,
+    "spd": 11,
+    "drops": [
+      "imperial_velvet",
+      "ancient_tablet_frag"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_9.png"
+  },
+  {
+    "id": "astral_harpy_scout",
+    "name_key": "mon_astral_harpy_scout_name",
+    "name_ko": "성광 하피 정찰병",
+    "name_en": "Astral Harpy Scout",
+    "family": "beast",
+    "tier": 10,
+    "hp": 792,
+    "atk": 114,
+    "def": 44,
+    "spd": 12,
+    "drops": [
+      "sunforge_ember",
+      "star_compass_needle"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_10.png"
+  },
+  {
+    "id": "astral_stone_imp",
+    "name_key": "mon_astral_stone_imp_name",
+    "name_ko": "성광 석재 임프",
+    "name_en": "Astral Stone Imp",
+    "family": "construct",
+    "tier": 11,
+    "hp": 858,
+    "atk": 122,
+    "def": 44,
+    "spd": 13,
+    "drops": [
+      "ancient_aether_coil",
+      "celestial_prism"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_11.png"
+  },
+  {
+    "id": "astral_ghoul_stalker",
+    "name_key": "mon_astral_ghoul_stalker_name",
+    "name_ko": "성광 구울 추적자",
+    "name_en": "Astral Ghoul Stalker",
+    "family": "undead",
+    "tier": 9,
+    "hp": 660,
+    "atk": 105,
+    "def": 44,
+    "spd": 8,
+    "drops": [
+      "sovereign_seal_wax",
+      "eternity_thread"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_9.png"
+  },
+  {
+    "id": "astral_frost_warg",
+    "name_key": "mon_astral_frost_warg_name",
+    "name_ko": "성광 서리 와르그",
+    "name_en": "Astral Frost Warg",
+    "family": "beast",
+    "tier": 10,
+    "hp": 726,
+    "atk": 114,
+    "def": 44,
+    "spd": 9,
+    "drops": [
+      "transcendent_alloy",
+      "iron_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_10.png"
+  },
+  {
+    "id": "astral_ember_hound",
+    "name_key": "mon_astral_ember_hound_name",
+    "name_ko": "성광 불씨 사냥개",
+    "name_en": "Astral Ember Hound",
+    "family": "beast",
+    "tier": 11,
+    "hp": 792,
+    "atk": 122,
+    "def": 44,
+    "spd": 10,
+    "drops": [
+      "tin_ore",
+      "coal_chunk"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_11.png"
+  },
+  {
+    "id": "astral_crypt_archer",
+    "name_key": "mon_astral_crypt_archer_name",
+    "name_ko": "성광 지하묘 궁수",
+    "name_en": "Astral Crypt Archer",
+    "family": "undead",
+    "tier": 9,
+    "hp": 858,
+    "atk": 105,
+    "def": 44,
+    "spd": 11,
+    "drops": [
+      "gold_ore",
+      "cobalt_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_9.png"
+  },
+  {
+    "id": "astral_iron_automaton",
+    "name_key": "mon_astral_iron_automaton_name",
+    "name_ko": "성광 강철 자동인형",
+    "name_en": "Astral Iron Automaton",
+    "family": "construct",
+    "tier": 10,
+    "hp": 660,
+    "atk": 114,
+    "def": 44,
+    "spd": 12,
+    "drops": [
+      "orichalcum_ore",
+      "adamantite_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_10.png"
+  },
+  {
+    "id": "astral_arcane_wisp",
+    "name_key": "mon_astral_arcane_wisp_name",
+    "name_ko": "성광 비전 도깨비불",
+    "name_en": "Astral Arcane Wisp",
+    "family": "arcane",
+    "tier": 11,
+    "hp": 726,
+    "atk": 122,
+    "def": 44,
+    "spd": 13,
+    "drops": [
+      "sunsteel_ore",
+      "void_ore"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_arcane_11.png"
+  },
+  {
+    "id": "astral_troll_bruiser",
+    "name_key": "mon_astral_troll_bruiser_name",
+    "name_ko": "성광 트롤 분쇄자",
+    "name_en": "Astral Troll Bruiser",
+    "family": "beast",
+    "tier": 9,
+    "hp": 792,
+    "atk": 105,
+    "def": 44,
+    "spd": 8,
+    "drops": [
+      "celestial_ore",
+      "bronze_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_beast_9.png"
+  },
+  {
+    "id": "astral_gargoyle_sentry",
+    "name_key": "mon_astral_gargoyle_sentry_name",
+    "name_ko": "성광 가고일 파수꾼",
+    "name_en": "Astral Gargoyle Sentry",
+    "family": "construct",
+    "tier": 10,
+    "hp": 858,
+    "atk": 114,
+    "def": 44,
+    "spd": 9,
+    "drops": [
+      "steel_ingot",
+      "silver_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_construct_10.png"
+  },
+  {
+    "id": "astral_venom_basilisk",
+    "name_key": "mon_astral_venom_basilisk_name",
+    "name_ko": "성광 맹독 바실리스크",
+    "name_en": "Astral Venom Basilisk",
+    "family": "dragon",
+    "tier": 11,
+    "hp": 660,
+    "atk": 122,
+    "def": 44,
+    "spd": 10,
+    "drops": [
+      "cobalt_ingot",
+      "mithril_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_dragon_11.png"
+  },
+  {
+    "id": "astral_wraith_mage",
+    "name_key": "mon_astral_wraith_mage_name",
+    "name_ko": "성광 망령 마도사",
+    "name_en": "Astral Wraith Mage",
+    "family": "undead",
+    "tier": 9,
+    "hp": 726,
+    "atk": 105,
+    "def": 44,
+    "spd": 11,
+    "drops": [
+      "adamantite_ingot",
+      "stariron_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_undead_9.png"
+  },
+  {
+    "id": "astral_crystal_elemental",
+    "name_key": "mon_astral_crystal_elemental_name",
+    "name_ko": "성광 수정 정령",
+    "name_en": "Astral Crystal Elemental",
+    "family": "arcane",
+    "tier": 10,
+    "hp": 792,
+    "atk": 114,
+    "def": 44,
+    "spd": 12,
+    "drops": [
+      "aetherium_ingot",
+      "oak_timber"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_arcane_10.png"
+  },
+  {
+    "id": "astral_wyvern_hunter",
+    "name_key": "mon_astral_wyvern_hunter_name",
+    "name_ko": "성광 와이번 사냥꾼",
+    "name_en": "Astral Wyvern Hunter",
+    "family": "dragon",
+    "tier": 11,
+    "hp": 858,
+    "atk": 122,
+    "def": 44,
+    "spd": 13,
+    "drops": [
+      "ash_timber",
+      "ironwood_timber"
+    ],
+    "sprite_sheet": "res://assets/art/monsters/mon_dragon_11.png"
+  }
+]

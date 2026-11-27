@@ -1,0 +1,410 @@
+[
+  {
+    "id": "boss_goblin_chieftain",
+    "name_key": "boss_boss_goblin_chieftain_name",
+    "name_ko": "고블린 대족장 크라그",
+    "name_en": "Goblin Chieftain Krag",
+    "family": "beast",
+    "tier": 1,
+    "hp": 255,
+    "atk": 26,
+    "def": 12,
+    "spd": 10,
+    "drops": [
+      "philosopher_dust",
+      "chronos_sand"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_goblin_chieftain.png"
+  },
+  {
+    "id": "boss_iron_golem",
+    "name_key": "boss_boss_iron_golem_name",
+    "name_ko": "강철 골렘 군주",
+    "name_en": "Iron Golem Lord",
+    "family": "construct",
+    "tier": 2,
+    "hp": 362,
+    "atk": 34,
+    "def": 16,
+    "spd": 11,
+    "drops": [
+      "enhance_stone_mid",
+      "emerald_shard"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_iron_golem.png"
+  },
+  {
+    "id": "boss_swamp_hydra",
+    "name_key": "boss_boss_swamp_hydra_name",
+    "name_ko": "안개늪 히드라",
+    "name_en": "Mire Hydra",
+    "family": "dragon",
+    "tier": 2,
+    "hp": 362,
+    "atk": 34,
+    "def": 16,
+    "spd": 11,
+    "drops": [
+      "protect_downgrade_seal",
+      "royal_spices"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_swamp_hydra.png"
+  },
+  {
+    "id": "boss_bone_sovereign",
+    "name_key": "boss_boss_bone_sovereign_name",
+    "name_ko": "지하묘 해골왕",
+    "name_en": "Crypt Bone Sovereign",
+    "family": "undead",
+    "tier": 3,
+    "hp": 515,
+    "atk": 45,
+    "def": 20,
+    "spd": 12,
+    "drops": [
+      "reforge_flux",
+      "glass_lens"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_bone_sovereign.png"
+  },
+  {
+    "id": "boss_silver_griffin",
+    "name_key": "boss_boss_silver_griffin_name",
+    "name_ko": "은빛 그리핀 제왕",
+    "name_en": "Silver Griffin Monarch",
+    "family": "beast",
+    "tier": 3,
+    "hp": 515,
+    "atk": 45,
+    "def": 20,
+    "spd": 12,
+    "drops": [
+      "bone_shard",
+      "sun_oil"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_silver_griffin.png"
+  },
+  {
+    "id": "boss_orc_warlord",
+    "name_key": "boss_boss_orc_warlord_name",
+    "name_ko": "붉은 엄니 대군주",
+    "name_en": "Redtusk Warlord",
+    "family": "beast",
+    "tier": 4,
+    "hp": 731,
+    "atk": 60,
+    "def": 26,
+    "spd": 13,
+    "drops": [
+      "basilisk_venom",
+      "sunforge_ember"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_orc_warlord.png"
+  },
+  {
+    "id": "boss_kraken_spawn",
+    "name_key": "boss_boss_kraken_spawn_name",
+    "name_ko": "청옥 해안 크라켄",
+    "name_en": "Azure Coast Kraken",
+    "family": "beast",
+    "tier": 4,
+    "hp": 731,
+    "atk": 60,
+    "def": 26,
+    "spd": 13,
+    "drops": [
+      "chimera_horn",
+      "celestial_prism"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_kraken_spawn.png"
+  },
+  {
+    "id": "boss_frost_giant",
+    "name_key": "boss_boss_frost_giant_name",
+    "name_ko": "서리봉 거인 족장",
+    "name_en": "Frostpeak Giant Jarl",
+    "family": "construct",
+    "tier": 5,
+    "hp": 1039,
+    "atk": 80,
+    "def": 34,
+    "spd": 9,
+    "drops": [
+      "abyss_shard",
+      "origin_spark"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_frost_giant.png"
+  },
+  {
+    "id": "boss_magma_colossus",
+    "name_key": "boss_boss_magma_colossus_name",
+    "name_ko": "용암 거신",
+    "name_en": "Magma Colossus",
+    "family": "construct",
+    "tier": 5,
+    "hp": 1039,
+    "atk": 80,
+    "def": 34,
+    "spd": 9,
+    "drops": [
+      "ruby_shard",
+      "tin_ore"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_magma_colossus.png"
+  },
+  {
+    "id": "boss_cobalt_wyrm",
+    "name_key": "boss_boss_cobalt_wyrm_name",
+    "name_ko": "코발트 지저용",
+    "name_en": "Cobalt Deepwyrm",
+    "family": "dragon",
+    "tier": 6,
+    "hp": 1475,
+    "atk": 105,
+    "def": 43,
+    "spd": 10,
+    "drops": [
+      "star_gem",
+      "cobalt_ore"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_cobalt_wyrm.png"
+  },
+  {
+    "id": "boss_arch_lich",
+    "name_key": "boss_boss_arch_lich_name",
+    "name_ko": "폐허 대리치 말자르",
+    "name_en": "Arch-Lich Malzar",
+    "family": "undead",
+    "tier": 6,
+    "hp": 1475,
+    "atk": 105,
+    "def": 43,
+    "spd": 10,
+    "drops": [
+      "porcelain_ware",
+      "stariron_ore"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_arch_lich.png"
+  },
+  {
+    "id": "boss_mithril_sentinel",
+    "name_key": "boss_boss_mithril_sentinel_name",
+    "name_ko": "미스릴 고대 수호자",
+    "name_en": "Mithril Ancient Sentinel",
+    "family": "construct",
+    "tier": 7,
+    "hp": 2095,
+    "atk": 139,
+    "def": 56,
+    "spd": 11,
+    "drops": [
+      "rune_parchment",
+      "celestial_ore"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_mithril_sentinel.png"
+  },
+  {
+    "id": "boss_crimson_chimera",
+    "name_key": "boss_boss_crimson_chimera_name",
+    "name_ko": "진홍 화산 키메라",
+    "name_en": "Crimson Caldera Chimera",
+    "family": "beast",
+    "tier": 7,
+    "hp": 2095,
+    "atk": 139,
+    "def": 56,
+    "spd": 11,
+    "drops": [
+      "ancient_tablet_frag",
+      "silver_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_crimson_chimera.png"
+  },
+  {
+    "id": "boss_elder_treant",
+    "name_key": "boss_boss_elder_treant_name",
+    "name_ko": "에메랄드 고목신",
+    "name_en": "Emerald Elder Treant",
+    "family": "arcane",
+    "tier": 8,
+    "hp": 2975,
+    "atk": 184,
+    "def": 72,
+    "spd": 12,
+    "drops": [
+      "dragonsteel_rivet",
+      "orichalcum_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_elder_treant.png"
+  },
+  {
+    "id": "boss_storm_leviathan",
+    "name_key": "boss_boss_storm_leviathan_name",
+    "name_ko": "폭풍 해룡 레비아탄",
+    "name_en": "Storm Leviathan",
+    "family": "dragon",
+    "tier": 8,
+    "hp": 2975,
+    "atk": 184,
+    "def": 72,
+    "spd": 12,
+    "drops": [
+      "sovereign_seal_wax",
+      "aetherium_ingot"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_storm_leviathan.png"
+  },
+  {
+    "id": "boss_obsidian_drake",
+    "name_key": "boss_boss_obsidian_drake_name",
+    "name_ko": "흑요석 고룡 발라크",
+    "name_en": "Obsidian Elder Drake Balak",
+    "family": "dragon",
+    "tier": 9,
+    "hp": 4225,
+    "atk": 243,
+    "def": 92,
+    "spd": 13,
+    "drops": [
+      "iron_ore",
+      "ironwood_timber"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_obsidian_drake.png"
+  },
+  {
+    "id": "boss_dread_knight",
+    "name_key": "boss_boss_dread_knight_name",
+    "name_ko": "심연 흑기사단장",
+    "name_en": "Abyssal Dread Knight",
+    "family": "undead",
+    "tier": 9,
+    "hp": 4225,
+    "atk": 243,
+    "def": 92,
+    "spd": 13,
+    "drops": [
+      "silver_ore",
+      "wolf_pelt"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_dread_knight.png"
+  },
+  {
+    "id": "boss_starfall_titan",
+    "name_key": "boss_boss_starfall_titan_name",
+    "name_ko": "별낙하 강철 거신",
+    "name_en": "Starfall Steel Titan",
+    "family": "construct",
+    "tier": 10,
+    "hp": 6000,
+    "atk": 321,
+    "def": 118,
+    "spd": 9,
+    "drops": [
+      "orichalcum_ore",
+      "astral_weave"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_starfall_titan.png"
+  },
+  {
+    "id": "boss_sunforge_phoenix",
+    "name_key": "boss_boss_sunforge_phoenix_name",
+    "name_ko": "태양화로 불사조",
+    "name_en": "Sunforge Immortal Phoenix",
+    "family": "arcane",
+    "tier": 10,
+    "hp": 6000,
+    "atk": 321,
+    "def": 118,
+    "spd": 9,
+    "drops": [
+      "void_ore",
+      "moonpetal"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_sunforge_phoenix.png"
+  },
+  {
+    "id": "boss_void_emperor",
+    "name_key": "boss_boss_void_emperor_name",
+    "name_ko": "공허의 군주 제르가",
+    "name_en": "Void Emperor Zerga",
+    "family": "arcane",
+    "tier": 10,
+    "hp": 6000,
+    "atk": 321,
+    "def": 118,
+    "spd": 9,
+    "drops": [
+      "iron_ingot",
+      "elixir_dew"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_void_emperor.png"
+  },
+  {
+    "id": "boss_astral_dragon",
+    "name_key": "boss_boss_astral_dragon_name",
+    "name_ko": "성광 성좌룡 아스트라",
+    "name_en": "Astral Star-Dragon Astra",
+    "family": "dragon",
+    "tier": 11,
+    "hp": 8520,
+    "atk": 423,
+    "def": 151,
+    "spd": 10,
+    "drops": [
+      "cobalt_ingot",
+      "philosopher_dust"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_astral_dragon.png"
+  },
+  {
+    "id": "boss_chronos_warden",
+    "name_key": "boss_boss_chronos_warden_name",
+    "name_ko": "시간의 수호자 크로노스",
+    "name_en": "Chronos Time Warden",
+    "family": "arcane",
+    "tier": 11,
+    "hp": 8520,
+    "atk": 423,
+    "def": 151,
+    "spd": 10,
+    "drops": [
+      "stariron_ingot",
+      "enhance_stone_mid"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_chronos_warden.png"
+  },
+  {
+    "id": "boss_primordial_smith",
+    "name_key": "boss_boss_primordial_smith_name",
+    "name_ko": "태초의 대장장이 거신",
+    "name_en": "Primordial Forge Colossus",
+    "family": "construct",
+    "tier": 11,
+    "hp": 8520,
+    "atk": 423,
+    "def": 151,
+    "spd": 10,
+    "drops": [
+      "pine_timber",
+      "protect_downgrade_seal"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_primordial_smith.png"
+  },
+  {
+    "id": "boss_eclipse_sovereign",
+    "name_key": "boss_boss_eclipse_sovereign_name",
+    "name_ko": "일식 초월 제왕",
+    "name_en": "Eclipse Transcendent Sovereign",
+    "family": "arcane",
+    "tier": 11,
+    "hp": 8520,
+    "atk": 423,
+    "def": 151,
+    "spd": 10,
+    "drops": [
+      "worldtree_bough",
+      "reforge_flux"
+    ],
+    "sprite_sheet": "res://assets/art/bosses/boss_boss_eclipse_sovereign.png"
+  }
+]

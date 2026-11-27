@@ -1,0 +1,1984 @@
+[
+  {
+    "id": "bld_forge_workshop",
+    "name_key": "bld_bld_forge_workshop_name",
+    "desc_key": "bld_bld_forge_workshop_desc",
+    "name_ko": "대장간",
+    "name_en": "Blacksmith Forge",
+    "category": "village",
+    "unlock_stage": 1,
+    "max_level": 6,
+    "build_cost": {
+      "gold": 160,
+      "wood": 10,
+      "minerals": 8
+    },
+    "build_time_sec": 9.0,
+    "production_per_5s": {
+      "gold": 12,
+      "minerals": 2
+    },
+    "produces_materials": [
+      "iron_ore"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "craft_quality_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/forge_tier_1.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/forge_tier_1.png",
+      "res://assets/art/buildings/forge_tier_2.png",
+      "res://assets/art/buildings/forge_tier_3.png",
+      "res://assets/art/buildings/forge_tier_4.png",
+      "res://assets/art/buildings/forge_tier_5.png",
+      "res://assets/art/buildings/forge_tier_6.png"
+    ]
+  },
+  {
+    "id": "bld_village_house",
+    "name_key": "bld_bld_village_house_name",
+    "desc_key": "bld_bld_village_house_desc",
+    "name_ko": "주민 주택",
+    "name_en": "Village Cottage",
+    "category": "village",
+    "unlock_stage": 1,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 160,
+      "wood": 10,
+      "minerals": 8
+    },
+    "build_time_sec": 9.0,
+    "production_per_5s": {
+      "gold": 5
+    },
+    "produces_materials": [
+      "tin_ore"
+    ],
+    "pop_capacity": 15,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "resource_prod_rel_inc",
+        "value_per_level": 0.02
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_wheat_farm",
+    "name_key": "bld_bld_wheat_farm_name",
+    "desc_key": "bld_bld_wheat_farm_desc",
+    "name_ko": "밀 농장",
+    "name_en": "Wheat Farm",
+    "category": "village",
+    "unlock_stage": 1,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 160,
+      "wood": 10,
+      "minerals": 8
+    },
+    "build_time_sec": 9.0,
+    "production_per_5s": {
+      "food": 8
+    },
+    "produces_materials": [
+      "silver_ore"
+    ],
+    "pop_capacity": 4,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "farm_prod_rel_inc",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_iron_mine",
+    "name_key": "bld_bld_iron_mine_name",
+    "desc_key": "bld_bld_iron_mine_desc",
+    "name_ko": "철광산",
+    "name_en": "Iron Mine",
+    "category": "village",
+    "unlock_stage": 1,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 160,
+      "wood": 10,
+      "minerals": 8
+    },
+    "build_time_sec": 9.0,
+    "production_per_5s": {
+      "minerals": 8
+    },
+    "produces_materials": [
+      "cobalt_ore"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "resource_prod_rel_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_lumber_camp",
+    "name_key": "bld_bld_lumber_camp_name",
+    "desc_key": "bld_bld_lumber_camp_desc",
+    "name_ko": "벌목장",
+    "name_en": "Lumber Camp",
+    "category": "village",
+    "unlock_stage": 1,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 160,
+      "wood": 10,
+      "minerals": 8
+    },
+    "build_time_sec": 9.0,
+    "production_per_5s": {
+      "wood": 8
+    },
+    "produces_materials": [
+      "orichalcum_ore"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "build_speed_rel_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_herb_garden",
+    "name_key": "bld_bld_herb_garden_name",
+    "desc_key": "bld_bld_herb_garden_desc",
+    "name_ko": "약초 농원",
+    "name_en": "Herb Garden",
+    "category": "village",
+    "unlock_stage": 2,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 296,
+      "wood": 20,
+      "minerals": 16
+    },
+    "build_time_sec": 12.0,
+    "production_per_5s": {
+      "herbs": 6
+    },
+    "produces_materials": [
+      "stariron_ore"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value_per_level": 0.02
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_village_market",
+    "name_key": "bld_bld_village_market_name",
+    "desc_key": "bld_bld_village_market_desc",
+    "name_ko": "마을 시장",
+    "name_en": "Village Market",
+    "category": "village",
+    "unlock_stage": 3,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 547,
+      "wood": 30,
+      "minerals": 24
+    },
+    "build_time_sec": 15.0,
+    "production_per_5s": {
+      "gold": 24
+    },
+    "produces_materials": [
+      "void_ore"
+    ],
+    "pop_capacity": 4,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "sell_price_rel_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_traveler_inn",
+    "name_key": "bld_bld_traveler_inn_name",
+    "desc_key": "bld_bld_traveler_inn_desc",
+    "name_ko": "모험가 여관",
+    "name_en": "Traveler's Inn",
+    "category": "village",
+    "unlock_stage": 2,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 296,
+      "wood": 20,
+      "minerals": 16
+    },
+    "build_time_sec": 12.0,
+    "production_per_5s": {
+      "gold": 18,
+      "fame": 1
+    },
+    "produces_materials": [
+      "celestial_ore"
+    ],
+    "pop_capacity": 12,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "adv_xp_rel_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_village_clinic",
+    "name_key": "bld_bld_village_clinic_name",
+    "desc_key": "bld_bld_village_clinic_desc",
+    "name_ko": "마을 병원",
+    "name_en": "Village Hospital",
+    "category": "village",
+    "unlock_stage": 5,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 1874,
+      "wood": 50,
+      "minerals": 40
+    },
+    "build_time_sec": 21.0,
+    "production_per_5s": {
+      "gold": 15
+    },
+    "produces_materials": [
+      "iron_ingot"
+    ],
+    "pop_capacity": 6,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_adventurer_guild",
+    "name_key": "bld_bld_adventurer_guild_name",
+    "desc_key": "bld_bld_adventurer_guild_desc",
+    "name_ko": "모험가 길드관",
+    "name_en": "Adventurer Guildhall",
+    "category": "village",
+    "unlock_stage": 3,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 547,
+      "wood": 30,
+      "minerals": 24
+    },
+    "build_time_sec": 15.0,
+    "production_per_5s": {
+      "fame": 2,
+      "gold": 20
+    },
+    "produces_materials": [
+      "silver_ingot"
+    ],
+    "pop_capacity": 8,
+    "army_power": 10.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "loot_yield_rel_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_granary_warehouse",
+    "name_key": "bld_bld_granary_warehouse_name",
+    "desc_key": "bld_bld_granary_warehouse_desc",
+    "name_ko": "중앙 창고",
+    "name_en": "Central Warehouse",
+    "category": "village",
+    "unlock_stage": 2,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 296,
+      "wood": 20,
+      "minerals": 16
+    },
+    "build_time_sec": 12.0,
+    "production_per_5s": {
+      "food": 4,
+      "wood": 4
+    },
+    "produces_materials": [
+      "cobalt_ingot"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "offline_reward_rel_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_smeltery",
+    "name_key": "bld_bld_smeltery_name",
+    "desc_key": "bld_bld_smeltery_desc",
+    "name_ko": "제련소",
+    "name_en": "Smeltery",
+    "category": "village",
+    "unlock_stage": 3,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 547,
+      "wood": 30,
+      "minerals": 24
+    },
+    "build_time_sec": 15.0,
+    "production_per_5s": {
+      "minerals": 12
+    },
+    "produces_materials": [
+      "orichalcum_ingot"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "enhance_mat_cost_rel_red",
+        "value_per_level": 0.02
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_caravan_stable",
+    "name_key": "bld_bld_caravan_stable_name",
+    "desc_key": "bld_bld_caravan_stable_desc",
+    "name_ko": "상단 마구간",
+    "name_en": "Caravan Stable",
+    "category": "village",
+    "unlock_stage": 4,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 1013,
+      "wood": 40,
+      "minerals": 32
+    },
+    "build_time_sec": 18.0,
+    "production_per_5s": {
+      "gold": 28
+    },
+    "produces_materials": [
+      "stariron_ingot"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "caravan_capacity_rel_inc",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_village_well",
+    "name_key": "bld_bld_village_well_name",
+    "desc_key": "bld_bld_village_well_desc",
+    "name_ko": "마을 광장 우물",
+    "name_en": "Village Square Well",
+    "category": "village",
+    "unlock_stage": 6,
+    "max_level": 8,
+    "build_cost": {
+      "gold": 3467,
+      "wood": 60,
+      "minerals": 48
+    },
+    "build_time_sec": 24.0,
+    "production_per_5s": {
+      "food": 4
+    },
+    "produces_materials": [
+      "aetherium_ingot"
+    ],
+    "pop_capacity": 10,
+    "army_power": 0.0,
+    "prestige": 0.0,
+    "effects": [
+      {
+        "stat": "citizen_satisfaction_flat",
+        "value_per_level": 1.5
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_village.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_village.png"
+    ]
+  },
+  {
+    "id": "bld_commercial_district",
+    "name_key": "bld_bld_commercial_district_name",
+    "desc_key": "bld_bld_commercial_district_desc",
+    "name_ko": "상업 지구",
+    "name_en": "Commercial District",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "gold": 85
+    },
+    "produces_materials": [
+      "pine_timber"
+    ],
+    "pop_capacity": 20,
+    "army_power": 0.0,
+    "prestige": 5.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_industrial_district",
+    "name_key": "bld_bld_industrial_district_name",
+    "desc_key": "bld_bld_industrial_district_desc",
+    "name_ko": "산업 공방 지구",
+    "name_en": "Industrial District",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "minerals": 22,
+      "gold": 55
+    },
+    "produces_materials": [
+      "ironwood_timber"
+    ],
+    "pop_capacity": 15,
+    "army_power": 0.0,
+    "prestige": 5.0,
+    "effects": [
+      {
+        "stat": "craft_time_rel_red",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_medical_district",
+    "name_key": "bld_bld_medical_district_name",
+    "desc_key": "bld_bld_medical_district_desc",
+    "name_ko": "의료 지구",
+    "name_en": "Medical District",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "herbs": 16,
+      "gold": 45
+    },
+    "produces_materials": [
+      "worldtree_bough"
+    ],
+    "pop_capacity": 18,
+    "army_power": 0.0,
+    "prestige": 5.0,
+    "effects": [
+      {
+        "stat": "med_cost_rel_red",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_research_institute",
+    "name_key": "bld_bld_research_institute_name",
+    "desc_key": "bld_bld_research_institute_desc",
+    "name_ko": "도시 연구소",
+    "name_en": "City Research Institute",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "research_points": 8
+    },
+    "produces_materials": [
+      "wolf_pelt"
+    ],
+    "pop_capacity": 10,
+    "army_power": 0.0,
+    "prestige": 6.0,
+    "effects": [
+      {
+        "stat": "research_speed_rel_inc",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_city_hall",
+    "name_key": "bld_bld_city_hall_name",
+    "desc_key": "bld_bld_city_hall_desc",
+    "name_ko": "시청 행정관",
+    "name_en": "City Administration Hall",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "influence": 3,
+      "gold": 50
+    },
+    "produces_materials": [
+      "drake_scale"
+    ],
+    "pop_capacity": 25,
+    "army_power": 0.0,
+    "prestige": 8.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_paved_roads",
+    "name_key": "bld_bld_paved_roads_name",
+    "desc_key": "bld_bld_paved_roads_desc",
+    "name_ko": "석재 포장 도로망",
+    "name_en": "Paved Stone Roads",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 8,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "gold": 40
+    },
+    "produces_materials": [
+      "astral_weave"
+    ],
+    "pop_capacity": 10,
+    "army_power": 0.0,
+    "prestige": 3.0,
+    "effects": [
+      {
+        "stat": "caravan_time_rel_red",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_stone_walls",
+    "name_key": "bld_bld_stone_walls_name",
+    "desc_key": "bld_bld_stone_walls_desc",
+    "name_ko": "도시 석조 성벽",
+    "name_en": "Stone City Walls",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {},
+    "produces_materials": [
+      "silverleaf_herb"
+    ],
+    "pop_capacity": 12,
+    "army_power": 45.0,
+    "prestige": 6.0,
+    "effects": [
+      {
+        "stat": "military_power_rel_inc",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_city_bank",
+    "name_key": "bld_bld_city_bank_name",
+    "desc_key": "bld_bld_city_bank_desc",
+    "name_ko": "길드 은행",
+    "name_en": "Guild Bank",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "gold": 110
+    },
+    "produces_materials": [
+      "moonpetal"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 6.0,
+    "effects": [
+      {
+        "stat": "offline_reward_rel_inc",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_grand_bazaar",
+    "name_key": "bld_bld_grand_bazaar_name",
+    "desc_key": "bld_bld_grand_bazaar_desc",
+    "name_ko": "대바자르 경매장",
+    "name_en": "Grand Bazaar Hall",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "gold": 95,
+      "fame": 3
+    },
+    "produces_materials": [
+      "frostmint"
+    ],
+    "pop_capacity": 12,
+    "army_power": 0.0,
+    "prestige": 5.0,
+    "effects": [
+      {
+        "stat": "sell_price_rel_inc",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_mana_refinery",
+    "name_key": "bld_bld_mana_refinery_name",
+    "desc_key": "bld_bld_mana_refinery_desc",
+    "name_ko": "마석 정제탑",
+    "name_en": "Mana Stone Refinery",
+    "category": "city",
+    "unlock_stage": 7,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 6414,
+      "wood": 70,
+      "minerals": 56
+    },
+    "build_time_sec": 27.0,
+    "production_per_5s": {
+      "mana_stones": 5
+    },
+    "produces_materials": [
+      "elixir_dew"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 5.0,
+    "effects": [
+      {
+        "stat": "enhance_success_pp",
+        "value_per_level": 0.005
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_city.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_city.png"
+    ]
+  },
+  {
+    "id": "bld_knight_order_hq",
+    "name_key": "bld_bld_knight_order_hq_name",
+    "desc_key": "bld_bld_knight_order_hq_desc",
+    "name_ko": "기사단 본부",
+    "name_en": "Knight Order HQ",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {
+      "fame": 6
+    },
+    "produces_materials": [
+      "quicksilver"
+    ],
+    "pop_capacity": 20,
+    "army_power": 95.0,
+    "prestige": 12.0,
+    "effects": [
+      {
+        "stat": "combat_atk_rel_inc",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_fief_keep",
+    "name_key": "bld_bld_fief_keep_name",
+    "desc_key": "bld_bld_fief_keep_desc",
+    "name_ko": "영주 요새",
+    "name_en": "Lord's Keep",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {
+      "gold": 150,
+      "influence": 5
+    },
+    "produces_materials": [
+      "philosopher_dust"
+    ],
+    "pop_capacity": 35,
+    "army_power": 70.0,
+    "prestige": 15.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_border_watchtower",
+    "name_key": "bld_bld_border_watchtower_name",
+    "desc_key": "bld_bld_border_watchtower_desc",
+    "name_ko": "국경 망루",
+    "name_en": "Border Watchtower",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {},
+    "produces_materials": [
+      "panacea_essence"
+    ],
+    "pop_capacity": 8,
+    "army_power": 55.0,
+    "prestige": 6.0,
+    "effects": [
+      {
+        "stat": "adv_injury_rel_red",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_tax_bureau",
+    "name_key": "bld_bld_tax_bureau_name",
+    "desc_key": "bld_bld_tax_bureau_desc",
+    "name_ko": "영지 징세청",
+    "name_en": "Fief Tax Bureau",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {
+      "gold": 180
+    },
+    "produces_materials": [
+      "enhance_stone_mid"
+    ],
+    "pop_capacity": 10,
+    "army_power": 0.0,
+    "prestige": 6.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_garrison_barracks",
+    "name_key": "bld_bld_garrison_barracks_name",
+    "desc_key": "bld_bld_garrison_barracks_desc",
+    "name_ko": "영지 병영",
+    "name_en": "Fief Garrison Barracks",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {},
+    "produces_materials": [
+      "enhance_stone_mythic"
+    ],
+    "pop_capacity": 25,
+    "army_power": 85.0,
+    "prestige": 8.0,
+    "effects": [
+      {
+        "stat": "military_power_rel_inc",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_noble_manor",
+    "name_key": "bld_bld_noble_manor_name",
+    "desc_key": "bld_bld_noble_manor_desc",
+    "name_ko": "귀족 회관",
+    "name_en": "Noble Manor Hall",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {
+      "influence": 7,
+      "gold": 120
+    },
+    "produces_materials": [
+      "protect_downgrade_seal"
+    ],
+    "pop_capacity": 20,
+    "army_power": 0.0,
+    "prestige": 12.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_deep_mithril_mine",
+    "name_key": "bld_bld_deep_mithril_mine_name",
+    "desc_key": "bld_bld_deep_mithril_mine_desc",
+    "name_ko": "미스릴 대광산",
+    "name_en": "Deep Mithril Mine",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {
+      "minerals": 45,
+      "mana_stones": 4
+    },
+    "produces_materials": [
+      "awakening_prism"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 8.0,
+    "effects": [
+      {
+        "stat": "resource_prod_rel_inc",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_royal_forestry",
+    "name_key": "bld_bld_royal_forestry_name",
+    "desc_key": "bld_bld_royal_forestry_desc",
+    "name_ko": "영지 임업국",
+    "name_en": "Fief Forestry Bureau",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {
+      "wood": 45
+    },
+    "produces_materials": [
+      "reforge_flux"
+    ],
+    "pop_capacity": 0,
+    "army_power": 0.0,
+    "prestige": 5.0,
+    "effects": [
+      {
+        "stat": "build_speed_rel_inc",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_fief_granary",
+    "name_key": "bld_bld_fief_granary_name",
+    "desc_key": "bld_bld_fief_granary_desc",
+    "name_ko": "대영지 곡창",
+    "name_en": "Fief Grand Granary",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {
+      "food": 55
+    },
+    "produces_materials": [
+      "slime_gel"
+    ],
+    "pop_capacity": 25,
+    "army_power": 0.0,
+    "prestige": 6.0,
+    "effects": [
+      {
+        "stat": "farm_prod_rel_inc",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_court_apothecary",
+    "name_key": "bld_bld_court_apothecary_name",
+    "desc_key": "bld_bld_court_apothecary_desc",
+    "name_ko": "영지 약초원",
+    "name_en": "Fief Court Apothecary",
+    "category": "fief",
+    "unlock_stage": 8,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 11866,
+      "wood": 80,
+      "minerals": 64
+    },
+    "build_time_sec": 30.0,
+    "production_per_5s": {
+      "herbs": 38
+    },
+    "produces_materials": [
+      "bone_shard"
+    ],
+    "pop_capacity": 10,
+    "army_power": 0.0,
+    "prestige": 7.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value_per_level": 0.03
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_fief.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_fief.png"
+    ]
+  },
+  {
+    "id": "bld_royal_castle",
+    "name_key": "bld_bld_royal_castle_name",
+    "desc_key": "bld_bld_royal_castle_desc",
+    "name_ko": "강철 왕국 왕성",
+    "name_en": "Steel Kingdom Castle",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "gold": 450,
+      "influence": 15,
+      "fame": 12
+    },
+    "produces_materials": [
+      "troll_marrow"
+    ],
+    "pop_capacity": 80,
+    "army_power": 180.0,
+    "prestige": 40.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value_per_level": 0.06
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_royal_forge",
+    "name_key": "bld_bld_royal_forge_name",
+    "desc_key": "bld_bld_royal_forge_desc",
+    "name_ko": "왕실 대제련소",
+    "name_en": "Royal Grand Foundry",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "minerals": 80,
+      "gold": 280
+    },
+    "produces_materials": [
+      "basilisk_venom"
+    ],
+    "pop_capacity": 20,
+    "army_power": 40.0,
+    "prestige": 25.0,
+    "effects": [
+      {
+        "stat": "enhance_success_pp",
+        "value_per_level": 0.008
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_national_treasury",
+    "name_key": "bld_bld_national_treasury_name",
+    "desc_key": "bld_bld_national_treasury_desc",
+    "name_ko": "국보 전당",
+    "name_en": "National Treasure Hall",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "gold": 520,
+      "fame": 15
+    },
+    "produces_materials": [
+      "lich_phylactery_dust"
+    ],
+    "pop_capacity": 15,
+    "army_power": 0.0,
+    "prestige": 35.0,
+    "effects": [
+      {
+        "stat": "sell_price_rel_inc",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_royal_academy",
+    "name_key": "bld_bld_royal_academy_name",
+    "desc_key": "bld_bld_royal_academy_desc",
+    "name_ko": "왕립 대아카데미",
+    "name_en": "Royal Grand Academy",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "research_points": 28
+    },
+    "produces_materials": [
+      "chimera_horn"
+    ],
+    "pop_capacity": 30,
+    "army_power": 0.0,
+    "prestige": 25.0,
+    "effects": [
+      {
+        "stat": "research_speed_rel_inc",
+        "value_per_level": 0.07
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_royal_medical_center",
+    "name_key": "bld_bld_royal_medical_center_name",
+    "desc_key": "bld_bld_royal_medical_center_desc",
+    "name_ko": "국립 중앙 병원",
+    "name_en": "National Medical Center",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "herbs": 60,
+      "gold": 240
+    },
+    "produces_materials": [
+      "wyrm_heart"
+    ],
+    "pop_capacity": 40,
+    "army_power": 0.0,
+    "prestige": 22.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_diplomacy_embassy",
+    "name_key": "bld_bld_diplomacy_embassy_name",
+    "desc_key": "bld_bld_diplomacy_embassy_desc",
+    "name_ko": "국제 외교관",
+    "name_en": "International Embassy",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "influence": 18,
+      "gold": 260
+    },
+    "produces_materials": [
+      "abyss_shard"
+    ],
+    "pop_capacity": 20,
+    "army_power": 0.0,
+    "prestige": 24.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value_per_level": 0.06
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_royal_mint",
+    "name_key": "bld_bld_royal_mint_name",
+    "desc_key": "bld_bld_royal_mint_desc",
+    "name_ko": "왕립 조폐창",
+    "name_en": "Royal Mint",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "gold": 650
+    },
+    "produces_materials": [
+      "chronos_sand"
+    ],
+    "pop_capacity": 10,
+    "army_power": 0.0,
+    "prestige": 20.0,
+    "effects": [
+      {
+        "stat": "offline_reward_rel_inc",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_royal_armory",
+    "name_key": "bld_bld_royal_armory_name",
+    "desc_key": "bld_bld_royal_armory_desc",
+    "name_ko": "왕국 대병기창",
+    "name_en": "Royal Grand Armory",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {},
+    "produces_materials": [
+      "ruby_shard"
+    ],
+    "pop_capacity": 20,
+    "army_power": 210.0,
+    "prestige": 20.0,
+    "effects": [
+      {
+        "stat": "military_power_rel_inc",
+        "value_per_level": 0.07
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_high_court",
+    "name_key": "bld_bld_high_court_name",
+    "desc_key": "bld_bld_high_court_desc",
+    "name_ko": "왕국 대법원",
+    "name_en": "Kingdom High Court",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "influence": 14
+    },
+    "produces_materials": [
+      "emerald_shard"
+    ],
+    "pop_capacity": 25,
+    "army_power": 30.0,
+    "prestige": 22.0,
+    "effects": [
+      {
+        "stat": "citizen_satisfaction_flat",
+        "value_per_level": 2.5
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_grand_port",
+    "name_key": "bld_bld_grand_port_name",
+    "desc_key": "bld_bld_grand_port_desc",
+    "name_ko": "국제 무역 대항만",
+    "name_en": "International Grand Port",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "gold": 580
+    },
+    "produces_materials": [
+      "star_gem"
+    ],
+    "pop_capacity": 30,
+    "army_power": 0.0,
+    "prestige": 24.0,
+    "effects": [
+      {
+        "stat": "caravan_capacity_rel_inc",
+        "value_per_level": 0.07
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_royal_guild_citadel",
+    "name_key": "bld_bld_royal_guild_citadel_name",
+    "desc_key": "bld_bld_royal_guild_citadel_desc",
+    "name_ko": "왕립 모험가 성채",
+    "name_en": "Royal Adventurer Citadel",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "fame": 20
+    },
+    "produces_materials": [
+      "royal_spices"
+    ],
+    "pop_capacity": 30,
+    "army_power": 120.0,
+    "prestige": 24.0,
+    "effects": [
+      {
+        "stat": "loot_yield_rel_inc",
+        "value_per_level": 0.06
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_cathedral_of_steel",
+    "name_key": "bld_bld_cathedral_of_steel_name",
+    "desc_key": "bld_bld_cathedral_of_steel_desc",
+    "name_ko": "강철과 빛의 대성당",
+    "name_en": "Cathedral of Steel & Light",
+    "category": "kingdom",
+    "unlock_stage": 9,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 21952,
+      "wood": 90,
+      "minerals": 72
+    },
+    "build_time_sec": 33.0,
+    "production_per_5s": {
+      "fame": 18,
+      "influence": 12
+    },
+    "produces_materials": [
+      "porcelain_ware"
+    ],
+    "pop_capacity": 45,
+    "army_power": 0.0,
+    "prestige": 30.0,
+    "effects": [
+      {
+        "stat": "adv_injury_rel_red",
+        "value_per_level": 0.04
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_kingdom.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_kingdom.png"
+    ]
+  },
+  {
+    "id": "bld_imperial_palace",
+    "name_key": "bld_bld_imperial_palace_name",
+    "desc_key": "bld_bld_imperial_palace_desc",
+    "name_ko": "대륙 제국 황궁",
+    "name_en": "Continental Imperial Palace",
+    "category": "empire",
+    "unlock_stage": 10,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 40613,
+      "wood": 100,
+      "minerals": 80
+    },
+    "build_time_sec": 36.0,
+    "production_per_5s": {
+      "gold": 1800,
+      "influence": 45,
+      "fame": 40
+    },
+    "produces_materials": [
+      "glass_lens"
+    ],
+    "pop_capacity": 160,
+    "army_power": 420.0,
+    "prestige": 80.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value_per_level": 0.08
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_empire.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_empire.png"
+    ]
+  },
+  {
+    "id": "bld_skyport_hub",
+    "name_key": "bld_bld_skyport_hub_name",
+    "desc_key": "bld_bld_skyport_hub_desc",
+    "name_ko": "창공 비공정 허브",
+    "name_en": "Imperial Skyport Hub",
+    "category": "empire",
+    "unlock_stage": 10,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 40613,
+      "wood": 100,
+      "minerals": 80
+    },
+    "build_time_sec": 36.0,
+    "production_per_5s": {
+      "gold": 1400
+    },
+    "produces_materials": [
+      "rune_parchment"
+    ],
+    "pop_capacity": 40,
+    "army_power": 0.0,
+    "prestige": 45.0,
+    "effects": [
+      {
+        "stat": "caravan_time_rel_red",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_empire.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_empire.png"
+    ]
+  },
+  {
+    "id": "bld_aether_reactor",
+    "name_key": "bld_bld_aether_reactor_name",
+    "desc_key": "bld_bld_aether_reactor_desc",
+    "name_ko": "고대 에테르 노심",
+    "name_en": "Ancient Aether Core",
+    "category": "empire",
+    "unlock_stage": 10,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 40613,
+      "wood": 100,
+      "minerals": 80
+    },
+    "build_time_sec": 36.0,
+    "production_per_5s": {
+      "mana_stones": 35,
+      "research_points": 55
+    },
+    "produces_materials": [
+      "sun_oil"
+    ],
+    "pop_capacity": 20,
+    "army_power": 0.0,
+    "prestige": 55.0,
+    "effects": [
+      {
+        "stat": "research_speed_rel_inc",
+        "value_per_level": 0.08
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_empire.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_empire.png"
+    ]
+  },
+  {
+    "id": "bld_imperial_legion_fort",
+    "name_key": "bld_bld_imperial_legion_fort_name",
+    "desc_key": "bld_bld_imperial_legion_fort_desc",
+    "name_ko": "제국 근위 요새",
+    "name_en": "Imperial Legion Fortress",
+    "category": "empire",
+    "unlock_stage": 10,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 40613,
+      "wood": 100,
+      "minerals": 80
+    },
+    "build_time_sec": 36.0,
+    "production_per_5s": {},
+    "produces_materials": [
+      "ancient_tablet_frag"
+    ],
+    "pop_capacity": 60,
+    "army_power": 520.0,
+    "prestige": 50.0,
+    "effects": [
+      {
+        "stat": "military_power_rel_inc",
+        "value_per_level": 0.09
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_empire.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_empire.png"
+    ]
+  },
+  {
+    "id": "bld_continental_exchange",
+    "name_key": "bld_bld_continental_exchange_name",
+    "desc_key": "bld_bld_continental_exchange_desc",
+    "name_ko": "대륙 중앙 거래소",
+    "name_en": "Continental Exchange",
+    "category": "empire",
+    "unlock_stage": 10,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 40613,
+      "wood": 100,
+      "minerals": 80
+    },
+    "build_time_sec": 36.0,
+    "production_per_5s": {
+      "gold": 2200
+    },
+    "produces_materials": [
+      "sunforge_ember"
+    ],
+    "pop_capacity": 50,
+    "army_power": 0.0,
+    "prestige": 55.0,
+    "effects": [
+      {
+        "stat": "trade_profit_rel_inc",
+        "value_per_level": 0.08
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_empire.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_empire.png"
+    ]
+  },
+  {
+    "id": "bld_sunforge_monument",
+    "name_key": "bld_bld_sunforge_monument_name",
+    "desc_key": "bld_bld_sunforge_monument_desc",
+    "name_ko": "태양화로 신화 공방",
+    "name_en": "Sunforge Mythic Foundry",
+    "category": "transcendent",
+    "unlock_stage": 11,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 75134,
+      "wood": 110,
+      "minerals": 88
+    },
+    "build_time_sec": 39.0,
+    "production_per_5s": {
+      "minerals": 220,
+      "mana_stones": 50
+    },
+    "produces_materials": [
+      "dragonsteel_rivet"
+    ],
+    "pop_capacity": 30,
+    "army_power": 150.0,
+    "prestige": 90.0,
+    "effects": [
+      {
+        "stat": "enhance_destroy_rel_red",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_transcendent.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_transcendent.png"
+    ]
+  },
+  {
+    "id": "bld_astral_observatory",
+    "name_key": "bld_bld_astral_observatory_name",
+    "desc_key": "bld_bld_astral_observatory_desc",
+    "name_ko": "성광 천문 관측소",
+    "name_en": "Astral Observatory",
+    "category": "transcendent",
+    "unlock_stage": 11,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 75134,
+      "wood": 110,
+      "minerals": 88
+    },
+    "build_time_sec": 39.0,
+    "production_per_5s": {
+      "research_points": 120,
+      "mana_stones": 60
+    },
+    "produces_materials": [
+      "celestial_prism"
+    ],
+    "pop_capacity": 30,
+    "army_power": 0.0,
+    "prestige": 95.0,
+    "effects": [
+      {
+        "stat": "offline_max_hours_flat",
+        "value_per_level": 2.0
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_transcendent.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_transcendent.png"
+    ]
+  },
+  {
+    "id": "bld_worldtree_sanctuary",
+    "name_key": "bld_bld_worldtree_sanctuary_name",
+    "desc_key": "bld_bld_worldtree_sanctuary_desc",
+    "name_ko": "세계수 치유 성역",
+    "name_en": "Worldtree Sanctuary",
+    "category": "transcendent",
+    "unlock_stage": 11,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 75134,
+      "wood": 110,
+      "minerals": 88
+    },
+    "build_time_sec": 39.0,
+    "production_per_5s": {
+      "herbs": 180,
+      "food": 220
+    },
+    "produces_materials": [
+      "sovereign_seal_wax"
+    ],
+    "pop_capacity": 80,
+    "army_power": 0.0,
+    "prestige": 85.0,
+    "effects": [
+      {
+        "stat": "heal_time_rel_red",
+        "value_per_level": 0.05
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_transcendent.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_transcendent.png"
+    ]
+  },
+  {
+    "id": "bld_chrono_archive",
+    "name_key": "bld_bld_chrono_archive_name",
+    "desc_key": "bld_bld_chrono_archive_desc",
+    "name_ko": "영원 연대기 기록관",
+    "name_en": "Chrono Archive",
+    "category": "transcendent",
+    "unlock_stage": 11,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 75134,
+      "wood": 110,
+      "minerals": 88
+    },
+    "build_time_sec": 39.0,
+    "production_per_5s": {
+      "influence": 80,
+      "fame": 80
+    },
+    "produces_materials": [
+      "origin_spark"
+    ],
+    "pop_capacity": 40,
+    "army_power": 0.0,
+    "prestige": 100.0,
+    "effects": [
+      {
+        "stat": "offline_reward_rel_inc",
+        "value_per_level": 0.08
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_transcendent.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_transcendent.png"
+    ]
+  },
+  {
+    "id": "bld_transcendent_throne",
+    "name_key": "bld_bld_transcendent_throne_name",
+    "desc_key": "bld_bld_transcendent_throne_desc",
+    "name_ko": "초월 강철의 왕좌",
+    "name_en": "Throne of Transcendent Steel",
+    "category": "transcendent",
+    "unlock_stage": 11,
+    "max_level": 10,
+    "build_cost": {
+      "gold": 75134,
+      "wood": 110,
+      "minerals": 88
+    },
+    "build_time_sec": 39.0,
+    "production_per_5s": {
+      "gold": 5000,
+      "influence": 120,
+      "fame": 120
+    },
+    "produces_materials": [
+      "iron_ore"
+    ],
+    "pop_capacity": 200,
+    "army_power": 900.0,
+    "prestige": 150.0,
+    "effects": [
+      {
+        "stat": "all_business_eff_rel_inc",
+        "value_per_level": 0.12
+      }
+    ],
+    "icon_path": "res://assets/art/buildings/bld_transcendent.png",
+    "tier_sprites": [
+      "res://assets/art/buildings/bld_transcendent.png"
+    ]
+  }
+]
