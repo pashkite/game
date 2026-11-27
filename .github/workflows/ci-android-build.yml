@@ -1,0 +1,118 @@
+name: Android CI — Test, Validate & Build APK/AAB
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+    inputs:
+      create_prerelease:
+        description: 'Attach built APK/AAB to a draft/test GitHub Release (requires tag or manual release tag)'
+        required: false
+        default: 'false'
+        type: boolean
+
+permissions:
+  contents: write
+
+env:
+  GODOT_VERSION: 4.6.3-stable
+  ANDROID_BUILD_TOOLS_VERSION: 36.1.0
+  BUNDLETOOL_VERSION: 1.18.3
+
+jobs:
+  test-and-build-android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup OpenJDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Godot 4.6.3-stable, Export Templates, Android SDK 36 & Python tools
+        run: |
+          chmod +x scripts/setup-env.sh tools/setup_android_template.sh tools/build_android.sh
+          bash scripts/setup-env.sh
+          ANDROID_SDK_DIR="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          [ -d "/opt/android-sdk" ] && ANDROID_SDK_DIR="/opt/android-sdk"
+          echo "JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64" >> "$GITHUB_ENV"
+          echo "ANDROID_HOME=${ANDROID_SDK_DIR}" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=${ANDROID_SDK_DIR}" >> "$GITHUB_ENV"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          echo "/usr/lib/jvm/java-17-openjdk-amd64/bin" >> "$GITHUB_PATH"
+          echo "${ANDROID_SDK_DIR}/build-tools/${ANDROID_BUILD_TOOLS_VERSION}" >> "$GITHUB_PATH"
+          echo "${ANDROID_SDK_DIR}/platform-tools" >> "$GITHUB_PATH"
+
+      - name: Validate Art, Audio, Localization & SHA-256 Uniqueness
+        run: python3 tools/asset_pipeline/validate_assets.py
+
+      - name: Godot Headless Asset Import
+        run: godot --headless --path . --import --quit
+
+      - name: Run Data Integrity & §23 Content Scale Validator
+        run: |
+          OUT=$(godot --headless --path . --script res://tests/validators/run_data_validator.gd -- --check-assets 2>&1)
+          echo "$OUT"
+          ! echo "$OUT" | grep -qE "ERROR:|SCRIPT ERROR:"
+
+      - name: Run Unit & Integration Tests
+        run: |
+          OUT=$(godot --headless --path . --script res://tests/run_tests.gd 2>&1)
+          echo "$OUT"
+          ! echo "$OUT" | grep -qE "ERROR:|SCRIPT ERROR:"
+
+      - name: Run 6-Strategy 9-Checkpoint Balance Simulation
+        run: |
+          OUT=$(godot --headless --path . --script res://tests/sim/run_balance_sim.gd 2>&1)
+          echo "$OUT"
+          ! echo "$OUT" | grep -qE "ERROR:|SCRIPT ERROR:"
+
+      - name: Run Opaque-Box E2E Test Suite
+        run: |
+          OUT=$(godot --headless --path . --script res://tests/e2e/run_e2e.gd 2>&1)
+          echo "$OUT"
+          ! echo "$OUT" | grep -qE "ERROR:|SCRIPT ERROR:"
+
+      - name: Build & Verify Android ARM64 APK and Unsigned Play AAB
+        run: bash tools/build_android.sh
+
+      - name: Upload Android APK & AAB Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: kingdom-of-steel-android-${{ github.run_number }}
+          path: |
+            dist/KingdomOfSteel-arm64-debug.apk
+            dist/KingdomOfSteel-release-unsigned.aab
+            dist/build_verification.log
+          retention-days: 30
+
+      - name: Publish Verified Test Build to GitHub Releases (on v* tag or manual dispatch)
+        if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && github.event.inputs.create_prerelease == 'true')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+            TAG="${GITHUB_REF#refs/tags/}"
+          else
+            TAG="v1.0.0-test.${GITHUB_RUN_NUMBER}"
+          fi
+          gh release create "${TAG}" \
+            dist/KingdomOfSteel-arm64-debug.apk \
+            dist/KingdomOfSteel-release-unsigned.aab \
+            dist/build_verification.log \
+            --title "강철의 왕국 : 대장장이 키우기 ${TAG}" \
+            --notes "자동 테스트, 데이터/에셋 무결성, 6전략 밸런스 시뮬레이션, E2E 및 4중 Android 검증(aapt2/apksigner/zipalign 16KB/bundletool)을 통과한 테스트 빌드입니다." \
+            --prerelease

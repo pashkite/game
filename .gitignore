@@ -8,8 +8,10 @@ export_credentials.cfg
 android/build/
 android/.build_version
 
-# Local smoke/intermediate build artifacts (final M6 deliverables live in dist/ — do NOT ignore dist/)
+# Local smoke/intermediate build artifacts & large binary builds (delivered via local dist/ + GitHub Actions Artifacts/Releases; keep dist/build_verification.log tracked)
 build/
+dist/*.apk
+dist/*.aab
 *.apks
 *.idsig
 

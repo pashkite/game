@@ -1,0 +1,611 @@
+{
+  "invariants_failed": [],
+  "strategies": {
+    "adventurer": [
+      {
+        "augments": 1,
+        "checkpoint": "First Play (3m)",
+        "forge_lv": 3,
+        "gold": "2,712",
+        "gold_exp": 3,
+        "pop": 34,
+        "research": 3,
+        "spec": "adventurer",
+        "stage": 2
+      },
+      {
+        "augments": 4,
+        "checkpoint": "30m",
+        "forge_lv": 5,
+        "gold": "1.53만",
+        "gold_exp": 4,
+        "pop": 49,
+        "research": 9,
+        "spec": "adventurer",
+        "stage": 3
+      },
+      {
+        "augments": 5,
+        "checkpoint": "1h",
+        "forge_lv": 7,
+        "gold": "5.18만",
+        "gold_exp": 4,
+        "pop": 65,
+        "research": 15,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 10,
+        "checkpoint": "8h",
+        "forge_lv": 9,
+        "gold": "809.46만",
+        "gold_exp": 6,
+        "pop": 589,
+        "research": 36,
+        "spec": "technological",
+        "stage": 5
+      },
+      {
+        "augments": 16,
+        "checkpoint": "1d",
+        "forge_lv": 11,
+        "gold": "7840.84만",
+        "gold_exp": 7,
+        "pop": 1349,
+        "research": 62,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 18,
+        "checkpoint": "3d",
+        "forge_lv": 11,
+        "gold": "4.37억",
+        "gold_exp": 8,
+        "pop": 1745,
+        "research": 81,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "7d",
+        "forge_lv": 11,
+        "gold": "11.8억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 95,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "30d",
+        "forge_lv": 12,
+        "gold": "52.4억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "Long-Term (90d)",
+        "forge_lv": 12,
+        "gold": "158.67억",
+        "gold_exp": 10,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      }
+    ],
+    "balanced": [
+      {
+        "augments": 1,
+        "checkpoint": "First Play (3m)",
+        "forge_lv": 4,
+        "gold": "2,687",
+        "gold_exp": 3,
+        "pop": 30,
+        "research": 5,
+        "spec": "technological",
+        "stage": 3
+      },
+      {
+        "augments": 4,
+        "checkpoint": "30m",
+        "forge_lv": 6,
+        "gold": "1.77만",
+        "gold_exp": 4,
+        "pop": 45,
+        "research": 11,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 5,
+        "checkpoint": "1h",
+        "forge_lv": 7,
+        "gold": "5.01만",
+        "gold_exp": 4,
+        "pop": 49,
+        "research": 17,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 11,
+        "checkpoint": "8h",
+        "forge_lv": 9,
+        "gold": "732.71만",
+        "gold_exp": 6,
+        "pop": 589,
+        "research": 38,
+        "spec": "technological",
+        "stage": 5
+      },
+      {
+        "augments": 16,
+        "checkpoint": "1d",
+        "forge_lv": 10,
+        "gold": "8037.6만",
+        "gold_exp": 7,
+        "pop": 1285,
+        "research": 62,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 18,
+        "checkpoint": "3d",
+        "forge_lv": 11,
+        "gold": "4.43억",
+        "gold_exp": 8,
+        "pop": 1745,
+        "research": 81,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "7d",
+        "forge_lv": 11,
+        "gold": "11.87억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 95,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "30d",
+        "forge_lv": 12,
+        "gold": "51.85억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "Long-Term (90d)",
+        "forge_lv": 12,
+        "gold": "156.06억",
+        "gold_exp": 10,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      }
+    ],
+    "blacksmith": [
+      {
+        "augments": 1,
+        "checkpoint": "First Play (3m)",
+        "forge_lv": 5,
+        "gold": "2,094",
+        "gold_exp": 3,
+        "pop": 34,
+        "research": 4,
+        "spec": "military",
+        "stage": 3
+      },
+      {
+        "augments": 4,
+        "checkpoint": "30m",
+        "forge_lv": 6,
+        "gold": "1.43만",
+        "gold_exp": 4,
+        "pop": 49,
+        "research": 10,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 5,
+        "checkpoint": "1h",
+        "forge_lv": 8,
+        "gold": "5.39만",
+        "gold_exp": 4,
+        "pop": 65,
+        "research": 16,
+        "spec": "technological",
+        "stage": 5
+      },
+      {
+        "augments": 11,
+        "checkpoint": "8h",
+        "forge_lv": 9,
+        "gold": "803.79만",
+        "gold_exp": 6,
+        "pop": 589,
+        "research": 37,
+        "spec": "technological",
+        "stage": 5
+      },
+      {
+        "augments": 15,
+        "checkpoint": "1d",
+        "forge_lv": 10,
+        "gold": "6557.96만",
+        "gold_exp": 7,
+        "pop": 1349,
+        "research": 63,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 18,
+        "checkpoint": "3d",
+        "forge_lv": 11,
+        "gold": "3.86억",
+        "gold_exp": 8,
+        "pop": 1745,
+        "research": 81,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "7d",
+        "forge_lv": 11,
+        "gold": "10.42억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 96,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "30d",
+        "forge_lv": 12,
+        "gold": "44.44억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "Long-Term (90d)",
+        "forge_lv": 12,
+        "gold": "131.6억",
+        "gold_exp": 10,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      }
+    ],
+    "caravan": [
+      {
+        "augments": 1,
+        "checkpoint": "First Play (3m)",
+        "forge_lv": 4,
+        "gold": "3,903",
+        "gold_exp": 3,
+        "pop": 34,
+        "research": 3,
+        "spec": "technological",
+        "stage": 3
+      },
+      {
+        "augments": 4,
+        "checkpoint": "30m",
+        "forge_lv": 6,
+        "gold": "8,983",
+        "gold_exp": 3,
+        "pop": 49,
+        "research": 9,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 5,
+        "checkpoint": "1h",
+        "forge_lv": 7,
+        "gold": "4.72만",
+        "gold_exp": 4,
+        "pop": 65,
+        "research": 15,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 10,
+        "checkpoint": "8h",
+        "forge_lv": 9,
+        "gold": "764.53만",
+        "gold_exp": 6,
+        "pop": 589,
+        "research": 36,
+        "spec": "technological",
+        "stage": 5
+      },
+      {
+        "augments": 16,
+        "checkpoint": "1d",
+        "forge_lv": 10,
+        "gold": "8096.12만",
+        "gold_exp": 7,
+        "pop": 1349,
+        "research": 62,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 18,
+        "checkpoint": "3d",
+        "forge_lv": 11,
+        "gold": "4.41억",
+        "gold_exp": 8,
+        "pop": 1745,
+        "research": 80,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "7d",
+        "forge_lv": 11,
+        "gold": "11.89억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 95,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "30d",
+        "forge_lv": 12,
+        "gold": "53.83억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "Long-Term (90d)",
+        "forge_lv": 12,
+        "gold": "168.5억",
+        "gold_exp": 10,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      }
+    ],
+    "medical": [
+      {
+        "augments": 1,
+        "checkpoint": "First Play (3m)",
+        "forge_lv": 4,
+        "gold": "2,753",
+        "gold_exp": 3,
+        "pop": 34,
+        "research": 4,
+        "spec": "medical",
+        "stage": 3
+      },
+      {
+        "augments": 4,
+        "checkpoint": "30m",
+        "forge_lv": 6,
+        "gold": "1.06만",
+        "gold_exp": 4,
+        "pop": 49,
+        "research": 10,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 6,
+        "checkpoint": "1h",
+        "forge_lv": 7,
+        "gold": "4.59만",
+        "gold_exp": 4,
+        "pop": 65,
+        "research": 16,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 11,
+        "checkpoint": "8h",
+        "forge_lv": 9,
+        "gold": "651.3만",
+        "gold_exp": 6,
+        "pop": 589,
+        "research": 37,
+        "spec": "technological",
+        "stage": 5
+      },
+      {
+        "augments": 16,
+        "checkpoint": "1d",
+        "forge_lv": 10,
+        "gold": "6647.76만",
+        "gold_exp": 7,
+        "pop": 1349,
+        "research": 63,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "3d",
+        "forge_lv": 11,
+        "gold": "3.38억",
+        "gold_exp": 8,
+        "pop": 1745,
+        "research": 81,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "7d",
+        "forge_lv": 11,
+        "gold": "9.18억",
+        "gold_exp": 8,
+        "pop": 1745,
+        "research": 96,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "30d",
+        "forge_lv": 12,
+        "gold": "38.46억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 20,
+        "checkpoint": "Long-Term (90d)",
+        "forge_lv": 12,
+        "gold": "114.97억",
+        "gold_exp": 10,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      }
+    ],
+    "suboptimal_augment": [
+      {
+        "augments": 1,
+        "checkpoint": "First Play (3m)",
+        "forge_lv": 4,
+        "gold": "2,547",
+        "gold_exp": 3,
+        "pop": 34,
+        "research": 4,
+        "spec": "technological",
+        "stage": 3
+      },
+      {
+        "augments": 4,
+        "checkpoint": "30m",
+        "forge_lv": 6,
+        "gold": "1.28만",
+        "gold_exp": 4,
+        "pop": 49,
+        "research": 10,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 5,
+        "checkpoint": "1h",
+        "forge_lv": 7,
+        "gold": "4.38만",
+        "gold_exp": 4,
+        "pop": 65,
+        "research": 16,
+        "spec": "technological",
+        "stage": 4
+      },
+      {
+        "augments": 10,
+        "checkpoint": "8h",
+        "forge_lv": 9,
+        "gold": "638.38만",
+        "gold_exp": 6,
+        "pop": 589,
+        "research": 37,
+        "spec": "technological",
+        "stage": 5
+      },
+      {
+        "augments": 16,
+        "checkpoint": "1d",
+        "forge_lv": 11,
+        "gold": "5970.12만",
+        "gold_exp": 7,
+        "pop": 1349,
+        "research": 63,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 18,
+        "checkpoint": "3d",
+        "forge_lv": 11,
+        "gold": "3.58억",
+        "gold_exp": 8,
+        "pop": 1745,
+        "research": 81,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "7d",
+        "forge_lv": 12,
+        "gold": "9.57억",
+        "gold_exp": 8,
+        "pop": 1745,
+        "research": 96,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "30d",
+        "forge_lv": 12,
+        "gold": "42.98억",
+        "gold_exp": 9,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      },
+      {
+        "augments": 19,
+        "checkpoint": "Long-Term (90d)",
+        "forge_lv": 12,
+        "gold": "130.75억",
+        "gold_exp": 10,
+        "pop": 1745,
+        "research": 108,
+        "spec": "technological",
+        "stage": 6
+      }
+    ]
+  }
+}
